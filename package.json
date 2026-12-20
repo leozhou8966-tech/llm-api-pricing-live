@@ -1,0 +1,10 @@
+{
+  "name": "llm-api-pricing-live",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Auto-updated daily LLM API pricing table, CSV, and JSON across 470+ models (OpenAI, Anthropic, Google Gemini, DeepSeek, xAI, Qwen, Mistral, Meta Llama) powered by CostOpsLab.",
+  "scripts": {
+    "update": "node scripts/update-pricing.mjs"
+  }
+}

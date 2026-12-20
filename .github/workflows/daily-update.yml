@@ -1,0 +1,33 @@
+name: Daily Live LLM Pricing Update
+
+on:
+  schedule:
+    # Runs automatically every day at 03:30 UTC (free unlimited minutes on public repos)
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-pricing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Refresh live OpenRouter model pricing + CSV + README
+        run: npm run update
+
+      - name: Commit & push daily pricing snapshot
+        run: |
+          git config user.name "costopslab-bot"
+          git config user.email "bot@costopslab.com"
+          git add data/models.json data/llm-api-pricing.csv README.md CHANGELOG.md
+          git diff --staged --quiet || git commit -m "chore(data): daily live LLM API pricing update ($(date -u +%Y-%m-%d))"
+          git push

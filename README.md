@@ -4,7 +4,7 @@
 [![Cheapest Paid LLM API](https://costopslab.com/badges/cheapest-llm.svg)](https://costopslab.com/guides/cheapest-llm-apis-live-ranking/)
 [![Self-Host n8n Save 90% vs Zapier](https://costopslab.com/badges/n8n-vs-zapier.svg)](https://costopslab.com/calculators/automation-cost/)
 
-> **Last automated sync:** `2026-12-20T07:06:29.571Z` • **479 models** across **67 providers**
+> **Last automated sync:** `2026-12-20T07:11:53.118Z` • **479 models** across **67 providers**
 > Interactive calculators, prompt-cache modeling & side-by-side comparisons: **[costopslab.com](https://costopslab.com/)**
 
 A zero-bloat, MIT-licensed open dataset of live LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens** and context windows) refreshed every day via GitHub Actions from official public API metadata.

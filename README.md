@@ -4,10 +4,12 @@
 [![Cheapest Paid LLM API](https://costopslab.com/badges/cheapest-llm.svg)](https://costopslab.com/guides/cheapest-llm-apis-live-ranking/)
 [![Self-Host n8n Save 90% vs Zapier](https://costopslab.com/badges/n8n-vs-zapier.svg)](https://costopslab.com/calculators/automation-cost/)
 
-> **Last automated sync:** `2026-12-20T07:11:53.118Z` • **479 models** across **67 providers**
+> **Last automated sync:** `2026-12-20T15:52:32.662Z` • **479 models** across **67 providers**
 > Interactive calculators, prompt-cache modeling & side-by-side comparisons: **[costopslab.com](https://costopslab.com/)**
 
-A zero-bloat, MIT-licensed open dataset of live LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens** and context windows) refreshed every day via GitHub Actions from official public API metadata.
+A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens** and context windows), refreshed daily via GitHub Actions from OpenRouter's public models API.
+
+> **Caveat:** Public list prices only — excludes enterprise committed-use discounts, batch API tiers, and regional taxes. Open an issue or PR if any rate looks stale.
 
 ## Direct Raw Data Endpoints (Free to Use)
 - **CSV (Excel / Pandas / DuckDB):** [`data/llm-api-pricing.csv`](./data/llm-api-pricing.csv) — raw: `https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/llm-api-pricing.csv`
@@ -62,18 +64,18 @@ A zero-bloat, MIT-licensed open dataset of live LLM API token pricing (**Input /
 | 3 | **Extract** (`scaledown/extract`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
 | 4 | **Ling 3.0 Flash** (`inclusionai/ling-3.0-flash`) | [inclusionai](https://costopslab.com/models/inclusionai/) | $0.021 | $0.063 | **$0.032** | 262K |
 | 5 | **Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning`) | [nvidia](https://costopslab.com/models/nvidia/) | $0.02 | $0.096 | **$0.039** | 262K |
-| 6 | **Llama 3 8B Lunaris** (`sao10k/l3-lunaris-8b`) | [sao10k](https://costopslab.com/models/sao10k/) | $0.04 | $0.05 | **$0.043** | 8K |
-| 7 | **Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`) | [thinkingmachines](https://costopslab.com/models/thinkingmachines/) | $0.025 | $0.099 | **$0.043** | 1,049K |
-| 8 | **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | [qwen](https://costopslab.com/models/qwen/) | $0.02 | $0.15 | **$0.052** | 1,049K |
-| 9 | **Solar Mini 4.5** (`upstage/solar-mini-4-5`) | [upstage](https://costopslab.com/models/upstage/) | $0.03 | $0.12 | **$0.052** | 524K |
-| 10 | **Qwen3.7 Flash** (`qwen/qwen3.7-flash`) | [qwen](https://costopslab.com/models/qwen/) | $0.03 | $0.13 | **$0.055** | 1,000K |
-| 11 | **gpt-oss-20b** (`openai/gpt-oss-20b`) | [openai](https://costopslab.com/models/openai/) | $0.03 | $0.13 | **$0.055** | 131K |
-| 12 | **Mistral Small 3** (`mistralai/mistral-small-24b-instruct-2501`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.05 | $0.08 | **$0.058** | 33K |
-| 13 | **Llama 3.1 8B Instruct** (`meta-llama/llama-3.1-8b-instruct`) | [meta-llama](https://costopslab.com/models/meta-llama/) | $0.05 | $0.08 | **$0.058** | 131K |
-| 14 | **Schematron V2 Turbo** (`inference-net/schematron-v2-turbo`) | [inference-net](https://costopslab.com/models/inference-net/) | $0.03 | $0.15 | **$0.06** | 128K |
-| 15 | **Nova Micro 1.0** (`amazon/nova-micro-v1`) | [amazon](https://costopslab.com/models/amazon/) | $0.035 | $0.14 | **$0.061** | 128K |
-| 16 | **Mistral 5 Nano** (`mistralai/mistral-5-nano`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.042 | $0.12 | **$0.061** | 1,049K |
-| 17 | **Gemma 3 4B** (`google/gemma-3-4b-it`) | [google](https://costopslab.com/models/google/) | $0.05 | $0.1 | **$0.063** | 131K |
+| 6 | **Gemma 3 4B** (`google/gemma-3-4b-it`) | [google](https://costopslab.com/models/google/) | $0.04 | $0.05 | **$0.043** | 131K |
+| 7 | **Llama 3 8B Lunaris** (`sao10k/l3-lunaris-8b`) | [sao10k](https://costopslab.com/models/sao10k/) | $0.04 | $0.05 | **$0.043** | 8K |
+| 8 | **Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`) | [thinkingmachines](https://costopslab.com/models/thinkingmachines/) | $0.025 | $0.099 | **$0.043** | 1,049K |
+| 9 | **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | [qwen](https://costopslab.com/models/qwen/) | $0.02 | $0.15 | **$0.052** | 1,049K |
+| 10 | **Solar Mini 4.5** (`upstage/solar-mini-4-5`) | [upstage](https://costopslab.com/models/upstage/) | $0.03 | $0.12 | **$0.052** | 524K |
+| 11 | **Qwen3.7 Flash** (`qwen/qwen3.7-flash`) | [qwen](https://costopslab.com/models/qwen/) | $0.03 | $0.13 | **$0.055** | 1,000K |
+| 12 | **gpt-oss-20b** (`openai/gpt-oss-20b`) | [openai](https://costopslab.com/models/openai/) | $0.03 | $0.13 | **$0.055** | 131K |
+| 13 | **Mistral Small 3** (`mistralai/mistral-small-24b-instruct-2501`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.05 | $0.08 | **$0.058** | 33K |
+| 14 | **Llama 3.1 8B Instruct** (`meta-llama/llama-3.1-8b-instruct`) | [meta-llama](https://costopslab.com/models/meta-llama/) | $0.05 | $0.08 | **$0.058** | 131K |
+| 15 | **Schematron V2 Turbo** (`inference-net/schematron-v2-turbo`) | [inference-net](https://costopslab.com/models/inference-net/) | $0.03 | $0.15 | **$0.06** | 128K |
+| 16 | **Nova Micro 1.0** (`amazon/nova-micro-v1`) | [amazon](https://costopslab.com/models/amazon/) | $0.035 | $0.14 | **$0.061** | 128K |
+| 17 | **Mistral 5 Nano** (`mistralai/mistral-5-nano`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.042 | $0.12 | **$0.061** | 1,049K |
 | 18 | **Command R7B (12-2024)** (`cohere/command-r7b-12-2024`) | [cohere](https://costopslab.com/models/cohere/) | $0.037 | $0.15 | **$0.066** | 128K |
 | 19 | **gpt-oss-120b** (`openai/gpt-oss-120b`) | [openai](https://costopslab.com/models/openai/) | $0.037 | $0.17 | **$0.07** | 131K |
 | 20 | **Gemma 3 12B** (`google/gemma-3-12b-it`) | [google](https://costopslab.com/models/google/) | $0.05 | $0.15 | **$0.075** | 131K |
@@ -85,12 +87,9 @@ A zero-bloat, MIT-licensed open dataset of live LLM API token pricing (**Input /
 
 ---
 
-## Production Cost-Control & Self-Hosting Starter Kits
-Want to actually cut your AI & automation spend instead of just tracking it?
-- **[Free MIT n8n Docker + Caddy Starter Repo](https://github.com/leozhou8966-tech/n8n-docker-caddy-starter)** — self-host n8n with automatic HTTPS on a $5/mo VPS.
-- **[AI API Cost Guard & Multi-Model Router Kit ($19)](https://costopslab.com/packs/#ai-cost-guard-kit)** — Cloudflare Worker hard daily USD spend cap + automatic fallback routing.
-- **[Self-Hosted n8n Production Starter Pack ($29)](https://costopslab.com/packs/#n8n-production-starter-pack)** — hardened Docker + PostgreSQL + encrypted daily backups + 3 production n8n workflows.
-- **[Browse All Kits on CostOpsLab](https://costopslab.com/packs/)** or **[Gumroad Store](https://costopslab.gumroad.com)**.
+## Optional Self-Hosting & Spend-Cap Templates
+- **[Free MIT n8n + Postgres + Caddy Starter](https://github.com/leozhou8966-tech/n8n-docker-caddy-starter)** — minimal Docker Compose setup for a $6/mo VPS (free, MIT).
+- **[Optional Paid Starter Kits ($19–$49)](https://costopslab.com/packs/)** (also on [Gumroad](https://costopslab.gumroad.com)) — adds automated Postgres backup scripts, a Cloudflare Worker daily USD spend-cap router, and 3 importable n8n workflows if you prefer not to wire those pieces from scratch.
 
 ## Embed Live Pricing Badges in Your README
 Copy-paste auto-updating SVG badges from **[costopslab.com/badges](https://costopslab.com/badges/)**.

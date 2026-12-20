@@ -209,7 +209,9 @@ async function main() {
 > **Last automated sync:** \`${syncedAt}\` • **${models.length} models** across **${providers.length} providers**
 > Interactive calculators, prompt-cache modeling & side-by-side comparisons: **[costopslab.com](https://costopslab.com/)**
 
-A zero-bloat, MIT-licensed open dataset of live LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens** and context windows) refreshed every day via GitHub Actions from official public API metadata.
+A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens** and context windows), refreshed daily via GitHub Actions from OpenRouter's public models API.
+
+> **Caveat:** Public list prices only — excludes enterprise committed-use discounts, batch API tiers, and regional taxes. Open an issue or PR if any rate looks stale.
 
 ## Direct Raw Data Endpoints (Free to Use)
 - **CSV (Excel / Pandas / DuckDB):** [\`data/llm-api-pricing.csv\`](./data/llm-api-pricing.csv) — raw: \`https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/llm-api-pricing.csv\`
@@ -250,12 +252,9 @@ ${cheapest25
 
 ---
 
-## Production Cost-Control & Self-Hosting Starter Kits
-Want to actually cut your AI & automation spend instead of just tracking it?
-- **[Free MIT n8n Docker + Caddy Starter Repo](https://github.com/leozhou8966-tech/n8n-docker-caddy-starter)** — self-host n8n with automatic HTTPS on a \$5/mo VPS.
-- **[AI API Cost Guard & Multi-Model Router Kit (\$19)](https://costopslab.com/packs/#ai-cost-guard-kit)** — Cloudflare Worker hard daily USD spend cap + automatic fallback routing.
-- **[Self-Hosted n8n Production Starter Pack (\$29)](https://costopslab.com/packs/#n8n-production-starter-pack)** — hardened Docker + PostgreSQL + encrypted daily backups + 3 production n8n workflows.
-- **[Browse All Kits on CostOpsLab](https://costopslab.com/packs/)** or **[Gumroad Store](https://costopslab.gumroad.com)**.
+## Optional Self-Hosting & Spend-Cap Templates
+- **[Free MIT n8n + Postgres + Caddy Starter](https://github.com/leozhou8966-tech/n8n-docker-caddy-starter)** — minimal Docker Compose setup for a \$6/mo VPS (free, MIT).
+- **[Optional Paid Starter Kits (\$19–\$49)](https://costopslab.com/packs/)** (also on [Gumroad](https://costopslab.gumroad.com)) — adds automated Postgres backup scripts, a Cloudflare Worker daily USD spend-cap router, and 3 importable n8n workflows if you prefer not to wire those pieces from scratch.
 
 ## Embed Live Pricing Badges in Your README
 Copy-paste auto-updating SVG badges from **[costopslab.com/badges](https://costopslab.com/badges/)**.

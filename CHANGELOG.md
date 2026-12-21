@@ -1,5 +1,12 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-21 (480 models tracked)
+### Price Cuts Detected (>5%)
+- **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.175 -> **$0.112**/1M (-36%)
+- **DeepSeek: DeepSeek Flash Latest** (`~deepseek/deepseek-flash-latest`): blended $0.175 -> **$0.112**/1M (-36%)
+- **Qwen: Qwen3.6 35B A3B** (`qwen/qwen3.6-35b-a3b`): blended $0.315 -> **$0.292**/1M (-7%)
+- **Google: Gemma 3 27B** (`google/gemma-3-27b-it`): blended $0.172 -> **$0.1**/1M (-42%)
+
 ## 2026-12-20 (479 models tracked)
 ### Price Cuts Detected (>5%)
 - **MiniMax: MiniMax M3.1 Flash** (`minimax/minimax-m3.1-flash`): blended $0.263 -> **$0.131**/1M (-50%)

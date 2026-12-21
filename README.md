@@ -1,10 +1,10 @@
-# Live LLM API Pricing Tracker (479+ Models, Auto-Updated Daily)
+# Live LLM API Pricing Tracker (480+ Models, Auto-Updated Daily)
 
 [![CostOpsLab Live LLM Prices](https://costopslab.com/badges/models-tracked.svg)](https://costopslab.com/)
 [![Cheapest Paid LLM API](https://costopslab.com/badges/cheapest-llm.svg)](https://costopslab.com/guides/cheapest-llm-apis-live-ranking/)
 [![Self-Host n8n Save 90% vs Zapier](https://costopslab.com/badges/n8n-vs-zapier.svg)](https://costopslab.com/calculators/automation-cost/)
 
-> **Last automated sync:** `2026-12-20T15:52:32.662Z` • **479 models** across **67 providers**
+> **Last automated sync:** `2026-12-21T04:24:45.171Z` • **480 models** across **67 providers**
 > Interactive calculators, prompt-cache modeling & side-by-side comparisons: **[costopslab.com](https://costopslab.com/)**
 
 A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens** and context windows), refreshed daily via GitHub Actions from OpenRouter's public models API.
@@ -24,7 +24,7 @@ A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / 
 
 ---
 
-## Flagship Lab Models (Updated 2026-12-20)
+## Flagship Lab Models (Updated 2026-12-21)
 
 | Model | Provider | Input / 1M | Output / 1M | Cache Read / 1M | Context | Interactive Calc |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -37,9 +37,9 @@ A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / 
 | **Gemini Helium** (`google/gemini-helium`) | google | $1.5 | $7.5 | $0.075 | 1,049K | [Calculate →](https://costopslab.com/pricing/google-gemini-helium/) |
 | **Nano Banana 3** (`google/gemini-nano-banana-3`) | google | $1.5 | $7.5 | — | 131K | [Calculate →](https://costopslab.com/pricing/google-gemini-nano-banana-3/) |
 | **Gemini 4 Neon** (`google/gemini-4-neon`) | google | $3 | $15 | $0.15 | 1,049K | [Calculate →](https://costopslab.com/pricing/google-gemini-4-neon/) |
-| **DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`) | deepseek | $0.034 | $0.6 | $0.017 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1214/) |
+| **DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`) | deepseek | $0.032 | $0.35 | $0.0089 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1214/) |
 | **DeepSeek V4.1 Flash 1017** (`deepseek/deepseek-v4.1-flash-1017`) | deepseek | $0.098 | $0.294 | $0.0029 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1017/) |
-| **DeepSeek V4.1 Flash** (`deepseek/deepseek-v4.1-flash`) | deepseek | $0.05 | $0.48 | $0.018 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash/) |
+| **DeepSeek V4.1 Flash** (`deepseek/deepseek-v4.1-flash`) | deepseek | $0.13 | $0.59 | $0.0020 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash/) |
 | **Grok 4.7** (`x-ai/grok-4.7`) | x-ai | $2 | $6 | $0.5 | 500K | [Calculate →](https://costopslab.com/pricing/x-ai-grok-4-7/) |
 | **Grok 4.6** (`x-ai/grok-4.6`) | x-ai | $2 | $6 | $0.5 | 500K | [Calculate →](https://costopslab.com/pricing/x-ai-grok-4-6/) |
 | **Grok 4.5** (`x-ai/grok-4.5`) | x-ai | $2 | $6 | $0.3 | 500K | [Calculate →](https://costopslab.com/pricing/x-ai-grok-4-5/) |
@@ -63,19 +63,19 @@ A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / 
 | 2 | **Summarize** (`scaledown/summarize`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
 | 3 | **Extract** (`scaledown/extract`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
 | 4 | **Ling 3.0 Flash** (`inclusionai/ling-3.0-flash`) | [inclusionai](https://costopslab.com/models/inclusionai/) | $0.021 | $0.063 | **$0.032** | 262K |
-| 5 | **Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning`) | [nvidia](https://costopslab.com/models/nvidia/) | $0.02 | $0.096 | **$0.039** | 262K |
-| 6 | **Gemma 3 4B** (`google/gemma-3-4b-it`) | [google](https://costopslab.com/models/google/) | $0.04 | $0.05 | **$0.043** | 131K |
-| 7 | **Llama 3 8B Lunaris** (`sao10k/l3-lunaris-8b`) | [sao10k](https://costopslab.com/models/sao10k/) | $0.04 | $0.05 | **$0.043** | 8K |
-| 8 | **Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`) | [thinkingmachines](https://costopslab.com/models/thinkingmachines/) | $0.025 | $0.099 | **$0.043** | 1,049K |
-| 9 | **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | [qwen](https://costopslab.com/models/qwen/) | $0.02 | $0.15 | **$0.052** | 1,049K |
-| 10 | **Solar Mini 4.5** (`upstage/solar-mini-4-5`) | [upstage](https://costopslab.com/models/upstage/) | $0.03 | $0.12 | **$0.052** | 524K |
-| 11 | **Qwen3.7 Flash** (`qwen/qwen3.7-flash`) | [qwen](https://costopslab.com/models/qwen/) | $0.03 | $0.13 | **$0.055** | 1,000K |
-| 12 | **gpt-oss-20b** (`openai/gpt-oss-20b`) | [openai](https://costopslab.com/models/openai/) | $0.03 | $0.13 | **$0.055** | 131K |
-| 13 | **Mistral Small 3** (`mistralai/mistral-small-24b-instruct-2501`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.05 | $0.08 | **$0.058** | 33K |
-| 14 | **Llama 3.1 8B Instruct** (`meta-llama/llama-3.1-8b-instruct`) | [meta-llama](https://costopslab.com/models/meta-llama/) | $0.05 | $0.08 | **$0.058** | 131K |
-| 15 | **Schematron V2 Turbo** (`inference-net/schematron-v2-turbo`) | [inference-net](https://costopslab.com/models/inference-net/) | $0.03 | $0.15 | **$0.06** | 128K |
-| 16 | **Nova Micro 1.0** (`amazon/nova-micro-v1`) | [amazon](https://costopslab.com/models/amazon/) | $0.035 | $0.14 | **$0.061** | 128K |
-| 17 | **Mistral 5 Nano** (`mistralai/mistral-5-nano`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.042 | $0.12 | **$0.061** | 1,049K |
+| 5 | **Llama 3 8B Lunaris** (`sao10k/l3-lunaris-8b`) | [sao10k](https://costopslab.com/models/sao10k/) | $0.04 | $0.05 | **$0.043** | 8K |
+| 6 | **Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`) | [thinkingmachines](https://costopslab.com/models/thinkingmachines/) | $0.025 | $0.099 | **$0.043** | 1,049K |
+| 7 | **Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning`) | [nvidia](https://costopslab.com/models/nvidia/) | $0.025 | $0.1 | **$0.044** | 262K |
+| 8 | **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | [qwen](https://costopslab.com/models/qwen/) | $0.02 | $0.15 | **$0.052** | 1,049K |
+| 9 | **Solar Mini 4.5** (`upstage/solar-mini-4-5`) | [upstage](https://costopslab.com/models/upstage/) | $0.03 | $0.12 | **$0.052** | 524K |
+| 10 | **Qwen3.7 Flash** (`qwen/qwen3.7-flash`) | [qwen](https://costopslab.com/models/qwen/) | $0.03 | $0.13 | **$0.055** | 1,000K |
+| 11 | **gpt-oss-20b** (`openai/gpt-oss-20b`) | [openai](https://costopslab.com/models/openai/) | $0.03 | $0.13 | **$0.055** | 131K |
+| 12 | **Mistral Small 3** (`mistralai/mistral-small-24b-instruct-2501`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.05 | $0.08 | **$0.058** | 33K |
+| 13 | **Llama 3.1 8B Instruct** (`meta-llama/llama-3.1-8b-instruct`) | [meta-llama](https://costopslab.com/models/meta-llama/) | $0.05 | $0.08 | **$0.058** | 131K |
+| 14 | **Schematron V2 Turbo** (`inference-net/schematron-v2-turbo`) | [inference-net](https://costopslab.com/models/inference-net/) | $0.03 | $0.15 | **$0.06** | 128K |
+| 15 | **Nova Micro 1.0** (`amazon/nova-micro-v1`) | [amazon](https://costopslab.com/models/amazon/) | $0.035 | $0.14 | **$0.061** | 128K |
+| 16 | **Mistral 5 Nano** (`mistralai/mistral-5-nano`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.042 | $0.12 | **$0.061** | 1,049K |
+| 17 | **Gemma 3 4B** (`google/gemma-3-4b-it`) | [google](https://costopslab.com/models/google/) | $0.05 | $0.1 | **$0.063** | 131K |
 | 18 | **Command R7B (12-2024)** (`cohere/command-r7b-12-2024`) | [cohere](https://costopslab.com/models/cohere/) | $0.037 | $0.15 | **$0.066** | 128K |
 | 19 | **gpt-oss-120b** (`openai/gpt-oss-120b`) | [openai](https://costopslab.com/models/openai/) | $0.037 | $0.17 | **$0.07** | 131K |
 | 20 | **Gemma 3 12B** (`google/gemma-3-12b-it`) | [google](https://costopslab.com/models/google/) | $0.05 | $0.15 | **$0.075** | 131K |

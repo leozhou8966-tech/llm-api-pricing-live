@@ -1,5 +1,15 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-22 (488 models tracked)
+### Price Cuts Detected (>5%)
+- **Venice: Uncensored** (`cognitivecomputations/dolphin-mistral-24b-venice-edition`): blended $0.375 -> **$0.188**/1M (-50%)
+- **Google: Gemma 3 4B** (`google/gemma-3-4b-it`): blended $0.063 -> **$0.043**/1M (-32%)
+### Newly Added Models (4)
+- **OpenAI: GPT-6.2 Cyber** (`openai/gpt-6.2-cyber`): $40 in / $200 out per 1M
+- **Anthropic: Claude Opus 5.6** (`anthropic/claude-opus-5.6`): $4 in / $20 out per 1M
+- **Anthropic: Claude Sonnet 5.6** (`anthropic/claude-sonnet-5.6`): $2 in / $10 out per 1M
+- **Subquadratic: SubQ Savant 1.5** (`subquadratic/subq-savant-1.5`): $0.05 in / $0.25 out per 1M
+
 ## 2026-12-21 (480 models tracked)
 ### Price Cuts Detected (>5%)
 - **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.175 -> **$0.112**/1M (-36%)

@@ -1,0 +1,15 @@
+[
+  {
+    "date": "2026-12-23",
+    "syncedAt": "2026-12-23T08:03:56.537Z",
+    "canonicalPaidCount": 324,
+    "medianBlendedPer1M": 0.75,
+    "p25BlendedPer1M": 0.2375,
+    "cheapestPaidPer1M": 0.0293,
+    "workloads": {
+      "supportBot5kDayUsd": 185.25,
+      "codingAgent1kDayUsd": 150,
+      "ragPipeline3kDayUsd": 222.3
+    }
+  }
+]

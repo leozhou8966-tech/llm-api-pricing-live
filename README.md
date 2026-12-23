@@ -1,26 +1,86 @@
-# Live LLM API Pricing Tracker (488+ Models, Auto-Updated Daily)
+# Live LLM API Pricing Dataset & Price Index (488+ Models, Auto-Updated Daily)
 
 [![CostOpsLab Live LLM Prices](https://costopslab.com/badges/models-tracked.svg)](https://costopslab.com/)
 [![Cheapest Paid LLM API](https://costopslab.com/badges/cheapest-llm.svg)](https://costopslab.com/guides/cheapest-llm-apis-live-ranking/)
 [![Self-Host n8n Save 90% vs Zapier](https://costopslab.com/badges/n8n-vs-zapier.svg)](https://costopslab.com/calculators/automation-cost/)
 
-> **Last automated sync:** `2026-12-23T04:21:01.065Z` • **488 models** across **67 providers**
-> Interactive calculators, prompt-cache modeling & side-by-side comparisons: **[costopslab.com](https://costopslab.com/)**
+> **Last automated sync:** `2026-12-23T08:03:56.537Z` • **488 models** across **67 providers**
+> **Today's Standardized AI API Price Index:** Median paid model = **$0.75/1M** blended • 25th percentile = **$0.237/1M** • Cheapest paid = **$0.029/1M**
+> Interactive calculators & client margin stress-testing: **[costopslab.com](https://costopslab.com/)**
 
-A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens** and context windows), refreshed daily via GitHub Actions from OpenRouter's public models API.
+An MIT-licensed, zero-dependency open dataset of public LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens**, context windows, `firstSeen` lifecycle dates, and daily historical workload index snapshots), refreshed every 24 hours via GitHub Actions.
 
-> **Caveat:** Public list prices only — excludes enterprise committed-use discounts, batch API tiers, and regional taxes. Open an issue or PR if any rate looks stale.
+> **Caveat:** Public list prices from OpenRouter's public `/api/v1/models` catalog — excludes enterprise committed-use contracts, async batch API tiers, and regional taxes. If upstream fails or returns `<100` models, our safety gate preserves the last verified snapshot rather than publishing corrupt data.
 
-## Direct Raw Data Endpoints (Free to Use)
-- **CSV (Excel / Pandas / DuckDB):** [`data/llm-api-pricing.csv`](./data/llm-api-pricing.csv) — raw: `https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/llm-api-pricing.csv`
-- **JSON (Apps / Scripts):** [`data/models.json`](./data/models.json) — raw: `https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/models.json`
-- **AI Agent Reference (`llms-full.txt`):** https://costopslab.com/llms-full.txt
+## Direct Raw Data & Workflow Endpoints (No Auth, Free to Fetch)
+- **Live CSV (Pandas / DuckDB / Sheets):** [`data/llm-api-pricing.csv`](./data/llm-api-pricing.csv)  
+  `https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/llm-api-pricing.csv`
+- **Live Models JSON:** [`data/models.json`](./data/models.json)  
+  `https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/models.json`
+- **Historical AI API Price Index JSON (Daily Snapshots):** [`data/price-index-history.json`](./data/price-index-history.json)  
+  `https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/price-index-history.json`
+- **Model Lifecycle & Price Diff Log JSON:** [`data/price-changelog.json`](./data/price-changelog.json)  
+  `https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/price-changelog.json`
+- **Free 18-Node n8n Multi-Provider Spend Alert Workflow:** [`workflows/multi-provider-ai-cost-guard-v2.json`](./workflows/multi-provider-ai-cost-guard-v2.json)
 
-## Interactive Cost Calculators (Free Web Tools)
-- **[Live 470+ LLM API Cost Calculator](https://costopslab.com/)** — adjust requests/day, input/output tokens, and prompt cache hit rate.
-- **[Zapier vs Make vs Self-Hosted n8n Calculator](https://costopslab.com/calculators/automation-cost/)** — see when self-hosting cuts workflow bills by 90%+.
-- **[AI Voice Agent Cost Estimator](https://costopslab.com/calculators/ai-voice-agent-cost/)** — per-minute TCO across TTS, STT, telephony & LLM.
-- **[Daily LLM Price Change Radar](https://costopslab.com/price-changes/)** — track recent cuts and newly added models.
+## Quickstart Code Examples (Use Without Leaving Your Terminal)
+
+### JavaScript / TypeScript / Node.js (`fetch`)
+```js
+const URL = 'https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/models.json';
+const { syncedAt, priceIndex, models } = await (await fetch(URL)).json();
+
+// Estimate monthly cost for 5,000 reqs/day (2,000 in / 600 out tokens, 40% prompt cache hit)
+function estimateMonthlyUsd(model, reqPerDay = 5000, inTok = 2000, outTok = 600, cacheHit = 0.4) {
+  const reqMo = reqPerDay * 30;
+  const cacheRate = model.cacheReadPer1M ?? model.promptPer1M;
+  const inUsd = ((reqMo * inTok) / 1e6) * ((1 - cacheHit) * model.promptPer1M + cacheHit * cacheRate);
+  const outUsd = ((reqMo * outTok) / 1e6) * model.completionPer1M;
+  return Number((inUsd + outUsd).toFixed(2));
+}
+
+const sub1Dollar = models
+  .filter((m) => !m.isFree && !m.id.includes(':') && m.contextLength >= 128000 && m.blendedPer1M <= 1.0)
+  .map((m) => ({ id: m.id, monthlyUsd: estimateMonthlyUsd(m) }))
+  .sort((a, b) => a.monthlyUsd - b.monthlyUsd);
+
+console.log({ syncedAt, medianBlendedPer1M: priceIndex.medianBlendedPer1M, top5: sub1Dollar.slice(0, 5) });
+```
+
+### Python (`requests` or `pandas`)
+```python
+import pandas as pd
+
+CSV_URL = "https://raw.githubusercontent.com/leozhou8966-tech/llm-api-pricing-live/main/data/llm-api-pricing.csv"
+df = pd.read_csv(CSV_URL)
+
+# Filter canonical paid models with >= 200K context window and sort by 3:1 blended price
+paid_long_ctx = df[(~df["is_free"]) & (~df["id"].str.contains(":")) & (df["context_length"] >= 200_000)]
+print(paid_long_ctx[["id", "prompt_per_1m_usd", "completion_per_1m_usd", "cache_read_per_1m_usd", "blended_3to1_per_1m_usd"]]
+      .sort_values("blended_3to1_per_1m_usd")
+      .head(10)
+      .to_string(index=False))
+```
+
+## Data Schema Reference (`data/models.json`)
+
+| Field | Type | Description |
+| :--- | :--- | :--- |
+| `id` | `string` | Canonical provider/model slug (e.g. `anthropic/claude-sonnet-5.6`). Variants with `:` denote `:free`/`:extended` endpoints. |
+| `provider` | `string` | Upstream provider namespace (`openai`, `anthropic`, `google`, `deepseek`, etc.). |
+| `promptPer1M` | `number` | Standard uncached input price in USD per 1,000,000 tokens. |
+| `completionPer1M` | `number` | Output / completion price in USD per 1,000,000 tokens. |
+| `cacheReadPer1M` | `number \| null` | Discounted prompt-cache read price per 1M tokens (`null` if provider lists no cache discount). |
+| `blendedPer1M` | `number` | Standardized 3:1 input-to-output blended rate (`0.75 * promptPer1M + 0.25 * completionPer1M`). |
+| `contextLength` | `number` | Maximum context window in tokens. |
+| `firstSeen` | `string` | ISO date (`YYYY-MM-DD`) when the model first entered the dataset or upstream `created` timestamp. |
+
+## Free Interactive Web Calculators
+- **[AI Automation Project Profit & Margin Calculator](https://costopslab.com/calculators/ai-automation-profit/)** — stress-test monthly client retainer margins across LLM calls, retry loops, 2×–5× volume surges, and VPS/support costs.
+- **[Live 488+ LLM API Cost Calculator](https://costopslab.com/)** — adjust requests/day, input/output tokens, and prompt cache hit rate.
+- **[Zapier vs Make vs Self-Hosted n8n TCO Calculator](https://costopslab.com/calculators/automation-cost/)** — see when self-hosting cuts workflow bills by 90%+.
+- **[Free 18-Node n8n Multi-Provider Spend Guard](https://costopslab.com/templates/multi-provider-ai-cost-guard/)** — hourly OpenRouter + OpenAI + Anthropic spend alerts with 6h Slack/Telegram deduplication.
+- **[Daily LLM Price Change Radar & Historical Index](https://costopslab.com/price-changes/)** — track daily cuts, new launches, and standardized workload cost trends.
 
 ---
 
@@ -37,7 +97,7 @@ A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / 
 | **Gemini Helium** (`google/gemini-helium`) | google | $1.5 | $7.5 | $0.075 | 1,049K | [Calculate →](https://costopslab.com/pricing/google-gemini-helium/) |
 | **Nano Banana 3** (`google/gemini-nano-banana-3`) | google | $1.5 | $7.5 | — | 131K | [Calculate →](https://costopslab.com/pricing/google-gemini-nano-banana-3/) |
 | **Gemini 4 Neon** (`google/gemini-4-neon`) | google | $3 | $15 | $0.15 | 1,049K | [Calculate →](https://costopslab.com/pricing/google-gemini-4-neon/) |
-| **DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`) | deepseek | $0.034 | $0.46 | $0.012 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1214/) |
+| **DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`) | deepseek | $0.019 | $0.13 | $0.0006 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1214/) |
 | **DeepSeek V4.1 Flash 1017** (`deepseek/deepseek-v4.1-flash-1017`) | deepseek | $0.098 | $0.294 | $0.0029 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1017/) |
 | **DeepSeek V4.1 Flash** (`deepseek/deepseek-v4.1-flash`) | deepseek | $0.13 | $0.59 | $0.0020 | 1,049K | [Calculate →](https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash/) |
 | **Grok 4.7** (`x-ai/grok-4.7`) | x-ai | $2 | $6 | $0.5 | 500K | [Calculate →](https://costopslab.com/pricing/x-ai-grok-4-7/) |
@@ -64,8 +124,8 @@ A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / 
 | 3 | **Extract** (`scaledown/extract`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
 | 4 | **Gemma 3 4B** (`google/gemma-3-4b-it`) | [google](https://costopslab.com/models/google/) | $0.04 | $0.05 | **$0.043** | 131K |
 | 5 | **Llama 3 8B Lunaris** (`sao10k/l3-lunaris-8b`) | [sao10k](https://costopslab.com/models/sao10k/) | $0.04 | $0.05 | **$0.043** | 8K |
-| 6 | **Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`) | [thinkingmachines](https://costopslab.com/models/thinkingmachines/) | $0.025 | $0.099 | **$0.043** | 1,049K |
-| 7 | **Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning`) | [nvidia](https://costopslab.com/models/nvidia/) | $0.025 | $0.1 | **$0.044** | 262K |
+| 6 | **Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning`) | [nvidia](https://costopslab.com/models/nvidia/) | $0.025 | $0.1 | **$0.044** | 262K |
+| 7 | **DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`) | [deepseek](https://costopslab.com/models/deepseek/) | $0.019 | $0.13 | **$0.047** | 1,049K |
 | 8 | **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | [qwen](https://costopslab.com/models/qwen/) | $0.02 | $0.15 | **$0.052** | 1,049K |
 | 9 | **Solar Mini 4.5** (`upstage/solar-mini-4-5`) | [upstage](https://costopslab.com/models/upstage/) | $0.03 | $0.12 | **$0.052** | 524K |
 | 10 | **Qwen3.7 Flash** (`qwen/qwen3.7-flash`) | [qwen](https://costopslab.com/models/qwen/) | $0.03 | $0.13 | **$0.055** | 1,000K |
@@ -81,15 +141,16 @@ A minimal, MIT-licensed open dataset of public LLM API token pricing (**Input / 
 | 20 | **Granite 4.2 8B** (`ibm-granite/granite-4.2-8b`) | [ibm-granite](https://costopslab.com/models/ibm-granite/) | $0.06 | $0.15 | **$0.083** | 131K |
 | 21 | **Phi 4** (`microsoft/phi-4`) | [microsoft](https://costopslab.com/models/microsoft/) | $0.07 | $0.14 | **$0.087** | 16K |
 | 22 | **MythoMax 13B** (`gryphe/mythomax-l2-13b`) | [gryphe](https://costopslab.com/models/gryphe/) | $0.08 | $0.11 | **$0.087** | 4K |
-| 23 | **DeepSeek V4 Flash Latest** (`~deepseek/deepseek-v4-flash-latest`) | [~deepseek](https://costopslab.com/models/~deepseek/) | $0.06 | $0.18 | **$0.09** | 1,049K |
-| 24 | **DeepSeek V4 Flash 0731** (`deepseek/deepseek-v4-flash-0731`) | [deepseek](https://costopslab.com/models/deepseek/) | $0.06 | $0.18 | **$0.09** | 1,049K |
-| 25 | **Ternary Bonsai 2 9B** (`prism-ml/ternary-bonsai-2-9b`) | [prism-ml](https://costopslab.com/models/prism-ml/) | $0.08 | $0.13 | **$0.092** | 262K |
+| 23 | **DeepSeek V4 Flash 0731** (`deepseek/deepseek-v4-flash-0731`) | [deepseek](https://costopslab.com/models/deepseek/) | $0.06 | $0.18 | **$0.09** | 1,049K |
+| 24 | **Ternary Bonsai 2 9B** (`prism-ml/ternary-bonsai-2-9b`) | [prism-ml](https://costopslab.com/models/prism-ml/) | $0.08 | $0.13 | **$0.092** | 262K |
+| 25 | **Schematron V2 Small** (`inference-net/schematron-v2-small`) | [inference-net](https://costopslab.com/models/inference-net/) | $0.05 | $0.23 | **$0.095** | 128K |
 
 ---
 
-## Optional Self-Hosting & Spend-Cap Templates
+## Self-Hosting & Cost-Guard Templates
 - **[Free MIT n8n + Postgres + Caddy Starter](https://github.com/leozhou8966-tech/n8n-docker-caddy-starter)** — minimal Docker Compose setup for a $6/mo VPS (free, MIT).
-- **[Optional Paid Starter Kits ($19–$49)](https://costopslab.com/packs/)** (also on [Gumroad](https://costopslab.gumroad.com)) — adds automated Postgres backup scripts, a Cloudflare Worker daily USD spend-cap router, and 3 importable n8n workflows if you prefer not to wire those pieces from scratch.
+- **[Free 18-Node n8n Multi-Provider Spend Guard JSON](./workflows/multi-provider-ai-cost-guard-v2.json)** — import directly into n8n (free, MIT).
+- **[Optional Production Starter Kits ($19–$39)](https://costopslab.com/packs/)** (also on [Gumroad](https://costopslab.gumroad.com)) — adds automated Postgres backup + restore scripts, a Cloudflare Worker daily USD spend circuit-breaker & fallback router (supports SSE `stream: true`), and 3 operational n8n workflows.
 
 ## Embed Live Pricing Badges in Your README
 Copy-paste auto-updating SVG badges from **[costopslab.com/badges](https://costopslab.com/badges/)**.

@@ -1,9 +1,22 @@
 {
   "source": "OpenRouter Public Models API via CostOpsLab",
   "website": "https://costopslab.com",
-  "syncedAt": "2026-12-23T04:21:01.065Z",
+  "syncedAt": "2026-12-23T08:03:56.537Z",
   "totalModels": 488,
   "totalProviders": 67,
+  "priceIndex": {
+    "date": "2026-12-23",
+    "syncedAt": "2026-12-23T08:03:56.537Z",
+    "canonicalPaidCount": 324,
+    "medianBlendedPer1M": 0.75,
+    "p25BlendedPer1M": 0.2375,
+    "cheapestPaidPer1M": 0.0293,
+    "workloads": {
+      "supportBot5kDayUsd": 185.25,
+      "codingAgent1kDayUsd": 150,
+      "ragPipeline3kDayUsd": 222.3
+    }
+  },
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -16,7 +29,8 @@
       "blendedPer1M": 80,
       "cacheReadPer1M": 2,
       "isFree": false,
-      "created": 1797888342
+      "created": 1797888342,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "anthropic/claude-opus-5.6",
@@ -29,7 +43,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1797877359
+      "created": 1797877359,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "anthropic/claude-opus-5.6:batch",
@@ -42,7 +57,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1797877359
+      "created": 1797877359,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "anthropic/claude-sonnet-5.6",
@@ -55,7 +71,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1797877358
+      "created": 1797877358,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "anthropic/claude-sonnet-5.6:batch",
@@ -68,7 +85,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1797877358
+      "created": 1797877358,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "subquadratic/subq-savant-1.5",
@@ -81,7 +99,8 @@
       "blendedPer1M": 0.1,
       "cacheReadPer1M": 0.005,
       "isFree": false,
-      "created": 1797869677
+      "created": 1797869677,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "prime-intellect/intellect-4",
@@ -94,7 +113,8 @@
       "blendedPer1M": 0.175,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1797646072
+      "created": 1797646072,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "prime-intellect/intellect-4:free",
@@ -107,7 +127,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1797646072
+      "created": 1797646072,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "meta/muse-glimmer-1.5",
@@ -120,7 +141,8 @@
       "blendedPer1M": 0.525,
       "cacheReadPer1M": 0.04,
       "isFree": false,
-      "created": 1797630757
+      "created": 1797630757,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "~google/gemini-helium-latest",
@@ -133,7 +155,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1797612338
+      "created": 1797612338,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "google/gemini-helium",
@@ -146,7 +169,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1797612338
+      "created": 1797612338,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "google/gemini-helium:batch",
@@ -159,7 +183,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1797612338
+      "created": 1797612338,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -172,7 +197,8 @@
       "blendedPer1M": 0.123,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1797522689
+      "created": 1797522689,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "mistralai/mistral-5-nano",
@@ -185,7 +211,8 @@
       "blendedPer1M": 0.0615,
       "cacheReadPer1M": 0.005,
       "isFree": false,
-      "created": 1797522689
+      "created": 1797522689,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "nex-agi/nex-ic",
@@ -198,7 +225,8 @@
       "blendedPer1M": 1.05,
       "cacheReadPer1M": 0.012,
       "isFree": false,
-      "created": 1797504610
+      "created": 1797504610,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "google/lyria-4",
@@ -211,7 +239,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1797376078
+      "created": 1797376078,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "juice/juice-1",
@@ -224,7 +253,8 @@
       "blendedPer1M": 6.8,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1797368414
+      "created": 1797368414,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -232,12 +262,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "contextLength": 1048576,
-      "promptPer1M": 0.034,
-      "completionPer1M": 0.46,
-      "blendedPer1M": 0.1405,
-      "cacheReadPer1M": 0.012,
+      "promptPer1M": 0.019,
+      "completionPer1M": 0.13,
+      "blendedPer1M": 0.0467,
+      "cacheReadPer1M": 0.0006,
       "isFree": false,
-      "created": 1797250980
+      "created": 1797250980,
+      "firstSeen": "2026-12-14"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -245,12 +276,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "provider": "deepseek",
       "contextLength": 1048576,
-      "promptPer1M": 0.039,
-      "completionPer1M": 0.149,
-      "blendedPer1M": 0.0665,
-      "cacheReadPer1M": 0.002,
+      "promptPer1M": 0.033,
+      "completionPer1M": 0.127,
+      "blendedPer1M": 0.0565,
+      "cacheReadPer1M": 0.001,
       "isFree": false,
-      "created": 1797250980
+      "created": 1797250980,
+      "firstSeen": "2026-12-14"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -263,7 +295,8 @@
       "blendedPer1M": 0.7625,
       "cacheReadPer1M": 0.077,
       "isFree": false,
-      "created": 1797250980
+      "created": 1797250980,
+      "firstSeen": "2026-12-14"
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -276,7 +309,8 @@
       "blendedPer1M": 16,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1796996550
+      "created": 1796996550,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "openai/gpt-6.3-astra:batch",
@@ -289,7 +323,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1796996550
+      "created": 1796996550,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "google/gemini-nano-banana-3",
@@ -302,7 +337,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1796749366
+      "created": 1796749366,
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "google/gemini-nano-banana-3:batch",
@@ -315,7 +351,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1796749366
+      "created": 1796749366,
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -328,7 +365,8 @@
       "blendedPer1M": 0.14,
       "cacheReadPer1M": 0.002,
       "isFree": false,
-      "created": 1796741635
+      "created": 1796741635,
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -341,7 +379,8 @@
       "blendedPer1M": 0.0525,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1796350868
+      "created": 1796350868,
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "qwen/qwen4-35b-a3b:batch",
@@ -354,7 +393,8 @@
       "blendedPer1M": 0.0675,
       "cacheReadPer1M": 0.002,
       "isFree": false,
-      "created": 1796350868
+      "created": 1796350868,
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
@@ -367,7 +407,8 @@
       "blendedPer1M": 0.0655,
       "cacheReadPer1M": 0.0014,
       "isFree": false,
-      "created": 1796350868
+      "created": 1796350868,
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "minimax/minimax-m4",
@@ -380,7 +421,8 @@
       "blendedPer1M": 1.375,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1796311489
+      "created": 1796311489,
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -393,7 +435,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1796252847
+      "created": 1796252847,
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -406,7 +449,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1796248465
+      "created": 1796248465,
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "z-ai/glm-5.4",
@@ -419,7 +463,8 @@
       "blendedPer1M": 2.15,
       "cacheReadPer1M": 0.26,
       "isFree": false,
-      "created": 1796186836
+      "created": 1796186836,
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "amazon/ergo-1.0",
@@ -432,7 +477,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1796147413
+      "created": 1796147413,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "amazon/ergo-1.0:batch",
@@ -445,7 +491,8 @@
       "blendedPer1M": 0.6753,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1796147413
+      "created": 1796147413,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -458,7 +505,8 @@
       "blendedPer1M": 1.3,
       "cacheReadPer1M": 0.0285,
       "isFree": false,
-      "created": 1796147413
+      "created": 1796147413,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -471,7 +519,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1796133865
+      "created": 1796133865,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -484,7 +533,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1796076156
+      "created": 1796076156,
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "~google/gemini-neon-latest",
@@ -497,7 +547,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1796075579
+      "created": 1796075579,
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "~moonshotai/kimi-pro-latest",
@@ -505,12 +556,13 @@
       "name": "MoonshotAI: Kimi Pro Latest",
       "provider": "~moonshotai",
       "contextLength": 1048576,
-      "promptPer1M": 0.2298,
-      "completionPer1M": 8.991,
-      "blendedPer1M": 2.4201,
-      "cacheReadPer1M": 0.1721,
+      "promptPer1M": 0.3,
+      "completionPer1M": 8,
+      "blendedPer1M": 2.225,
+      "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1796047803
+      "created": 1796047803,
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "~moonshotai/kimi-pro-latest:tee",
@@ -523,7 +575,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1796047803
+      "created": 1796047803,
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "stepfun/step-5",
@@ -536,7 +589,8 @@
       "blendedPer1M": 1.425,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1796019325
+      "created": 1796019325,
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -549,7 +603,8 @@
       "blendedPer1M": 0.18,
       "cacheReadPer1M": 0.024,
       "isFree": false,
-      "created": 1795705284
+      "created": 1795705284,
+      "firstSeen": "2026-11-26"
     },
     {
       "id": "inclusionai/ling-3.2-air",
@@ -562,7 +617,8 @@
       "blendedPer1M": 0.625,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1795589560
+      "created": 1795589560,
+      "firstSeen": "2026-11-25"
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -575,7 +631,8 @@
       "blendedPer1M": 0.0525,
       "cacheReadPer1M": 0.003,
       "isFree": false,
-      "created": 1795562304
+      "created": 1795562304,
+      "firstSeen": "2026-11-24"
     },
     {
       "id": "upstage/solar-pro-4-contributor",
@@ -588,7 +645,8 @@
       "blendedPer1M": 0.1575,
       "cacheReadPer1M": 0.018,
       "isFree": false,
-      "created": 1795562304
+      "created": 1795562304,
+      "firstSeen": "2026-11-24"
     },
     {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -601,7 +659,8 @@
       "blendedPer1M": 0.625,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1795456634
+      "created": 1795456634,
+      "firstSeen": "2026-11-23"
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -609,12 +668,13 @@
       "name": "Thinking Machines: Inkling 2 Mini",
       "provider": "thinkingmachines",
       "contextLength": 1048576,
-      "promptPer1M": 0.0248,
-      "completionPer1M": 0.099,
-      "blendedPer1M": 0.0433,
-      "cacheReadPer1M": 0.0118,
+      "promptPer1M": 0.06,
+      "completionPer1M": 0.24,
+      "blendedPer1M": 0.105,
+      "cacheReadPer1M": 0.012,
       "isFree": false,
-      "created": 1795227585
+      "created": 1795227585,
+      "firstSeen": "2026-11-21"
     },
     {
       "id": "thinkingmachines/inkling-2-mini:tee",
@@ -627,7 +687,8 @@
       "blendedPer1M": 0.105,
       "cacheReadPer1M": 0.0284,
       "isFree": false,
-      "created": 1795227585
+      "created": 1795227585,
+      "firstSeen": "2026-11-21"
     },
     {
       "id": "radixark/daisyrose-27b",
@@ -640,7 +701,8 @@
       "blendedPer1M": 0.775,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1795222188
+      "created": 1795222188,
+      "firstSeen": "2026-11-21"
     },
     {
       "id": "mistralai/pixtral-large-2502",
@@ -653,7 +715,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1795135865
+      "created": 1795135865,
+      "firstSeen": "2026-11-20"
     },
     {
       "id": "google/gemini-4-neon",
@@ -666,7 +729,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1795006977
+      "created": 1795006977,
+      "firstSeen": "2026-11-18"
     },
     {
       "id": "google/gemini-4-neon:batch",
@@ -679,7 +743,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1795006977
+      "created": 1795006977,
+      "firstSeen": "2026-11-18"
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -692,7 +757,8 @@
       "blendedPer1M": 16,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1794938432
+      "created": 1794938432,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "openai/gpt-6.2-astra-pro:batch",
@@ -705,7 +771,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1794938432
+      "created": 1794938432,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "openai/gpt-6.2-astra",
@@ -718,7 +785,8 @@
       "blendedPer1M": 16,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1794938423
+      "created": 1794938423,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "openai/gpt-6.2-astra:batch",
@@ -731,7 +799,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1794938423
+      "created": 1794938423,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "openai/gpt-6.2-sol-pro",
@@ -744,7 +813,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1794938409
+      "created": 1794938409,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "openai/gpt-6.2-sol-pro:batch",
@@ -757,7 +827,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1794938409
+      "created": 1794938409,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -770,7 +841,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1794938371
+      "created": 1794938371,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "openai/gpt-6.2-sol:batch",
@@ -783,7 +855,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1794938371
+      "created": 1794938371,
+      "firstSeen": "2026-11-17"
     },
     {
       "id": "tencent/hy4-flash",
@@ -796,7 +869,8 @@
       "blendedPer1M": 0.1228,
       "cacheReadPer1M": 0.003,
       "isFree": false,
-      "created": 1794838706
+      "created": 1794838706,
+      "firstSeen": "2026-11-16"
     },
     {
       "id": "qwen/qwen4-max",
@@ -809,7 +883,8 @@
       "blendedPer1M": 2.1375,
       "cacheReadPer1M": 0.0713,
       "isFree": false,
-      "created": 1794795526
+      "created": 1794795526,
+      "firstSeen": "2026-11-16"
     },
     {
       "id": "inclusionai/ling-3.2-flash",
@@ -822,7 +897,8 @@
       "blendedPer1M": 0.45,
       "cacheReadPer1M": 0.06,
       "isFree": false,
-      "created": 1794591958
+      "created": 1794591958,
+      "firstSeen": "2026-11-13"
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -835,7 +911,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1794506460
+      "created": 1794506460,
+      "firstSeen": "2026-11-12"
     },
     {
       "id": "google/gemini-4-hydrogen:batch",
@@ -848,7 +925,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1794506460
+      "created": 1794506460,
+      "firstSeen": "2026-11-12"
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
@@ -861,7 +939,8 @@
       "blendedPer1M": 0.4925,
       "cacheReadPer1M": 0.028,
       "isFree": false,
-      "created": 1794333533
+      "created": 1794333533,
+      "firstSeen": "2026-11-10"
     },
     {
       "id": "baidu/ernie-light-dt-1.0-intl",
@@ -874,7 +953,8 @@
       "blendedPer1M": 1.8325,
       "cacheReadPer1M": 0.113,
       "isFree": false,
-      "created": 1794331260
+      "created": 1794331260,
+      "firstSeen": "2026-11-10"
     },
     {
       "id": "google/gemini-4-carbon",
@@ -887,7 +967,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1794326871
+      "created": 1794326871,
+      "firstSeen": "2026-11-10"
     },
     {
       "id": "google/gemini-4-carbon:batch",
@@ -900,7 +981,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1794326871
+      "created": 1794326871,
+      "firstSeen": "2026-11-10"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -913,7 +995,8 @@
       "blendedPer1M": 0.2375,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1794261847
+      "created": 1794261847,
+      "firstSeen": "2026-11-09"
     },
     {
       "id": "thinkingmachines/inkling-2-small:tee",
@@ -926,7 +1009,8 @@
       "blendedPer1M": 0.475,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1794261847
+      "created": 1794261847,
+      "firstSeen": "2026-11-09"
     },
     {
       "id": "anthropic/claude-fable-5.2",
@@ -939,7 +1023,8 @@
       "blendedPer1M": 16,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1794253781
+      "created": 1794253781,
+      "firstSeen": "2026-11-09"
     },
     {
       "id": "anthropic/claude-fable-5.2:batch",
@@ -952,7 +1037,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1794253781
+      "created": 1794253781,
+      "firstSeen": "2026-11-09"
     },
     {
       "id": "meta/muse-ember",
@@ -965,7 +1051,8 @@
       "blendedPer1M": 0.2,
       "cacheReadPer1M": 0.004,
       "isFree": false,
-      "created": 1794247648
+      "created": 1794247648,
+      "firstSeen": "2026-11-09"
     },
     {
       "id": "anthropic/claude-mythos-5.2",
@@ -978,7 +1065,8 @@
       "blendedPer1M": 16,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1794189415
+      "created": 1794189415,
+      "firstSeen": "2026-11-09"
     },
     {
       "id": "liquid/lfm-3-1.7b",
@@ -991,7 +1079,8 @@
       "blendedPer1M": 0.11,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1794009477
+      "created": 1794009477,
+      "firstSeen": "2026-11-06"
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -1004,7 +1093,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1794009477
+      "created": 1794009477,
+      "firstSeen": "2026-11-06"
     },
     {
       "id": "google/gemini-omni-1.2-flash",
@@ -1017,7 +1107,8 @@
       "blendedPer1M": 3.375,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1793898961
+      "created": 1793898961,
+      "firstSeen": "2026-11-05"
     },
     {
       "id": "kt/midm-k-3.0-pro",
@@ -1030,7 +1121,8 @@
       "blendedPer1M": 0.35,
       "cacheReadPer1M": 0.04,
       "isFree": false,
-      "created": 1793897701
+      "created": 1793897701,
+      "firstSeen": "2026-11-05"
     },
     {
       "id": "google/gemini-omni-1.1-flash",
@@ -1043,7 +1135,8 @@
       "blendedPer1M": 3.375,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1793825668
+      "created": 1793825668,
+      "firstSeen": "2026-11-04"
     },
     {
       "id": "ricursiveai/ripple-65b-preview",
@@ -1056,7 +1149,8 @@
       "blendedPer1M": 0.3,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1793818990
+      "created": 1793818990,
+      "firstSeen": "2026-11-04"
     },
     {
       "id": "tencent/hy4",
@@ -1069,7 +1163,8 @@
       "blendedPer1M": 0.6254,
       "cacheReadPer1M": 0.021,
       "isFree": false,
-      "created": 1793766031
+      "created": 1793766031,
+      "firstSeen": "2026-11-04"
     },
     {
       "id": "motif-technologies/motif-3",
@@ -1082,7 +1177,8 @@
       "blendedPer1M": 0.525,
       "cacheReadPer1M": 0.06,
       "isFree": false,
-      "created": 1793655334
+      "created": 1793655334,
+      "firstSeen": "2026-11-02"
     },
     {
       "id": "z-ai/glm-5.3-flashx-legal",
@@ -1095,7 +1191,8 @@
       "blendedPer1M": 0.59,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1793626154
+      "created": 1793626154,
+      "firstSeen": "2026-11-02"
     },
     {
       "id": "openai/gpt-5.6-cyber",
@@ -1108,7 +1205,8 @@
       "blendedPer1M": 28.125,
       "cacheReadPer1M": 1.25,
       "isFree": false,
-      "created": 1793287256
+      "created": 1793287256,
+      "firstSeen": "2026-10-29"
     },
     {
       "id": "anthropic/claude-mythos-5",
@@ -1121,7 +1219,8 @@
       "blendedPer1M": 20,
       "cacheReadPer1M": 1,
       "isFree": false,
-      "created": 1793287254
+      "created": 1793287254,
+      "firstSeen": "2026-10-29"
     },
     {
       "id": "anthropic/claude-mythos-5.1",
@@ -1134,7 +1233,8 @@
       "blendedPer1M": 20,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1793287252
+      "created": 1793287252,
+      "firstSeen": "2026-10-29"
     },
     {
       "id": "particle-ai/particle-1",
@@ -1147,7 +1247,8 @@
       "blendedPer1M": 0.1775,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1793207893
+      "created": 1793207893,
+      "firstSeen": "2026-10-28"
     },
     {
       "id": "particle-ai/particle-1:free",
@@ -1160,7 +1261,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1793207893
+      "created": 1793207893,
+      "firstSeen": "2026-10-28"
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -1173,7 +1275,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1793038556
+      "created": 1793038556,
+      "firstSeen": "2026-10-26"
     },
     {
       "id": "openai/gpt-6.1-terra-pro:batch",
@@ -1186,7 +1289,8 @@
       "blendedPer1M": 1,
       "cacheReadPer1M": 0.025,
       "isFree": false,
-      "created": 1793038556
+      "created": 1793038556,
+      "firstSeen": "2026-10-26"
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -1199,7 +1303,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1793038409
+      "created": 1793038409,
+      "firstSeen": "2026-10-26"
     },
     {
       "id": "openai/gpt-6.1-terra:batch",
@@ -1212,7 +1317,8 @@
       "blendedPer1M": 1,
       "cacheReadPer1M": 0.025,
       "isFree": false,
-      "created": 1793038409
+      "created": 1793038409,
+      "firstSeen": "2026-10-26"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -1220,12 +1326,13 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "provider": "moonshotai",
       "contextLength": 1048576,
-      "promptPer1M": 0.2298,
-      "completionPer1M": 8.991,
-      "blendedPer1M": 2.4201,
-      "cacheReadPer1M": 0.1721,
+      "promptPer1M": 0.3,
+      "completionPer1M": 8,
+      "blendedPer1M": 2.225,
+      "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1792778188
+      "created": 1792778188,
+      "firstSeen": "2026-10-23"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -1238,7 +1345,8 @@
       "blendedPer1M": 1.6747,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1792778188
+      "created": 1792778188,
+      "firstSeen": "2026-10-23"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:tee",
@@ -1251,7 +1359,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1792778188
+      "created": 1792778188,
+      "firstSeen": "2026-10-23"
     },
     {
       "id": "minimax/minimax-m3.1-flash",
@@ -1264,7 +1373,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1792379569
+      "created": 1792379569,
+      "firstSeen": "2026-10-19"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1277,7 +1387,8 @@
       "blendedPer1M": 0.147,
       "cacheReadPer1M": 0.0029,
       "isFree": false,
-      "created": 1792225624
+      "created": 1792225624,
+      "firstSeen": "2026-10-17"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -1290,7 +1401,8 @@
       "blendedPer1M": 0.0635,
       "cacheReadPer1M": 0.0029,
       "isFree": false,
-      "created": 1792225624
+      "created": 1792225624,
+      "firstSeen": "2026-10-17"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
@@ -1303,7 +1415,8 @@
       "blendedPer1M": 0.525,
       "cacheReadPer1M": 0.006,
       "isFree": false,
-      "created": 1792225624
+      "created": 1792225624,
+      "firstSeen": "2026-10-17"
     },
     {
       "id": "elorian/glimpse",
@@ -1316,7 +1429,8 @@
       "blendedPer1M": 1.2,
       "cacheReadPer1M": 0.06,
       "isFree": false,
-      "created": 1792206629
+      "created": 1792206629,
+      "firstSeen": "2026-10-17"
     },
     {
       "id": "reflection/beam-1.0-501b-a23b",
@@ -1329,7 +1443,8 @@
       "blendedPer1M": 0.1938,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1792160499
+      "created": 1792160499,
+      "firstSeen": "2026-10-16"
     },
     {
       "id": "prism-ml/ternary-bonsai-2-9b",
@@ -1342,7 +1457,8 @@
       "blendedPer1M": 0.0925,
       "cacheReadPer1M": 0.04,
       "isFree": false,
-      "created": 1792130995
+      "created": 1792130995,
+      "firstSeen": "2026-10-16"
     },
     {
       "id": "meta/muse-spark-open",
@@ -1355,7 +1471,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1792087069
+      "created": 1792087069,
+      "firstSeen": "2026-10-15"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
@@ -1368,7 +1485,8 @@
       "blendedPer1M": 0.23,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1792076662
+      "created": 1792076662,
+      "firstSeen": "2026-10-15"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -1381,7 +1499,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1792076662
+      "created": 1792076662,
+      "firstSeen": "2026-10-15"
     },
     {
       "id": "~unbiased/pareto-latest",
@@ -1394,7 +1513,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1791933050
+      "created": 1791933050,
+      "firstSeen": "2026-10-13"
     },
     {
       "id": "liquid/lfm-2.5-24b-a2b",
@@ -1407,7 +1527,8 @@
       "blendedPer1M": 0.2125,
       "cacheReadPer1M": 0.025,
       "isFree": false,
-      "created": 1791912025
+      "created": 1791912025,
+      "firstSeen": "2026-10-13"
     },
     {
       "id": "google/gemini-4-argon",
@@ -1420,7 +1541,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1791907477
+      "created": 1791907477,
+      "firstSeen": "2026-10-13"
     },
     {
       "id": "google/gemini-4-argon:batch",
@@ -1433,7 +1555,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1791907477
+      "created": 1791907477,
+      "firstSeen": "2026-10-13"
     },
     {
       "id": "scaledown/summarize",
@@ -1446,7 +1569,8 @@
       "blendedPer1M": 0.03,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1791893360
+      "created": 1791893360,
+      "firstSeen": "2026-10-13"
     },
     {
       "id": "scaledown/extract",
@@ -1459,7 +1583,8 @@
       "blendedPer1M": 0.03,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1791893351
+      "created": 1791893351,
+      "firstSeen": "2026-10-13"
     },
     {
       "id": "meta/muse-wonder",
@@ -1472,7 +1597,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1791807945
+      "created": 1791807945,
+      "firstSeen": "2026-10-12"
     },
     {
       "id": "anthropic/claude-haiku-5.5",
@@ -1485,7 +1611,8 @@
       "blendedPer1M": 0.2,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1791397883
+      "created": 1791397883,
+      "firstSeen": "2026-10-07"
     },
     {
       "id": "anthropic/claude-haiku-5.5:batch",
@@ -1498,7 +1625,8 @@
       "blendedPer1M": 0.1,
       "cacheReadPer1M": 0.005,
       "isFree": false,
-      "created": 1791397883
+      "created": 1791397883,
+      "firstSeen": "2026-10-07"
     },
     {
       "id": "google/gemini-nano-banana-2.1",
@@ -1511,7 +1639,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1791300825
+      "created": 1791300825,
+      "firstSeen": "2026-10-06"
     },
     {
       "id": "google/gemini-nano-banana-2.1:batch",
@@ -1524,7 +1653,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1791300825
+      "created": 1791300825,
+      "firstSeen": "2026-10-06"
     },
     {
       "id": "mistralai/mistral-large-4-0",
@@ -1537,7 +1667,8 @@
       "blendedPer1M": 1.05,
       "cacheReadPer1M": 0.07,
       "isFree": false,
-      "created": 1791294122
+      "created": 1791294122,
+      "firstSeen": "2026-10-06"
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -1550,7 +1681,8 @@
       "blendedPer1M": 0.1125,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1790950024
+      "created": 1790950024,
+      "firstSeen": "2026-10-02"
     },
     {
       "id": "openai/gpt-6.1-sol-pro",
@@ -1563,7 +1695,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1790702886
+      "created": 1790702886,
+      "firstSeen": "2026-09-29"
     },
     {
       "id": "openai/gpt-6.1-sol-pro:batch",
@@ -1576,7 +1709,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1790702886
+      "created": 1790702886,
+      "firstSeen": "2026-09-29"
     },
     {
       "id": "openai/gpt-6.1-sol",
@@ -1589,7 +1723,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1790702882
+      "created": 1790702882,
+      "firstSeen": "2026-09-29"
     },
     {
       "id": "openai/gpt-6.1-sol:batch",
@@ -1602,7 +1737,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1790702882
+      "created": 1790702882,
+      "firstSeen": "2026-09-29"
     },
     {
       "id": "anthropic/claude-sonnet-5.5",
@@ -1615,7 +1751,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1790618686
+      "created": 1790618686,
+      "firstSeen": "2026-09-28"
     },
     {
       "id": "anthropic/claude-sonnet-5.5:batch",
@@ -1628,7 +1765,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1790618686
+      "created": 1790618686,
+      "firstSeen": "2026-09-28"
     },
     {
       "id": "perceptron/perceptron-mk1.5",
@@ -1641,7 +1779,8 @@
       "blendedPer1M": 0.4875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1790352661
+      "created": 1790352661,
+      "firstSeen": "2026-09-25"
     },
     {
       "id": "fireworks/ember-1",
@@ -1654,7 +1793,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": 0.3,
       "isFree": false,
-      "created": 1790208461
+      "created": 1790208461,
+      "firstSeen": "2026-09-24"
     },
     {
       "id": "z-ai/glm-5.3-prime",
@@ -1667,7 +1807,8 @@
       "blendedPer1M": 2.58,
       "cacheReadPer1M": 0.336,
       "isFree": false,
-      "created": 1790199651
+      "created": 1790199651,
+      "firstSeen": "2026-09-23"
     },
     {
       "id": "qwen/qwen3.8-max-prime",
@@ -1680,7 +1821,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1790191228
+      "created": 1790191228,
+      "firstSeen": "2026-09-23"
     },
     {
       "id": "aion-labs/aion-3.5-mini",
@@ -1693,7 +1835,8 @@
       "blendedPer1M": 0.875,
       "cacheReadPer1M": 0.18,
       "isFree": false,
-      "created": 1790170962
+      "created": 1790170962,
+      "firstSeen": "2026-09-23"
     },
     {
       "id": "aion-labs/aion-3.5",
@@ -1706,7 +1849,8 @@
       "blendedPer1M": 3.75,
       "cacheReadPer1M": 0.75,
       "isFree": false,
-      "created": 1790170961
+      "created": 1790170961,
+      "firstSeen": "2026-09-23"
     },
     {
       "id": "cohere/command-a-plus",
@@ -1719,7 +1863,8 @@
       "blendedPer1M": 0.6,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1790102896
+      "created": 1790102896,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-luna-pro",
@@ -1732,7 +1877,8 @@
       "blendedPer1M": 0.2,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1790100791
+      "created": 1790100791,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-luna-pro:batch",
@@ -1745,7 +1891,8 @@
       "blendedPer1M": 0.1,
       "cacheReadPer1M": 0.005,
       "isFree": false,
-      "created": 1790100791
+      "created": 1790100791,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-luna",
@@ -1758,7 +1905,8 @@
       "blendedPer1M": 0.2,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1790100786
+      "created": 1790100786,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-luna:batch",
@@ -1771,7 +1919,8 @@
       "blendedPer1M": 0.1,
       "cacheReadPer1M": 0.005,
       "isFree": false,
-      "created": 1790100786
+      "created": 1790100786,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-sol-pro",
@@ -1784,7 +1933,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1790100781
+      "created": 1790100781,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-sol-pro:batch",
@@ -1797,7 +1947,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1790100781
+      "created": 1790100781,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-sol",
@@ -1810,7 +1961,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1790100775
+      "created": 1790100775,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "openai/gpt-6-sol:batch",
@@ -1823,7 +1975,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1790100775
+      "created": 1790100775,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "anthropic/claude-opus-5.5",
@@ -1836,7 +1989,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1790094732
+      "created": 1790094732,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "anthropic/claude-opus-5.5:batch",
@@ -1849,7 +2003,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1790094732
+      "created": 1790094732,
+      "firstSeen": "2026-09-22"
     },
     {
       "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
@@ -1862,7 +2017,8 @@
       "blendedPer1M": 5.4375,
       "cacheReadPer1M": 0.036,
       "isFree": false,
-      "created": 1790021267
+      "created": 1790021267,
+      "firstSeen": "2026-09-21"
     },
     {
       "id": "xiaomi/mimo-v2.6-flash",
@@ -1875,7 +2031,8 @@
       "blendedPer1M": 0.175,
       "cacheReadPer1M": 0.0028,
       "isFree": false,
-      "created": 1790021264
+      "created": 1790021264,
+      "firstSeen": "2026-09-21"
     },
     {
       "id": "xiaomi/mimo-v2.6-pro",
@@ -1888,7 +2045,8 @@
       "blendedPer1M": 0.5437,
       "cacheReadPer1M": 0.0036,
       "isFree": false,
-      "created": 1790021259
+      "created": 1790021259,
+      "firstSeen": "2026-09-21"
     },
     {
       "id": "x-ai/grok-4.7",
@@ -1901,7 +2059,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1790007541
+      "created": 1790007541,
+      "firstSeen": "2026-09-21"
     },
     {
       "id": "x-ai/grok-4.7:batch",
@@ -1914,7 +2073,8 @@
       "blendedPer1M": 2.4,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1790007541
+      "created": 1790007541,
+      "firstSeen": "2026-09-21"
     },
     {
       "id": "qwen/qwen3.8-omni-flash",
@@ -1927,7 +2087,8 @@
       "blendedPer1M": 0.23,
       "cacheReadPer1M": 0.016,
       "isFree": false,
-      "created": 1789959954
+      "created": 1789959954,
+      "firstSeen": "2026-09-21"
     },
     {
       "id": "prism-ml/ternary-bonsai-2-27b",
@@ -1940,7 +2101,8 @@
       "blendedPer1M": 0.1812,
       "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1789754046
+      "created": 1789754046,
+      "firstSeen": "2026-09-18"
     },
     {
       "id": "z-ai/glm-5.3-flashx",
@@ -1953,7 +2115,8 @@
       "blendedPer1M": 0.59,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1789744020
+      "created": 1789744020,
+      "firstSeen": "2026-09-18"
     },
     {
       "id": "~deepseek/deepseek-pro-latest",
@@ -1961,12 +2124,13 @@
       "name": "DeepSeek: DeepSeek Pro Latest",
       "provider": "~deepseek",
       "contextLength": 1048576,
-      "promptPer1M": 0.66,
-      "completionPer1M": 1.98,
-      "blendedPer1M": 0.99,
-      "cacheReadPer1M": 0.022,
+      "promptPer1M": 1.32,
+      "completionPer1M": 3.96,
+      "blendedPer1M": 1.98,
+      "cacheReadPer1M": 0.044,
       "isFree": false,
-      "created": 1789399174
+      "created": 1789399174,
+      "firstSeen": "2026-09-14"
     },
     {
       "id": "~deepseek/deepseek-flash-latest",
@@ -1974,12 +2138,13 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
       "contextLength": 1048576,
-      "promptPer1M": 0.034,
-      "completionPer1M": 0.46,
-      "blendedPer1M": 0.1405,
-      "cacheReadPer1M": 0.012,
+      "promptPer1M": 0.019,
+      "completionPer1M": 0.13,
+      "blendedPer1M": 0.0467,
+      "cacheReadPer1M": 0.0006,
       "isFree": false,
-      "created": 1789399150
+      "created": 1789399150,
+      "firstSeen": "2026-09-14"
     },
     {
       "id": "~deepseek/deepseek-flash-latest:tee",
@@ -1992,7 +2157,8 @@
       "blendedPer1M": 0.7625,
       "cacheReadPer1M": 0.077,
       "isFree": false,
-      "created": 1789399150
+      "created": 1789399150,
+      "firstSeen": "2026-09-14"
     },
     {
       "id": "inference-net/schematron-v2-turbo",
@@ -2005,7 +2171,8 @@
       "blendedPer1M": 0.06,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1789176949
+      "created": 1789176949,
+      "firstSeen": "2026-09-12"
     },
     {
       "id": "inference-net/schematron-v2-small",
@@ -2018,7 +2185,8 @@
       "blendedPer1M": 0.095,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1789176933
+      "created": 1789176933,
+      "firstSeen": "2026-09-12"
     },
     {
       "id": "~openai/gpt-astra-latest",
@@ -2031,7 +2199,8 @@
       "blendedPer1M": 16,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1789130932
+      "created": 1789130932,
+      "firstSeen": "2026-09-11"
     },
     {
       "id": "~openai/gpt-sol-latest",
@@ -2044,7 +2213,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1789130928
+      "created": 1789130928,
+      "firstSeen": "2026-09-11"
     },
     {
       "id": "~openai/gpt-terra-latest",
@@ -2057,7 +2227,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1789130925
+      "created": 1789130925,
+      "firstSeen": "2026-09-11"
     },
     {
       "id": "~openai/gpt-luna-latest",
@@ -2070,7 +2241,8 @@
       "blendedPer1M": 0.2,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1789130922
+      "created": 1789130922,
+      "firstSeen": "2026-09-11"
     },
     {
       "id": "sakana/fugu-ultra-v2",
@@ -2083,7 +2255,8 @@
       "blendedPer1M": 11.25,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1789105383
+      "created": 1789105383,
+      "firstSeen": "2026-09-11"
     },
     {
       "id": "sakana/fugu-max",
@@ -2096,7 +2269,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1789104771
+      "created": 1789104771,
+      "firstSeen": "2026-09-11"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -2109,7 +2283,8 @@
       "blendedPer1M": 0.245,
       "cacheReadPer1M": 0.002,
       "isFree": false,
-      "created": 1789021285
+      "created": 1789021285,
+      "firstSeen": "2026-09-10"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -2122,7 +2297,8 @@
       "blendedPer1M": 0.075,
       "cacheReadPer1M": 0.004,
       "isFree": false,
-      "created": 1789021285
+      "created": 1789021285,
+      "firstSeen": "2026-09-10"
     },
     {
       "id": "openai/gpt-6-astra",
@@ -2135,7 +2311,8 @@
       "blendedPer1M": 20,
       "cacheReadPer1M": 1,
       "isFree": false,
-      "created": 1788552838
+      "created": 1788552838,
+      "firstSeen": "2026-09-04"
     },
     {
       "id": "openai/gpt-6-astra:batch",
@@ -2148,7 +2325,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1788552838
+      "created": 1788552838,
+      "firstSeen": "2026-09-04"
     },
     {
       "id": "openai/gpt-6-astra-pro",
@@ -2161,7 +2339,8 @@
       "blendedPer1M": 20,
       "cacheReadPer1M": 1,
       "isFree": false,
-      "created": 1788552835
+      "created": 1788552835,
+      "firstSeen": "2026-09-04"
     },
     {
       "id": "openai/gpt-6-astra-pro:batch",
@@ -2174,7 +2353,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1788552835
+      "created": 1788552835,
+      "firstSeen": "2026-09-04"
     },
     {
       "id": "qwen/qwen3.8-max-0902",
@@ -2187,7 +2367,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1788469704
+      "created": 1788469704,
+      "firstSeen": "2026-09-03"
     },
     {
       "id": "qwen/qwen3.8-max-0902:batch",
@@ -2200,7 +2381,8 @@
       "blendedPer1M": 1.725,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1788469704
+      "created": 1788469704,
+      "firstSeen": "2026-09-03"
     },
     {
       "id": "meta/muse-spark-1.3",
@@ -2213,7 +2395,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1788378359
+      "created": 1788378359,
+      "firstSeen": "2026-09-02"
     },
     {
       "id": "google/gemini-3.8-flash",
@@ -2226,7 +2409,8 @@
       "blendedPer1M": 1.65,
       "cacheReadPer1M": 0.0825,
       "isFree": false,
-      "created": 1788362056
+      "created": 1788362056,
+      "firstSeen": "2026-09-02"
     },
     {
       "id": "google/gemini-3.8-flash:batch",
@@ -2239,7 +2423,8 @@
       "blendedPer1M": 0.75,
       "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1788362056
+      "created": 1788362056,
+      "firstSeen": "2026-09-02"
     },
     {
       "id": "anthropic/claude-fable-5.1",
@@ -2252,7 +2437,8 @@
       "blendedPer1M": 20,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1788285838
+      "created": 1788285838,
+      "firstSeen": "2026-09-01"
     },
     {
       "id": "anthropic/claude-fable-5.1:batch",
@@ -2265,7 +2451,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.125,
       "isFree": false,
-      "created": 1788285838
+      "created": 1788285838,
+      "firstSeen": "2026-09-01"
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -2278,7 +2465,8 @@
       "blendedPer1M": 0.0825,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1788206780
+      "created": 1788206780,
+      "firstSeen": "2026-08-31"
     },
     {
       "id": "~z-ai/glm-flash-latest",
@@ -2291,7 +2479,8 @@
       "blendedPer1M": 0.1187,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1787817633
+      "created": 1787817633,
+      "firstSeen": "2026-08-27"
     },
     {
       "id": "~z-ai/glm-flash-latest:tee",
@@ -2304,7 +2493,8 @@
       "blendedPer1M": 0.185,
       "cacheReadPer1M": 0.012,
       "isFree": false,
-      "created": 1787817633
+      "created": 1787817633,
+      "firstSeen": "2026-08-27"
     },
     {
       "id": "qwen/qwen3.8-flash",
@@ -2317,7 +2507,8 @@
       "blendedPer1M": 0.23,
       "cacheReadPer1M": 0.016,
       "isFree": false,
-      "created": 1787773060
+      "created": 1787773060,
+      "firstSeen": "2026-08-26"
     },
     {
       "id": "z-ai/glm-5.3-flash",
@@ -2330,7 +2521,8 @@
       "blendedPer1M": 0.1187,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1787752741
+      "created": 1787752741,
+      "firstSeen": "2026-08-26"
     },
     {
       "id": "z-ai/glm-5.3-flash:batch",
@@ -2343,7 +2535,8 @@
       "blendedPer1M": 0.0343,
       "cacheReadPer1M": 0.009,
       "isFree": false,
-      "created": 1787752741
+      "created": 1787752741,
+      "firstSeen": "2026-08-26"
     },
     {
       "id": "z-ai/glm-5.3-flash:tee",
@@ -2356,7 +2549,8 @@
       "blendedPer1M": 0.185,
       "cacheReadPer1M": 0.012,
       "isFree": false,
-      "created": 1787752741
+      "created": 1787752741,
+      "firstSeen": "2026-08-26"
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -2369,7 +2563,8 @@
       "blendedPer1M": 0.3234,
       "cacheReadPer1M": 0.0069,
       "isFree": false,
-      "created": 1787311563
+      "created": 1787311563,
+      "firstSeen": "2026-08-21"
     },
     {
       "id": "tencent/hy-mt2-1.8b",
@@ -2382,7 +2577,8 @@
       "blendedPer1M": 0.0772,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1787231581
+      "created": 1787231581,
+      "firstSeen": "2026-08-20"
     },
     {
       "id": "tencent/hy-mt2-30b-a3b",
@@ -2395,7 +2591,8 @@
       "blendedPer1M": 0.1292,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1787231561
+      "created": 1787231561,
+      "firstSeen": "2026-08-20"
     },
     {
       "id": "~z-ai/glm-latest",
@@ -2408,7 +2605,8 @@
       "blendedPer1M": 2.15,
       "cacheReadPer1M": 0.26,
       "isFree": false,
-      "created": 1787151053
+      "created": 1787151053,
+      "firstSeen": "2026-08-19"
     },
     {
       "id": "~z-ai/glm-latest:free",
@@ -2421,7 +2619,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1787151053
+      "created": 1787151053,
+      "firstSeen": "2026-08-19"
     },
     {
       "id": "~z-ai/glm-latest:tee",
@@ -2434,7 +2633,8 @@
       "blendedPer1M": 2.7875,
       "cacheReadPer1M": 0.45,
       "isFree": false,
-      "created": 1787151053
+      "created": 1787151053,
+      "firstSeen": "2026-08-19"
     },
     {
       "id": "tencent/hy-mt2-7b",
@@ -2447,7 +2647,8 @@
       "blendedPer1M": 0.1292,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1787148797
+      "created": 1787148797,
+      "firstSeen": "2026-08-19"
     },
     {
       "id": "z-ai/glm-5.3",
@@ -2460,7 +2661,8 @@
       "blendedPer1M": 0.4466,
       "cacheReadPer1M": 0.0765,
       "isFree": false,
-      "created": 1787086655
+      "created": 1787086655,
+      "firstSeen": "2026-08-18"
     },
     {
       "id": "z-ai/glm-5.3:batch",
@@ -2473,7 +2675,8 @@
       "blendedPer1M": 0.5223,
       "cacheReadPer1M": 0.061,
       "isFree": false,
-      "created": 1787086655
+      "created": 1787086655,
+      "firstSeen": "2026-08-18"
     },
     {
       "id": "z-ai/glm-5.3:free",
@@ -2486,7 +2689,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1787086655
+      "created": 1787086655,
+      "firstSeen": "2026-08-18"
     },
     {
       "id": "z-ai/glm-5.3:tee",
@@ -2499,7 +2703,8 @@
       "blendedPer1M": 2.7875,
       "cacheReadPer1M": 0.45,
       "isFree": false,
-      "created": 1787086655
+      "created": 1787086655,
+      "firstSeen": "2026-08-18"
     },
     {
       "id": "qwen/qwen3.8-27b",
@@ -2512,7 +2717,8 @@
       "blendedPer1M": 0.535,
       "cacheReadPer1M": 0.059,
       "isFree": false,
-      "created": 1786722910
+      "created": 1786722910,
+      "firstSeen": "2026-08-14"
     },
     {
       "id": "qwen/qwen3.8-27b:batch",
@@ -2525,7 +2731,8 @@
       "blendedPer1M": 0.62,
       "cacheReadPer1M": 0.04,
       "isFree": false,
-      "created": 1786722910
+      "created": 1786722910,
+      "firstSeen": "2026-08-14"
     },
     {
       "id": "qwen/qwen3.8-27b:tee",
@@ -2538,7 +2745,8 @@
       "blendedPer1M": 0.3425,
       "cacheReadPer1M": 0.0163,
       "isFree": false,
-      "created": 1786722910
+      "created": 1786722910,
+      "firstSeen": "2026-08-14"
     },
     {
       "id": "google/gemini-3.7-flash",
@@ -2551,7 +2759,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1786640581
+      "created": 1786640581,
+      "firstSeen": "2026-08-13"
     },
     {
       "id": "google/gemini-3.7-flash:batch",
@@ -2564,7 +2773,8 @@
       "blendedPer1M": 0.75,
       "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1786640581
+      "created": 1786640581,
+      "firstSeen": "2026-08-13"
     },
     {
       "id": "bytedance-seed/seed-2-1-turbo",
@@ -2577,7 +2787,8 @@
       "blendedPer1M": 1,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1786552176
+      "created": 1786552176,
+      "firstSeen": "2026-08-12"
     },
     {
       "id": "qwen/qwen3.8-2.4t-a95b",
@@ -2590,7 +2801,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1786551702
+      "created": 1786551702,
+      "firstSeen": "2026-08-12"
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -2598,12 +2810,13 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "provider": "deepseek",
       "contextLength": 1048576,
-      "promptPer1M": 0.66,
-      "completionPer1M": 1.98,
-      "blendedPer1M": 0.99,
-      "cacheReadPer1M": 0.022,
+      "promptPer1M": 1.32,
+      "completionPer1M": 3.96,
+      "blendedPer1M": 1.98,
+      "cacheReadPer1M": 0.044,
       "isFree": false,
-      "created": 1786549364
+      "created": 1786549364,
+      "firstSeen": "2026-08-12"
     },
     {
       "id": "x-ai/grok-4.6",
@@ -2616,7 +2829,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1786548957
+      "created": 1786548957,
+      "firstSeen": "2026-08-12"
     },
     {
       "id": "x-ai/grok-4.6:batch",
@@ -2629,7 +2843,8 @@
       "blendedPer1M": 2.4,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1786548957
+      "created": 1786548957,
+      "firstSeen": "2026-08-12"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning",
@@ -2642,7 +2857,8 @@
       "blendedPer1M": 0.0438,
       "cacheReadPer1M": 0.005,
       "isFree": false,
-      "created": 1786452751
+      "created": 1786452751,
+      "firstSeen": "2026-08-11"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -2655,7 +2871,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1786452751
+      "created": 1786452751,
+      "firstSeen": "2026-08-11"
     },
     {
       "id": "sakana/sakana-namazu",
@@ -2668,7 +2885,8 @@
       "blendedPer1M": 2.925,
       "cacheReadPer1M": 0.3,
       "isFree": false,
-      "created": 1786410129
+      "created": 1786410129,
+      "firstSeen": "2026-08-11"
     },
     {
       "id": "upstage/solar-pro4",
@@ -2681,7 +2899,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1786371636
+      "created": 1786371636,
+      "firstSeen": "2026-08-10"
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -2694,7 +2913,8 @@
       "blendedPer1M": 0.525,
       "cacheReadPer1M": 0.04,
       "isFree": false,
-      "created": 1786302394
+      "created": 1786302394,
+      "firstSeen": "2026-08-09"
     },
     {
       "id": "meta/muse-glimmer-30b:batch",
@@ -2707,7 +2927,8 @@
       "blendedPer1M": 0.42,
       "cacheReadPer1M": 0.032,
       "isFree": false,
-      "created": 1786302394
+      "created": 1786302394,
+      "firstSeen": "2026-08-09"
     },
     {
       "id": "meta/muse-spark-1.2",
@@ -2720,7 +2941,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1785959287
+      "created": 1785959287,
+      "firstSeen": "2026-08-05"
     },
     {
       "id": "~deepseek/deepseek-v4-flash-latest",
@@ -2733,7 +2955,8 @@
       "blendedPer1M": 0.09,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1785606009
+      "created": 1785606009,
+      "firstSeen": "2026-08-01"
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731",
@@ -2746,7 +2969,8 @@
       "blendedPer1M": 0.09,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1785478908
+      "created": 1785478908,
+      "firstSeen": "2026-07-31"
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
@@ -2759,7 +2983,8 @@
       "blendedPer1M": 0.072,
       "cacheReadPer1M": 0.012,
       "isFree": false,
-      "created": 1785478908
+      "created": 1785478908,
+      "firstSeen": "2026-07-31"
     },
     {
       "id": "thinkingmachines/inkling-small",
@@ -2772,7 +2997,8 @@
       "blendedPer1M": 0.6375,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1785443117
+      "created": 1785443117,
+      "firstSeen": "2026-07-30"
     },
     {
       "id": "thinkingmachines/inkling-small:batch",
@@ -2785,7 +3011,8 @@
       "blendedPer1M": 0.51,
       "cacheReadPer1M": 0.08,
       "isFree": false,
-      "created": 1785443117
+      "created": 1785443117,
+      "firstSeen": "2026-07-30"
     },
     {
       "id": "qwen/qwen3.7-flash",
@@ -2798,7 +3025,8 @@
       "blendedPer1M": 0.055,
       "cacheReadPer1M": 0.006,
       "isFree": false,
-      "created": 1785190561
+      "created": 1785190561,
+      "firstSeen": "2026-07-27"
     },
     {
       "id": "anthropic/claude-opus-5",
@@ -2811,7 +3039,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1784912544
+      "created": 1784912544,
+      "firstSeen": "2026-07-24"
     },
     {
       "id": "anthropic/claude-opus-5:batch",
@@ -2824,7 +3053,8 @@
       "blendedPer1M": 5,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1784912544
+      "created": 1784912544,
+      "firstSeen": "2026-07-24"
     },
     {
       "id": "google/gemini-3.6-flash",
@@ -2837,7 +3067,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1784646733
+      "created": 1784646733,
+      "firstSeen": "2026-07-21"
     },
     {
       "id": "google/gemini-3.6-flash:batch",
@@ -2850,7 +3081,8 @@
       "blendedPer1M": 0.75,
       "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1784646733
+      "created": 1784646733,
+      "firstSeen": "2026-07-21"
     },
     {
       "id": "google/gemini-3.5-flash-lite",
@@ -2863,7 +3095,8 @@
       "blendedPer1M": 0.85,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1784646726
+      "created": 1784646726,
+      "firstSeen": "2026-07-21"
     },
     {
       "id": "google/gemini-3.5-flash-lite:batch",
@@ -2876,7 +3109,8 @@
       "blendedPer1M": 0.425,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1784646726
+      "created": 1784646726,
+      "firstSeen": "2026-07-21"
     },
     {
       "id": "thinkingmachines/inkling",
@@ -2889,7 +3123,8 @@
       "blendedPer1M": 2.15,
       "cacheReadPer1M": 0.27,
       "isFree": false,
-      "created": 1784325956
+      "created": 1784325956,
+      "firstSeen": "2026-07-17"
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -2902,7 +3137,8 @@
       "blendedPer1M": 4.119,
       "cacheReadPer1M": 0.182,
       "isFree": false,
-      "created": 1784215858
+      "created": 1784215858,
+      "firstSeen": "2026-07-16"
     },
     {
       "id": "moonshotai/kimi-k3:batch",
@@ -2915,7 +3151,8 @@
       "blendedPer1M": 4.56,
       "cacheReadPer1M": 0.228,
       "isFree": false,
-      "created": 1784215858
+      "created": 1784215858,
+      "firstSeen": "2026-07-16"
     },
     {
       "id": "moonshotai/kimi-k3:tee",
@@ -2928,7 +3165,8 @@
       "blendedPer1M": 3.7625,
       "cacheReadPer1M": 0.14,
       "isFree": false,
-      "created": 1784215858
+      "created": 1784215858,
+      "firstSeen": "2026-07-16"
     },
     {
       "id": "meta/muse-spark-1.1",
@@ -2941,7 +3179,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1784215741
+      "created": 1784215741,
+      "firstSeen": "2026-07-16"
     },
     {
       "id": "openai/gpt-5.6-luna-pro",
@@ -2954,7 +3193,8 @@
       "blendedPer1M": 0.45,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1783590867
+      "created": 1783590867,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-luna-pro:batch",
@@ -2967,7 +3207,8 @@
       "blendedPer1M": 0.225,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1783590867
+      "created": 1783590867,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-luna",
@@ -2980,7 +3221,8 @@
       "blendedPer1M": 0.45,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1783590864
+      "created": 1783590864,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-luna:batch",
@@ -2993,7 +3235,8 @@
       "blendedPer1M": 0.225,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1783590864
+      "created": 1783590864,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-terra-pro",
@@ -3006,7 +3249,8 @@
       "blendedPer1M": 4.5,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1783590861
+      "created": 1783590861,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-terra-pro:batch",
@@ -3019,7 +3263,8 @@
       "blendedPer1M": 2.25,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1783590861
+      "created": 1783590861,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-terra",
@@ -3032,7 +3277,8 @@
       "blendedPer1M": 4.5,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1783590857
+      "created": 1783590857,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-terra:batch",
@@ -3045,7 +3291,8 @@
       "blendedPer1M": 2.25,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1783590857
+      "created": 1783590857,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-sol-pro",
@@ -3058,7 +3305,8 @@
       "blendedPer1M": 11.25,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1783590854
+      "created": 1783590854,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-sol-pro:batch",
@@ -3071,7 +3319,8 @@
       "blendedPer1M": 5.625,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1783590854
+      "created": 1783590854,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -3084,7 +3333,8 @@
       "blendedPer1M": 12.375,
       "cacheReadPer1M": 0.55,
       "isFree": false,
-      "created": 1783590850
+      "created": 1783590850,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "openai/gpt-5.6-sol:batch",
@@ -3097,7 +3347,8 @@
       "blendedPer1M": 5.625,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1783590850
+      "created": 1783590850,
+      "firstSeen": "2026-07-09"
     },
     {
       "id": "x-ai/grok-4.5",
@@ -3110,7 +3361,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.3,
       "isFree": false,
-      "created": 1783523154
+      "created": 1783523154,
+      "firstSeen": "2026-07-08"
     },
     {
       "id": "~x-ai/grok-latest",
@@ -3123,7 +3375,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1783519360
+      "created": 1783519360,
+      "firstSeen": "2026-07-08"
     },
     {
       "id": "aion-labs/aion-3.0-mini",
@@ -3136,7 +3389,8 @@
       "blendedPer1M": 0.875,
       "cacheReadPer1M": 0.18,
       "isFree": false,
-      "created": 1783443096
+      "created": 1783443096,
+      "firstSeen": "2026-07-07"
     },
     {
       "id": "aion-labs/aion-3.0",
@@ -3149,7 +3403,8 @@
       "blendedPer1M": 3.75,
       "cacheReadPer1M": 0.75,
       "isFree": false,
-      "created": 1783443095
+      "created": 1783443095,
+      "firstSeen": "2026-07-07"
     },
     {
       "id": "anthropic/claude-sonnet-5",
@@ -3162,7 +3417,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1782843083
+      "created": 1782843083,
+      "firstSeen": "2026-06-30"
     },
     {
       "id": "anthropic/claude-sonnet-5:batch",
@@ -3175,7 +3431,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1782843083
+      "created": 1782843083,
+      "firstSeen": "2026-06-30"
     },
     {
       "id": "google/gemini-3.1-flash-lite-image",
@@ -3188,7 +3445,8 @@
       "blendedPer1M": 0.5625,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1782837225
+      "created": 1782837225,
+      "firstSeen": "2026-06-30"
     },
     {
       "id": "google/gemini-3.1-flash-lite-image:batch",
@@ -3201,7 +3459,8 @@
       "blendedPer1M": 0.2813,
       "cacheReadPer1M": 0.0125,
       "isFree": false,
-      "created": 1782837225
+      "created": 1782837225,
+      "firstSeen": "2026-06-30"
     },
     {
       "id": "sakana/fugu-ultra",
@@ -3214,7 +3473,8 @@
       "blendedPer1M": 11.25,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1782276303
+      "created": 1782276303,
+      "firstSeen": "2026-06-24"
     },
     {
       "id": "google/gemini-3.1-flash-image",
@@ -3227,7 +3487,8 @@
       "blendedPer1M": 1.125,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1781754065
+      "created": 1781754065,
+      "firstSeen": "2026-06-18"
     },
     {
       "id": "google/gemini-3-pro-image",
@@ -3240,7 +3501,8 @@
       "blendedPer1M": 4.5,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1781754054
+      "created": 1781754054,
+      "firstSeen": "2026-06-18"
     },
     {
       "id": "z-ai/glm-5.2",
@@ -3253,7 +3515,8 @@
       "blendedPer1M": 1.07,
       "cacheReadPer1M": 0.14,
       "isFree": false,
-      "created": 1781631930
+      "created": 1781631930,
+      "firstSeen": "2026-06-16"
     },
     {
       "id": "moonshotai/kimi-k2.7-code",
@@ -3266,7 +3529,8 @@
       "blendedPer1M": 1.3475,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1781266361
+      "created": 1781266361,
+      "firstSeen": "2026-06-12"
     },
     {
       "id": "~anthropic/claude-fable-latest",
@@ -3279,7 +3543,8 @@
       "blendedPer1M": 16,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1781029944
+      "created": 1781029944,
+      "firstSeen": "2026-06-09"
     },
     {
       "id": "anthropic/claude-fable-5",
@@ -3292,7 +3557,8 @@
       "blendedPer1M": 20,
       "cacheReadPer1M": 1,
       "isFree": false,
-      "created": 1781007515
+      "created": 1781007515,
+      "firstSeen": "2026-06-09"
     },
     {
       "id": "anthropic/claude-fable-5:batch",
@@ -3305,7 +3571,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1781007515
+      "created": 1781007515,
+      "firstSeen": "2026-06-09"
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -3318,7 +3585,8 @@
       "blendedPer1M": 0.525,
       "cacheReadPer1M": 0.06,
       "isFree": false,
-      "created": 1780551208
+      "created": 1780551208,
+      "firstSeen": "2026-06-04"
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -3331,7 +3599,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1780551208
+      "created": 1780551208,
+      "firstSeen": "2026-06-04"
     },
     {
       "id": "qwen/qwen3.7-plus",
@@ -3344,7 +3613,8 @@
       "blendedPer1M": 0.56,
       "cacheReadPer1M": 0.064,
       "isFree": false,
-      "created": 1780491783
+      "created": 1780491783,
+      "firstSeen": "2026-06-03"
     },
     {
       "id": "qwen/qwen3.7-plus:batch",
@@ -3357,7 +3627,8 @@
       "blendedPer1M": 0.4025,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1780491783
+      "created": 1780491783,
+      "firstSeen": "2026-06-03"
     },
     {
       "id": "minimax/minimax-m3",
@@ -3370,7 +3641,8 @@
       "blendedPer1M": 0.525,
       "cacheReadPer1M": 0.06,
       "isFree": false,
-      "created": 1780245374
+      "created": 1780245374,
+      "firstSeen": "2026-05-31"
     },
     {
       "id": "minimax/minimax-m3:batch",
@@ -3383,7 +3655,8 @@
       "blendedPer1M": 0.388,
       "cacheReadPer1M": 0.0448,
       "isFree": false,
-      "created": 1780245374
+      "created": 1780245374,
+      "firstSeen": "2026-05-31"
     },
     {
       "id": "stepfun/step-3.7-flash",
@@ -3396,7 +3669,8 @@
       "blendedPer1M": 0.4375,
       "cacheReadPer1M": 0.04,
       "isFree": false,
-      "created": 1779985069
+      "created": 1779985069,
+      "firstSeen": "2026-05-28"
     },
     {
       "id": "anthropic/claude-opus-4.8",
@@ -3409,7 +3683,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1779905091
+      "created": 1779905091,
+      "firstSeen": "2026-05-27"
     },
     {
       "id": "anthropic/claude-opus-4.8:batch",
@@ -3422,7 +3697,8 @@
       "blendedPer1M": 5,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1779905091
+      "created": 1779905091,
+      "firstSeen": "2026-05-27"
     },
     {
       "id": "qwen/qwen3.7-max",
@@ -3435,7 +3711,8 @@
       "blendedPer1M": 2.2125,
       "cacheReadPer1M": 0.295,
       "isFree": false,
-      "created": 1779376861
+      "created": 1779376861,
+      "firstSeen": "2026-05-21"
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -3448,7 +3725,8 @@
       "blendedPer1M": 3.375,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1779193800
+      "created": 1779193800,
+      "firstSeen": "2026-05-19"
     },
     {
       "id": "google/gemini-3.5-flash:batch",
@@ -3461,7 +3739,8 @@
       "blendedPer1M": 1.6875,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1779193800
+      "created": 1779193800,
+      "firstSeen": "2026-05-19"
     },
     {
       "id": "perceptron/perceptron-mk1",
@@ -3474,7 +3753,8 @@
       "blendedPer1M": 0.4875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1778597029
+      "created": 1778597029,
+      "firstSeen": "2026-05-12"
     },
     {
       "id": "google/gemini-3.1-flash-lite",
@@ -3487,7 +3767,8 @@
       "blendedPer1M": 0.5625,
       "cacheReadPer1M": 0.025,
       "isFree": false,
-      "created": 1778168828
+      "created": 1778168828,
+      "firstSeen": "2026-05-07"
     },
     {
       "id": "google/gemini-3.1-flash-lite:batch",
@@ -3500,7 +3781,8 @@
       "blendedPer1M": 0.2813,
       "cacheReadPer1M": 0.0125,
       "isFree": false,
-      "created": 1778168828
+      "created": 1778168828,
+      "firstSeen": "2026-05-07"
     },
     {
       "id": "openai/gpt-chat-latest",
@@ -3513,7 +3795,8 @@
       "blendedPer1M": 11.25,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1778000212
+      "created": 1778000212,
+      "firstSeen": "2026-05-05"
     },
     {
       "id": "x-ai/grok-4.3",
@@ -3526,7 +3809,8 @@
       "blendedPer1M": 1.5625,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1777591821
+      "created": 1777591821,
+      "firstSeen": "2026-04-30"
     },
     {
       "id": "x-ai/grok-4.3:batch",
@@ -3539,7 +3823,8 @@
       "blendedPer1M": 1.25,
       "cacheReadPer1M": 0.16,
       "isFree": false,
-      "created": 1777591821
+      "created": 1777591821,
+      "firstSeen": "2026-04-30"
     },
     {
       "id": "mistralai/mistral-medium-3-5",
@@ -3552,7 +3837,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1777570439
+      "created": 1777570439,
+      "firstSeen": "2026-04-30"
     },
     {
       "id": "mistralai/mistral-medium-3-5:batch",
@@ -3565,7 +3851,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1777570439
+      "created": 1777570439,
+      "firstSeen": "2026-04-30"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -3578,7 +3865,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1777393095
+      "created": 1777393095,
+      "firstSeen": "2026-04-28"
     },
     {
       "id": "~anthropic/claude-haiku-latest",
@@ -3591,7 +3879,8 @@
       "blendedPer1M": 0.2,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1777318492
+      "created": 1777318492,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "~openai/gpt-mini-latest",
@@ -3604,7 +3893,8 @@
       "blendedPer1M": 1.6875,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1777318471
+      "created": 1777318471,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "~google/gemini-pro-latest",
@@ -3617,7 +3907,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1777318451
+      "created": 1777318451,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "~moonshotai/kimi-latest",
@@ -3630,7 +3921,8 @@
       "blendedPer1M": 4.119,
       "cacheReadPer1M": 0.182,
       "isFree": false,
-      "created": 1777318428
+      "created": 1777318428,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "~moonshotai/kimi-latest:tee",
@@ -3643,7 +3935,8 @@
       "blendedPer1M": 3.7625,
       "cacheReadPer1M": 0.14,
       "isFree": false,
-      "created": 1777318428
+      "created": 1777318428,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "~google/gemini-flash-latest",
@@ -3656,7 +3949,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1777318398
+      "created": 1777318398,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "~anthropic/claude-sonnet-latest",
@@ -3669,7 +3963,8 @@
       "blendedPer1M": 4,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1777318368
+      "created": 1777318368,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "qwen/qwen3.5-plus-20260420",
@@ -3682,7 +3977,8 @@
       "blendedPer1M": 0.675,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1777261368
+      "created": 1777261368,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "qwen/qwen3.6-flash",
@@ -3695,7 +3991,8 @@
       "blendedPer1M": 0.4219,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1777261362
+      "created": 1777261362,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "qwen/qwen3.6-35b-a3b",
@@ -3708,7 +4005,8 @@
       "blendedPer1M": 0.315,
       "cacheReadPer1M": 0.108,
       "isFree": false,
-      "created": 1777260255
+      "created": 1777260255,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "qwen/qwen3.6-27b",
@@ -3721,7 +4019,8 @@
       "blendedPer1M": 1.1375,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1777255064
+      "created": 1777255064,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "qwen/qwen3.6-27b:tee",
@@ -3734,7 +4033,8 @@
       "blendedPer1M": 0.9925,
       "cacheReadPer1M": 0.1178,
       "isFree": false,
-      "created": 1777255064
+      "created": 1777255064,
+      "firstSeen": "2026-04-27"
     },
     {
       "id": "openai/gpt-5.5-pro",
@@ -3747,7 +4047,8 @@
       "blendedPer1M": 67.5,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1777051896
+      "created": 1777051896,
+      "firstSeen": "2026-04-24"
     },
     {
       "id": "openai/gpt-5.5-pro:batch",
@@ -3760,7 +4061,8 @@
       "blendedPer1M": 33.75,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1777051896
+      "created": 1777051896,
+      "firstSeen": "2026-04-24"
     },
     {
       "id": "openai/gpt-5.5",
@@ -3773,7 +4075,8 @@
       "blendedPer1M": 11.25,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1777051893
+      "created": 1777051893,
+      "firstSeen": "2026-04-24"
     },
     {
       "id": "openai/gpt-5.5:batch",
@@ -3786,7 +4089,8 @@
       "blendedPer1M": 5.625,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1777051893
+      "created": 1777051893,
+      "firstSeen": "2026-04-24"
     },
     {
       "id": "deepseek/deepseek-v4-pro",
@@ -3799,7 +4103,8 @@
       "blendedPer1M": 1.0432,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1777000679
+      "created": 1777000679,
+      "firstSeen": "2026-04-24"
     },
     {
       "id": "deepseek/deepseek-v4-flash",
@@ -3812,7 +4117,8 @@
       "blendedPer1M": 0.1125,
       "cacheReadPer1M": 0.018,
       "isFree": false,
-      "created": 1777000666
+      "created": 1777000666,
+      "firstSeen": "2026-04-24"
     },
     {
       "id": "openai/gpt-5.4-image-2",
@@ -3825,7 +4131,8 @@
       "blendedPer1M": 9.75,
       "cacheReadPer1M": 2,
       "isFree": false,
-      "created": 1776797528
+      "created": 1776797528,
+      "firstSeen": "2026-04-21"
     },
     {
       "id": "~anthropic/claude-opus-latest",
@@ -3838,7 +4145,8 @@
       "blendedPer1M": 8,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1776795361
+      "created": 1776795361,
+      "firstSeen": "2026-04-21"
     },
     {
       "id": "moonshotai/kimi-k2.6",
@@ -3851,7 +4159,8 @@
       "blendedPer1M": 1.34,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1776699402
+      "created": 1776699402,
+      "firstSeen": "2026-04-20"
     },
     {
       "id": "anthropic/claude-opus-4.7",
@@ -3864,7 +4173,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1776351100
+      "created": 1776351100,
+      "firstSeen": "2026-04-16"
     },
     {
       "id": "anthropic/claude-opus-4.7:batch",
@@ -3877,7 +4187,8 @@
       "blendedPer1M": 5,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1776351100
+      "created": 1776351100,
+      "firstSeen": "2026-04-16"
     },
     {
       "id": "z-ai/glm-5.1",
@@ -3890,7 +4201,8 @@
       "blendedPer1M": 1.4835,
       "cacheReadPer1M": 0.1794,
       "isFree": false,
-      "created": 1775578025
+      "created": 1775578025,
+      "firstSeen": "2026-04-07"
     },
     {
       "id": "z-ai/glm-5.1:tee",
@@ -3903,7 +4215,8 @@
       "blendedPer1M": 1.9375,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1775578025
+      "created": 1775578025,
+      "firstSeen": "2026-04-07"
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -3911,12 +4224,13 @@
       "name": "Google: Gemma 4 26B A4B ",
       "provider": "google",
       "contextLength": 262144,
-      "promptPer1M": 0.0638,
-      "completionPer1M": 0.1913,
-      "blendedPer1M": 0.0957,
-      "cacheReadPer1M": 0.0319,
+      "promptPer1M": 0.075,
+      "completionPer1M": 0.225,
+      "blendedPer1M": 0.1125,
+      "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1775227989
+      "created": 1775227989,
+      "firstSeen": "2026-04-03"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -3929,7 +4243,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1775227989
+      "created": 1775227989,
+      "firstSeen": "2026-04-03"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -3942,7 +4257,8 @@
       "blendedPer1M": 0.0533,
       "cacheReadPer1M": 0.0086,
       "isFree": false,
-      "created": 1775227989
+      "created": 1775227989,
+      "firstSeen": "2026-04-03"
     },
     {
       "id": "google/gemma-4-31b-it",
@@ -3955,7 +4271,8 @@
       "blendedPer1M": 0.25,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1775148486
+      "created": 1775148486,
+      "firstSeen": "2026-04-02"
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -3968,7 +4285,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1775148486
+      "created": 1775148486,
+      "firstSeen": "2026-04-02"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -3981,7 +4299,8 @@
       "blendedPer1M": 0.146,
       "cacheReadPer1M": 0.0566,
       "isFree": false,
-      "created": 1775148486
+      "created": 1775148486,
+      "firstSeen": "2026-04-02"
     },
     {
       "id": "qwen/qwen3.6-plus",
@@ -3994,7 +4313,8 @@
       "blendedPer1M": 0.7312,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1775133557
+      "created": 1775133557,
+      "firstSeen": "2026-04-02"
     },
     {
       "id": "z-ai/glm-5v-turbo",
@@ -4007,7 +4327,8 @@
       "blendedPer1M": 1.9,
       "cacheReadPer1M": 0.24,
       "isFree": false,
-      "created": 1775061458
+      "created": 1775061458,
+      "firstSeen": "2026-04-01"
     },
     {
       "id": "x-ai/grok-4.20-multi-agent",
@@ -4020,7 +4341,8 @@
       "blendedPer1M": 1.5625,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1774979158
+      "created": 1774979158,
+      "firstSeen": "2026-03-31"
     },
     {
       "id": "x-ai/grok-4.20",
@@ -4033,7 +4355,8 @@
       "blendedPer1M": 1.5625,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1774979019
+      "created": 1774979019,
+      "firstSeen": "2026-03-31"
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -4046,7 +4369,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1774907286
+      "created": 1774907286,
+      "firstSeen": "2026-03-30"
     },
     {
       "id": "google/lyria-3-clip-preview",
@@ -4059,7 +4383,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1774907255
+      "created": 1774907255,
+      "firstSeen": "2026-03-30"
     },
     {
       "id": "rekaai/reka-edge",
@@ -4072,7 +4397,8 @@
       "blendedPer1M": 0.1,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1774026965
+      "created": 1774026965,
+      "firstSeen": "2026-03-20"
     },
     {
       "id": "minimax/minimax-m2.7",
@@ -4085,7 +4411,8 @@
       "blendedPer1M": 0.9,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1773836697
+      "created": 1773836697,
+      "firstSeen": "2026-03-18"
     },
     {
       "id": "openai/gpt-5.4-nano",
@@ -4098,7 +4425,8 @@
       "blendedPer1M": 0.4625,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1773748187
+      "created": 1773748187,
+      "firstSeen": "2026-03-17"
     },
     {
       "id": "openai/gpt-5.4-nano:batch",
@@ -4111,7 +4439,8 @@
       "blendedPer1M": 0.2313,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1773748187
+      "created": 1773748187,
+      "firstSeen": "2026-03-17"
     },
     {
       "id": "openai/gpt-5.4-mini",
@@ -4124,7 +4453,8 @@
       "blendedPer1M": 1.6875,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1773748178
+      "created": 1773748178,
+      "firstSeen": "2026-03-17"
     },
     {
       "id": "openai/gpt-5.4-mini:batch",
@@ -4137,7 +4467,8 @@
       "blendedPer1M": 0.8438,
       "cacheReadPer1M": 0.0375,
       "isFree": false,
-      "created": 1773748178
+      "created": 1773748178,
+      "firstSeen": "2026-03-17"
     },
     {
       "id": "mistralai/mistral-small-2603",
@@ -4150,7 +4481,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1773695685
+      "created": 1773695685,
+      "firstSeen": "2026-03-16"
     },
     {
       "id": "mistralai/mistral-small-2603:batch",
@@ -4163,7 +4495,8 @@
       "blendedPer1M": 0.1312,
       "cacheReadPer1M": 0.0075,
       "isFree": false,
-      "created": 1773695685
+      "created": 1773695685,
+      "firstSeen": "2026-03-16"
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -4176,7 +4509,8 @@
       "blendedPer1M": 0.1563,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1773245239
+      "created": 1773245239,
+      "firstSeen": "2026-03-11"
     },
     {
       "id": "bytedance-seed/seed-2.0-lite",
@@ -4189,7 +4523,8 @@
       "blendedPer1M": 0.6875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1773157231
+      "created": 1773157231,
+      "firstSeen": "2026-03-10"
     },
     {
       "id": "qwen/qwen3.5-9b",
@@ -4202,7 +4537,8 @@
       "blendedPer1M": 0.095,
       "cacheReadPer1M": 0.0765,
       "isFree": false,
-      "created": 1773152396
+      "created": 1773152396,
+      "firstSeen": "2026-03-10"
     },
     {
       "id": "openai/gpt-5.4-pro",
@@ -4215,7 +4551,8 @@
       "blendedPer1M": 67.5,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1772734366
+      "created": 1772734366,
+      "firstSeen": "2026-03-05"
     },
     {
       "id": "openai/gpt-5.4-pro:batch",
@@ -4228,7 +4565,8 @@
       "blendedPer1M": 33.75,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1772734366
+      "created": 1772734366,
+      "firstSeen": "2026-03-05"
     },
     {
       "id": "openai/gpt-5.4",
@@ -4241,7 +4579,8 @@
       "blendedPer1M": 5.625,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1772734352
+      "created": 1772734352,
+      "firstSeen": "2026-03-05"
     },
     {
       "id": "openai/gpt-5.4:batch",
@@ -4254,7 +4593,8 @@
       "blendedPer1M": 2.8125,
       "cacheReadPer1M": 0.125,
       "isFree": false,
-      "created": 1772734352
+      "created": 1772734352,
+      "firstSeen": "2026-03-05"
     },
     {
       "id": "google/gemini-3.1-flash-lite-preview",
@@ -4267,7 +4607,8 @@
       "blendedPer1M": 0.5625,
       "cacheReadPer1M": 0.025,
       "isFree": false,
-      "created": 1772512673
+      "created": 1772512673,
+      "firstSeen": "2026-03-03"
     },
     {
       "id": "bytedance-seed/seed-2.0-mini",
@@ -4280,7 +4621,8 @@
       "blendedPer1M": 0.175,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1772131107
+      "created": 1772131107,
+      "firstSeen": "2026-02-26"
     },
     {
       "id": "google/gemini-3.1-flash-image-preview",
@@ -4293,7 +4635,8 @@
       "blendedPer1M": 1.125,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1772119558
+      "created": 1772119558,
+      "firstSeen": "2026-02-26"
     },
     {
       "id": "qwen/qwen3.5-35b-a3b",
@@ -4306,7 +4649,8 @@
       "blendedPer1M": 0.3625,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1772053822
+      "created": 1772053822,
+      "firstSeen": "2026-02-25"
     },
     {
       "id": "qwen/qwen3.5-27b",
@@ -4319,7 +4663,8 @@
       "blendedPer1M": 0.845,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1772053810
+      "created": 1772053810,
+      "firstSeen": "2026-02-25"
     },
     {
       "id": "qwen/qwen3.5-27b:tee",
@@ -4332,7 +4677,8 @@
       "blendedPer1M": 0.6387,
       "cacheReadPer1M": 0.0562,
       "isFree": false,
-      "created": 1772053810
+      "created": 1772053810,
+      "firstSeen": "2026-02-25"
     },
     {
       "id": "qwen/qwen3.5-122b-a10b",
@@ -4345,7 +4691,8 @@
       "blendedPer1M": 0.715,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1772053789
+      "created": 1772053789,
+      "firstSeen": "2026-02-25"
     },
     {
       "id": "qwen/qwen3.5-flash-02-23",
@@ -4358,7 +4705,8 @@
       "blendedPer1M": 0.1138,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1772053776
+      "created": 1772053776,
+      "firstSeen": "2026-02-25"
     },
     {
       "id": "google/gemini-3.1-pro-preview-customtools",
@@ -4371,7 +4719,8 @@
       "blendedPer1M": 4.5,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1772045923
+      "created": 1772045923,
+      "firstSeen": "2026-02-25"
     },
     {
       "id": "openai/gpt-5.3-codex",
@@ -4384,7 +4733,8 @@
       "blendedPer1M": 4.8125,
       "cacheReadPer1M": 0.175,
       "isFree": false,
-      "created": 1771959164
+      "created": 1771959164,
+      "firstSeen": "2026-02-24"
     },
     {
       "id": "aion-labs/aion-2.0",
@@ -4397,7 +4747,8 @@
       "blendedPer1M": 1,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1771881306
+      "created": 1771881306,
+      "firstSeen": "2026-02-23"
     },
     {
       "id": "google/gemini-3.1-pro-preview",
@@ -4410,7 +4761,8 @@
       "blendedPer1M": 4.5,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1771509627
+      "created": 1771509627,
+      "firstSeen": "2026-02-19"
     },
     {
       "id": "google/gemini-3.1-pro-preview:batch",
@@ -4423,7 +4775,8 @@
       "blendedPer1M": 2.25,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1771509627
+      "created": 1771509627,
+      "firstSeen": "2026-02-19"
     },
     {
       "id": "anthropic/claude-sonnet-4.6",
@@ -4436,7 +4789,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": 0.3,
       "isFree": false,
-      "created": 1771342990
+      "created": 1771342990,
+      "firstSeen": "2026-02-17"
     },
     {
       "id": "anthropic/claude-sonnet-4.6:batch",
@@ -4449,7 +4803,8 @@
       "blendedPer1M": 3,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1771342990
+      "created": 1771342990,
+      "firstSeen": "2026-02-17"
     },
     {
       "id": "qwen/qwen3.5-plus-02-15",
@@ -4462,7 +4817,8 @@
       "blendedPer1M": 0.585,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1771229416
+      "created": 1771229416,
+      "firstSeen": "2026-02-16"
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -4475,7 +4831,8 @@
       "blendedPer1M": 1.0875,
       "cacheReadPer1M": 0.22,
       "isFree": false,
-      "created": 1771223018
+      "created": 1771223018,
+      "firstSeen": "2026-02-16"
     },
     {
       "id": "minimax/minimax-m2.5",
@@ -4488,7 +4845,8 @@
       "blendedPer1M": 0.525,
       "cacheReadPer1M": 0.06,
       "isFree": false,
-      "created": 1770908502
+      "created": 1770908502,
+      "firstSeen": "2026-02-12"
     },
     {
       "id": "z-ai/glm-5",
@@ -4501,7 +4859,8 @@
       "blendedPer1M": 0.93,
       "cacheReadPer1M": 0.12,
       "isFree": false,
-      "created": 1770829182
+      "created": 1770829182,
+      "firstSeen": "2026-02-11"
     },
     {
       "id": "anthropic/claude-opus-4.6",
@@ -4514,7 +4873,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1770219050
+      "created": 1770219050,
+      "firstSeen": "2026-02-04"
     },
     {
       "id": "anthropic/claude-opus-4.6:batch",
@@ -4527,7 +4887,8 @@
       "blendedPer1M": 5,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1770219050
+      "created": 1770219050,
+      "firstSeen": "2026-02-04"
     },
     {
       "id": "qwen/qwen3-coder-next",
@@ -4540,7 +4901,8 @@
       "blendedPer1M": 0.29,
       "cacheReadPer1M": 0.07,
       "isFree": false,
-      "created": 1770164101
+      "created": 1770164101,
+      "firstSeen": "2026-02-04"
     },
     {
       "id": "moonshotai/kimi-k2.5",
@@ -4553,7 +4915,8 @@
       "blendedPer1M": 1.2,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1769487076
+      "created": 1769487076,
+      "firstSeen": "2026-01-27"
     },
     {
       "id": "writer/palmyra-x5",
@@ -4566,7 +4929,8 @@
       "blendedPer1M": 1.95,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1769003823
+      "created": 1769003823,
+      "firstSeen": "2026-01-21"
     },
     {
       "id": "openai/gpt-audio",
@@ -4579,7 +4943,8 @@
       "blendedPer1M": 4.375,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1768862569
+      "created": 1768862569,
+      "firstSeen": "2026-01-19"
     },
     {
       "id": "openai/gpt-audio-mini",
@@ -4592,7 +4957,8 @@
       "blendedPer1M": 1.05,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1768859419
+      "created": 1768859419,
+      "firstSeen": "2026-01-19"
     },
     {
       "id": "z-ai/glm-4.7-flash",
@@ -4605,7 +4971,8 @@
       "blendedPer1M": 0.1454,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1768833913
+      "created": 1768833913,
+      "firstSeen": "2026-01-19"
     },
     {
       "id": "openai/gpt-5.2-codex",
@@ -4618,7 +4985,8 @@
       "blendedPer1M": 4.8125,
       "cacheReadPer1M": 0.175,
       "isFree": false,
-      "created": 1768409315
+      "created": 1768409315,
+      "firstSeen": "2026-01-14"
     },
     {
       "id": "z-ai/glm-4.7",
@@ -4631,7 +4999,8 @@
       "blendedPer1M": 0.7375,
       "cacheReadPer1M": 0.08,
       "isFree": false,
-      "created": 1766378014
+      "created": 1766378014,
+      "firstSeen": "2025-12-22"
     },
     {
       "id": "google/gemini-3-flash-preview",
@@ -4644,7 +5013,8 @@
       "blendedPer1M": 1.125,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1765987078
+      "created": 1765987078,
+      "firstSeen": "2025-12-17"
     },
     {
       "id": "google/gemini-3-flash-preview:batch",
@@ -4657,7 +5027,8 @@
       "blendedPer1M": 0.5625,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1765987078
+      "created": 1765987078,
+      "firstSeen": "2025-12-17"
     },
     {
       "id": "openai/gpt-5.2-chat",
@@ -4670,7 +5041,8 @@
       "blendedPer1M": 4.8125,
       "cacheReadPer1M": 0.175,
       "isFree": false,
-      "created": 1765389783
+      "created": 1765389783,
+      "firstSeen": "2025-12-10"
     },
     {
       "id": "openai/gpt-5.2-pro",
@@ -4683,7 +5055,8 @@
       "blendedPer1M": 57.75,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1765389780
+      "created": 1765389780,
+      "firstSeen": "2025-12-10"
     },
     {
       "id": "openai/gpt-5.2-pro:batch",
@@ -4696,7 +5069,8 @@
       "blendedPer1M": 28.875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1765389780
+      "created": 1765389780,
+      "firstSeen": "2025-12-10"
     },
     {
       "id": "openai/gpt-5.2",
@@ -4709,7 +5083,8 @@
       "blendedPer1M": 4.8125,
       "cacheReadPer1M": 0.175,
       "isFree": false,
-      "created": 1765389775
+      "created": 1765389775,
+      "firstSeen": "2025-12-10"
     },
     {
       "id": "openai/gpt-5.2:batch",
@@ -4722,7 +5097,8 @@
       "blendedPer1M": 2.4063,
       "cacheReadPer1M": 0.0875,
       "isFree": false,
-      "created": 1765389775
+      "created": 1765389775,
+      "firstSeen": "2025-12-10"
     },
     {
       "id": "relace/relace-search",
@@ -4735,7 +5111,8 @@
       "blendedPer1M": 1.5,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1765213560
+      "created": 1765213560,
+      "firstSeen": "2025-12-08"
     },
     {
       "id": "z-ai/glm-4.6v",
@@ -4748,7 +5125,8 @@
       "blendedPer1M": 0.45,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1765207462
+      "created": 1765207462,
+      "firstSeen": "2025-12-08"
     },
     {
       "id": "openai/gpt-5.1-codex-max",
@@ -4761,7 +5139,8 @@
       "blendedPer1M": 3.4375,
       "cacheReadPer1M": 0.125,
       "isFree": false,
-      "created": 1764878934
+      "created": 1764878934,
+      "firstSeen": "2025-12-04"
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -4774,7 +5153,8 @@
       "blendedPer1M": 0.935,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1764696672
+      "created": 1764696672,
+      "firstSeen": "2025-12-02"
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -4787,7 +5167,8 @@
       "blendedPer1M": 0.2,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1764681735
+      "created": 1764681735,
+      "firstSeen": "2025-12-02"
     },
     {
       "id": "mistralai/ministral-8b-2512",
@@ -4800,7 +5181,8 @@
       "blendedPer1M": 0.15,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1764681654
+      "created": 1764681654,
+      "firstSeen": "2025-12-02"
     },
     {
       "id": "mistralai/ministral-8b-2512:batch",
@@ -4813,7 +5195,8 @@
       "blendedPer1M": 0.075,
       "cacheReadPer1M": 0.0075,
       "isFree": false,
-      "created": 1764681654
+      "created": 1764681654,
+      "firstSeen": "2025-12-02"
     },
     {
       "id": "mistralai/ministral-3b-2512",
@@ -4826,7 +5209,8 @@
       "blendedPer1M": 0.1,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1764681560
+      "created": 1764681560,
+      "firstSeen": "2025-12-02"
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -4839,7 +5223,8 @@
       "blendedPer1M": 0.75,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1764624472
+      "created": 1764624472,
+      "firstSeen": "2025-12-01"
     },
     {
       "id": "mistralai/mistral-large-2512:batch",
@@ -4852,7 +5237,8 @@
       "blendedPer1M": 0.375,
       "cacheReadPer1M": 0.025,
       "isFree": false,
-      "created": 1764624472
+      "created": 1764624472,
+      "firstSeen": "2025-12-01"
     },
     {
       "id": "deepseek/deepseek-v3.2",
@@ -4865,7 +5251,8 @@
       "blendedPer1M": 0.29,
       "cacheReadPer1M": 0.13,
       "isFree": false,
-      "created": 1764594642
+      "created": 1764594642,
+      "firstSeen": "2025-12-01"
     },
     {
       "id": "anthropic/claude-opus-4.5",
@@ -4878,7 +5265,8 @@
       "blendedPer1M": 10,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1764010580
+      "created": 1764010580,
+      "firstSeen": "2025-11-24"
     },
     {
       "id": "anthropic/claude-opus-4.5:batch",
@@ -4891,7 +5279,8 @@
       "blendedPer1M": 5,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1764010580
+      "created": 1764010580,
+      "firstSeen": "2025-11-24"
     },
     {
       "id": "google/gemini-3-pro-image-preview",
@@ -4904,7 +5293,8 @@
       "blendedPer1M": 4.5,
       "cacheReadPer1M": 0.2,
       "isFree": false,
-      "created": 1763653797
+      "created": 1763653797,
+      "firstSeen": "2025-11-20"
     },
     {
       "id": "openai/gpt-5.1",
@@ -4917,7 +5307,8 @@
       "blendedPer1M": 3.4375,
       "cacheReadPer1M": 0.125,
       "isFree": false,
-      "created": 1763060305
+      "created": 1763060305,
+      "firstSeen": "2025-11-13"
     },
     {
       "id": "openai/gpt-5.1:batch",
@@ -4930,7 +5321,8 @@
       "blendedPer1M": 1.7188,
       "cacheReadPer1M": 0.0625,
       "isFree": false,
-      "created": 1763060305
+      "created": 1763060305,
+      "firstSeen": "2025-11-13"
     },
     {
       "id": "openai/gpt-5.1-codex",
@@ -4943,7 +5335,8 @@
       "blendedPer1M": 3.4375,
       "cacheReadPer1M": 0.13,
       "isFree": false,
-      "created": 1763060298
+      "created": 1763060298,
+      "firstSeen": "2025-11-13"
     },
     {
       "id": "openai/gpt-5.1-codex-mini",
@@ -4956,7 +5349,8 @@
       "blendedPer1M": 0.6875,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1763057820
+      "created": 1763057820,
+      "firstSeen": "2025-11-13"
     },
     {
       "id": "perplexity/sonar-pro-search",
@@ -4969,7 +5363,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1761854366
+      "created": 1761854366,
+      "firstSeen": "2025-10-30"
     },
     {
       "id": "mistralai/voxtral-small-24b-2507",
@@ -4982,7 +5377,8 @@
       "blendedPer1M": 0.15,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1761835144
+      "created": 1761835144,
+      "firstSeen": "2025-10-30"
     },
     {
       "id": "openai/gpt-oss-safeguard-20b",
@@ -4995,7 +5391,8 @@
       "blendedPer1M": 0.2175,
       "cacheReadPer1M": 0.09,
       "isFree": false,
-      "created": 1761752836
+      "created": 1761752836,
+      "firstSeen": "2025-10-29"
     },
     {
       "id": "anthropic/claude-haiku-4.5",
@@ -5008,7 +5405,8 @@
       "blendedPer1M": 2,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1760547638
+      "created": 1760547638,
+      "firstSeen": "2025-10-15"
     },
     {
       "id": "anthropic/claude-haiku-4.5:batch",
@@ -5021,7 +5419,8 @@
       "blendedPer1M": 1,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1760547638
+      "created": 1760547638,
+      "firstSeen": "2025-10-15"
     },
     {
       "id": "qwen/qwen3-vl-8b-instruct",
@@ -5034,7 +5433,8 @@
       "blendedPer1M": 0.375,
       "cacheReadPer1M": 0.12,
       "isFree": false,
-      "created": 1760463308
+      "created": 1760463308,
+      "firstSeen": "2025-10-14"
     },
     {
       "id": "google/gemini-2.5-flash-image",
@@ -5047,7 +5447,8 @@
       "blendedPer1M": 0.85,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1759870431
+      "created": 1759870431,
+      "firstSeen": "2025-10-07"
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -5060,7 +5461,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1759794476
+      "created": 1759794476,
+      "firstSeen": "2025-10-06"
     },
     {
       "id": "z-ai/glm-4.6",
@@ -5073,7 +5475,8 @@
       "blendedPer1M": 0.875,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1759235576
+      "created": 1759235576,
+      "firstSeen": "2025-09-30"
     },
     {
       "id": "anthropic/claude-sonnet-4.5",
@@ -5086,7 +5489,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": 0.3,
       "isFree": false,
-      "created": 1759161676
+      "created": 1759161676,
+      "firstSeen": "2025-09-29"
     },
     {
       "id": "deepseek/deepseek-v3.2-exp",
@@ -5099,7 +5503,8 @@
       "blendedPer1M": 0.305,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1759150481
+      "created": 1759150481,
+      "firstSeen": "2025-09-29"
     },
     {
       "id": "thedrummer/cydonia-24b-v4.1",
@@ -5112,7 +5517,8 @@
       "blendedPer1M": 0.35,
       "cacheReadPer1M": 0.15,
       "isFree": false,
-      "created": 1758931878
+      "created": 1758931878,
+      "firstSeen": "2025-09-27"
     },
     {
       "id": "relace/relace-apply-3",
@@ -5125,7 +5531,8 @@
       "blendedPer1M": 0.95,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1758891572
+      "created": 1758891572,
+      "firstSeen": "2025-09-26"
     },
     {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -5138,7 +5545,8 @@
       "blendedPer1M": 0.6325,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1758668687
+      "created": 1758668687,
+      "firstSeen": "2025-09-23"
     },
     {
       "id": "deepseek/deepseek-v3.1-terminus",
@@ -5151,7 +5559,8 @@
       "blendedPer1M": 0.4525,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1758548275
+      "created": 1758548275,
+      "firstSeen": "2025-09-22"
     },
     {
       "id": "qwen/qwen3-coder-flash",
@@ -5164,7 +5573,8 @@
       "blendedPer1M": 0.39,
       "cacheReadPer1M": 0.039,
       "isFree": false,
-      "created": 1758115536
+      "created": 1758115536,
+      "firstSeen": "2025-09-17"
     },
     {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
@@ -5177,7 +5587,8 @@
       "blendedPer1M": 0.3425,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1757612213
+      "created": 1757612213,
+      "firstSeen": "2025-09-11"
     },
     {
       "id": "deepseek/deepseek-chat-v3.1",
@@ -5190,7 +5601,8 @@
       "blendedPer1M": 0.425,
       "cacheReadPer1M": 0.13,
       "isFree": false,
-      "created": 1755779628
+      "created": 1755779628,
+      "firstSeen": "2025-08-21"
     },
     {
       "id": "openai/gpt-5",
@@ -5203,7 +5615,8 @@
       "blendedPer1M": 3.4375,
       "cacheReadPer1M": 0.125,
       "isFree": false,
-      "created": 1754587413
+      "created": 1754587413,
+      "firstSeen": "2025-08-07"
     },
     {
       "id": "openai/gpt-5-mini",
@@ -5216,7 +5629,8 @@
       "blendedPer1M": 0.6875,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1754587407
+      "created": 1754587407,
+      "firstSeen": "2025-08-07"
     },
     {
       "id": "openai/gpt-5-nano",
@@ -5229,7 +5643,8 @@
       "blendedPer1M": 0.1375,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1754587402
+      "created": 1754587402,
+      "firstSeen": "2025-08-07"
     },
     {
       "id": "openai/gpt-oss-120b",
@@ -5242,7 +5657,8 @@
       "blendedPer1M": 0.1575,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1754414231
+      "created": 1754414231,
+      "firstSeen": "2025-08-05"
     },
     {
       "id": "openai/gpt-oss-120b:batch",
@@ -5255,7 +5671,8 @@
       "blendedPer1M": 0.0562,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1754414231
+      "created": 1754414231,
+      "firstSeen": "2025-08-05"
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -5268,7 +5685,8 @@
       "blendedPer1M": 0.055,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1754414229
+      "created": 1754414229,
+      "firstSeen": "2025-08-05"
     },
     {
       "id": "openai/gpt-oss-20b:batch",
@@ -5281,7 +5699,8 @@
       "blendedPer1M": 0.046,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1754414229
+      "created": 1754414229,
+      "firstSeen": "2025-08-05"
     },
     {
       "id": "anthropic/claude-opus-4.1",
@@ -5294,7 +5713,8 @@
       "blendedPer1M": 30,
       "cacheReadPer1M": 1.5,
       "isFree": false,
-      "created": 1754411591
+      "created": 1754411591,
+      "firstSeen": "2025-08-05"
     },
     {
       "id": "anthropic/claude-opus-4.1:batch",
@@ -5307,7 +5727,8 @@
       "blendedPer1M": 15,
       "cacheReadPer1M": 0.75,
       "isFree": false,
-      "created": 1754411591
+      "created": 1754411591,
+      "firstSeen": "2025-08-05"
     },
     {
       "id": "mistralai/codestral-2508",
@@ -5320,7 +5741,8 @@
       "blendedPer1M": 0.45,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1754079630
+      "created": 1754079630,
+      "firstSeen": "2025-08-01"
     },
     {
       "id": "mistralai/codestral-2508:batch",
@@ -5333,7 +5755,8 @@
       "blendedPer1M": 0.225,
       "cacheReadPer1M": 0.015,
       "isFree": false,
-      "created": 1754079630
+      "created": 1754079630,
+      "firstSeen": "2025-08-01"
     },
     {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -5346,7 +5769,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1753972379
+      "created": 1753972379,
+      "firstSeen": "2025-07-31"
     },
     {
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -5359,7 +5783,8 @@
       "blendedPer1M": 0.15,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1753806965
+      "created": 1753806965,
+      "firstSeen": "2025-07-29"
     },
     {
       "id": "z-ai/glm-4.5-air",
@@ -5372,7 +5797,8 @@
       "blendedPer1M": 0.425,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1753471258
+      "created": 1753471258,
+      "firstSeen": "2025-07-25"
     },
     {
       "id": "qwen/qwen3-coder",
@@ -5385,7 +5811,8 @@
       "blendedPer1M": 0.475,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1753230546
+      "created": 1753230546,
+      "firstSeen": "2025-07-23"
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
@@ -5398,7 +5825,8 @@
       "blendedPer1M": 0.125,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1753205056
+      "created": 1753205056,
+      "firstSeen": "2025-07-22"
     },
     {
       "id": "google/gemini-2.5-flash-lite",
@@ -5411,7 +5839,8 @@
       "blendedPer1M": 0.175,
       "cacheReadPer1M": 0.01,
       "isFree": false,
-      "created": 1753200276
+      "created": 1753200276,
+      "firstSeen": "2025-07-22"
     },
     {
       "id": "qwen/qwen3-235b-a22b-2507",
@@ -5424,7 +5853,8 @@
       "blendedPer1M": 0.305,
       "cacheReadPer1M": 0.05,
       "isFree": false,
-      "created": 1753119555
+      "created": 1753119555,
+      "firstSeen": "2025-07-21"
     },
     {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
@@ -5437,7 +5867,8 @@
       "blendedPer1M": 0.1875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1752094966
+      "created": 1752094966,
+      "firstSeen": "2025-07-09"
     },
     {
       "id": "tngtech/deepseek-r1t2-chimera",
@@ -5450,7 +5881,8 @@
       "blendedPer1M": 1.4063,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1751986985
+      "created": 1751986985,
+      "firstSeen": "2025-07-08"
     },
     {
       "id": "morph/morph-v3-large",
@@ -5463,7 +5895,8 @@
       "blendedPer1M": 1.15,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1751910858
+      "created": 1751910858,
+      "firstSeen": "2025-07-07"
     },
     {
       "id": "morph/morph-v3-large:batch",
@@ -5476,7 +5909,8 @@
       "blendedPer1M": 0.575,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1751910858
+      "created": 1751910858,
+      "firstSeen": "2025-07-07"
     },
     {
       "id": "morph/morph-v3-fast",
@@ -5489,7 +5923,8 @@
       "blendedPer1M": 0.9,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1751910002
+      "created": 1751910002,
+      "firstSeen": "2025-07-07"
     },
     {
       "id": "mistralai/mistral-small-3.2-24b-instruct",
@@ -5502,7 +5937,8 @@
       "blendedPer1M": 0.1062,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1750443016
+      "created": 1750443016,
+      "firstSeen": "2025-06-20"
     },
     {
       "id": "google/gemini-2.5-pro-preview",
@@ -5515,7 +5951,8 @@
       "blendedPer1M": 3.4375,
       "cacheReadPer1M": 0.125,
       "isFree": false,
-      "created": 1749137257
+      "created": 1749137257,
+      "firstSeen": "2025-06-05"
     },
     {
       "id": "deepseek/deepseek-r1-0528",
@@ -5528,7 +5965,8 @@
       "blendedPer1M": 0.9125,
       "cacheReadPer1M": 0.35,
       "isFree": false,
-      "created": 1748455170
+      "created": 1748455170,
+      "firstSeen": "2025-05-28"
     },
     {
       "id": "meta-llama/llama-guard-4-12b",
@@ -5541,7 +5979,8 @@
       "blendedPer1M": 0.18,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1745975193
+      "created": 1745975193,
+      "firstSeen": "2025-04-30"
     },
     {
       "id": "qwen/qwen3-30b-a3b",
@@ -5554,7 +5993,8 @@
       "blendedPer1M": 0.215,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1745878604
+      "created": 1745878604,
+      "firstSeen": "2025-04-28"
     },
     {
       "id": "qwen/qwen3-14b",
@@ -5567,7 +6007,8 @@
       "blendedPer1M": 0.15,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1745876478
+      "created": 1745876478,
+      "firstSeen": "2025-04-28"
     },
     {
       "id": "qwen/qwen3-32b",
@@ -5580,7 +6021,8 @@
       "blendedPer1M": 0.13,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1745875945
+      "created": 1745875945,
+      "firstSeen": "2025-04-28"
     },
     {
       "id": "openai/gpt-4.1",
@@ -5593,7 +6035,8 @@
       "blendedPer1M": 3.5,
       "cacheReadPer1M": 0.5,
       "isFree": false,
-      "created": 1744651385
+      "created": 1744651385,
+      "firstSeen": "2025-04-14"
     },
     {
       "id": "openai/gpt-4.1:batch",
@@ -5606,7 +6049,8 @@
       "blendedPer1M": 1.75,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1744651385
+      "created": 1744651385,
+      "firstSeen": "2025-04-14"
     },
     {
       "id": "openai/gpt-4.1-mini",
@@ -5619,7 +6063,8 @@
       "blendedPer1M": 0.7,
       "cacheReadPer1M": 0.1,
       "isFree": false,
-      "created": 1744651381
+      "created": 1744651381,
+      "firstSeen": "2025-04-14"
     },
     {
       "id": "openai/gpt-4.1-mini:batch",
@@ -5632,7 +6077,8 @@
       "blendedPer1M": 0.35,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1744651381
+      "created": 1744651381,
+      "firstSeen": "2025-04-14"
     },
     {
       "id": "openai/gpt-4.1-nano",
@@ -5645,7 +6091,8 @@
       "blendedPer1M": 0.175,
       "cacheReadPer1M": 0.03,
       "isFree": false,
-      "created": 1744651369
+      "created": 1744651369,
+      "firstSeen": "2025-04-14"
     },
     {
       "id": "meta-llama/llama-4-maverick",
@@ -5658,7 +6105,8 @@
       "blendedPer1M": 0.5125,
       "cacheReadPer1M": 0.17,
       "isFree": false,
-      "created": 1743881822
+      "created": 1743881822,
+      "firstSeen": "2025-04-05"
     },
     {
       "id": "meta-llama/llama-4-scout",
@@ -5671,7 +6119,8 @@
       "blendedPer1M": 0.15,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1743881519
+      "created": 1743881519,
+      "firstSeen": "2025-04-05"
     },
     {
       "id": "deepseek/deepseek-chat-v3-0324",
@@ -5684,7 +6133,8 @@
       "blendedPer1M": 0.4375,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1742824755
+      "created": 1742824755,
+      "firstSeen": "2025-03-24"
     },
     {
       "id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -5697,7 +6147,8 @@
       "blendedPer1M": 0.402,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1742238937
+      "created": 1742238937,
+      "firstSeen": "2025-03-17"
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -5710,7 +6161,8 @@
       "blendedPer1M": 0.0425,
       "cacheReadPer1M": 0.02,
       "isFree": false,
-      "created": 1741905510
+      "created": 1741905510,
+      "firstSeen": "2025-03-13"
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -5723,7 +6175,8 @@
       "blendedPer1M": 0.075,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1741902625
+      "created": 1741902625,
+      "firstSeen": "2025-03-13"
     },
     {
       "id": "cohere/command-a",
@@ -5736,7 +6189,8 @@
       "blendedPer1M": 4.375,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1741894342
+      "created": 1741894342,
+      "firstSeen": "2025-03-13"
     },
     {
       "id": "rekaai/reka-flash-3",
@@ -5749,7 +6203,8 @@
       "blendedPer1M": 0.125,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1741812813
+      "created": 1741812813,
+      "firstSeen": "2025-03-12"
     },
     {
       "id": "google/gemma-3-27b-it",
@@ -5762,7 +6217,8 @@
       "blendedPer1M": 0.1,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1741756359
+      "created": 1741756359,
+      "firstSeen": "2025-03-12"
     },
     {
       "id": "thedrummer/skyfall-36b-v2",
@@ -5775,7 +6231,8 @@
       "blendedPer1M": 0.6125,
       "cacheReadPer1M": 0.25,
       "isFree": false,
-      "created": 1741636566
+      "created": 1741636566,
+      "firstSeen": "2025-03-10"
     },
     {
       "id": "perplexity/sonar-reasoning-pro",
@@ -5788,7 +6245,8 @@
       "blendedPer1M": 3.5,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1741313308
+      "created": 1741313308,
+      "firstSeen": "2025-03-07"
     },
     {
       "id": "perplexity/sonar-pro",
@@ -5801,7 +6259,8 @@
       "blendedPer1M": 6,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1741312423
+      "created": 1741312423,
+      "firstSeen": "2025-03-07"
     },
     {
       "id": "perplexity/sonar-deep-research",
@@ -5814,7 +6273,8 @@
       "blendedPer1M": 3.5,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1741311246
+      "created": 1741311246,
+      "firstSeen": "2025-03-07"
     },
     {
       "id": "aion-labs/aion-rp-llama-3.1-8b",
@@ -5827,7 +6287,8 @@
       "blendedPer1M": 1,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1738696718
+      "created": 1738696718,
+      "firstSeen": "2025-02-04"
     },
     {
       "id": "qwen/qwen2.5-vl-72b-instruct",
@@ -5840,7 +6301,8 @@
       "blendedPer1M": 0.85,
       "cacheReadPer1M": 0.4,
       "isFree": false,
-      "created": 1738410311
+      "created": 1738410311,
+      "firstSeen": "2025-02-01"
     },
     {
       "id": "qwen/qwen-plus",
@@ -5853,7 +6315,8 @@
       "blendedPer1M": 0.39,
       "cacheReadPer1M": 0.052,
       "isFree": false,
-      "created": 1738409840
+      "created": 1738409840,
+      "firstSeen": "2025-02-01"
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -5866,7 +6329,8 @@
       "blendedPer1M": 0.0575,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1738255409
+      "created": 1738255409,
+      "firstSeen": "2025-01-30"
     },
     {
       "id": "perplexity/sonar",
@@ -5879,7 +6343,8 @@
       "blendedPer1M": 1,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1738013808
+      "created": 1738013808,
+      "firstSeen": "2025-01-27"
     },
     {
       "id": "microsoft/phi-4",
@@ -5892,7 +6357,8 @@
       "blendedPer1M": 0.0875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1736489872
+      "created": 1736489872,
+      "firstSeen": "2025-01-10"
     },
     {
       "id": "deepseek/deepseek-chat",
@@ -5905,7 +6371,8 @@
       "blendedPer1M": 0.4502,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1735241320
+      "created": 1735241320,
+      "firstSeen": "2024-12-26"
     },
     {
       "id": "cohere/command-r7b-12-2024",
@@ -5918,7 +6385,8 @@
       "blendedPer1M": 0.0656,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1734158152
+      "created": 1734158152,
+      "firstSeen": "2024-12-14"
     },
     {
       "id": "meta-llama/llama-3.3-70b-instruct",
@@ -5931,7 +6399,8 @@
       "blendedPer1M": 0.64,
       "cacheReadPer1M": 0.295,
       "isFree": false,
-      "created": 1733506137
+      "created": 1733506137,
+      "firstSeen": "2024-12-06"
     },
     {
       "id": "amazon/nova-lite-v1",
@@ -5944,7 +6413,8 @@
       "blendedPer1M": 0.105,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1733437363
+      "created": 1733437363,
+      "firstSeen": "2024-12-05"
     },
     {
       "id": "amazon/nova-micro-v1",
@@ -5957,7 +6427,8 @@
       "blendedPer1M": 0.0613,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1733437237
+      "created": 1733437237,
+      "firstSeen": "2024-12-05"
     },
     {
       "id": "amazon/nova-pro-v1",
@@ -5970,7 +6441,8 @@
       "blendedPer1M": 1.4,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1733436303
+      "created": 1733436303,
+      "firstSeen": "2024-12-05"
     },
     {
       "id": "openai/gpt-4o-2024-11-20",
@@ -5983,7 +6455,8 @@
       "blendedPer1M": 4.375,
       "cacheReadPer1M": 1.25,
       "isFree": false,
-      "created": 1732127594
+      "created": 1732127594,
+      "firstSeen": "2024-11-20"
     },
     {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -5996,7 +6469,8 @@
       "blendedPer1M": 0.745,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1731368400
+      "created": 1731368400,
+      "firstSeen": "2024-11-11"
     },
     {
       "id": "thedrummer/unslopnemo-12b",
@@ -6009,7 +6483,8 @@
       "blendedPer1M": 0.4,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1731103448
+      "created": 1731103448,
+      "firstSeen": "2024-11-08"
     },
     {
       "id": "meta-llama/llama-3.2-3b-instruct",
@@ -6022,7 +6497,8 @@
       "blendedPer1M": 0.12,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1727222400
+      "created": 1727222400,
+      "firstSeen": "2024-09-25"
     },
     {
       "id": "qwen/qwen-2.5-72b-instruct",
@@ -6035,7 +6511,8 @@
       "blendedPer1M": 0.37,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1726704000
+      "created": 1726704000,
+      "firstSeen": "2024-09-19"
     },
     {
       "id": "cohere/command-r-08-2024",
@@ -6048,7 +6525,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1724976000
+      "created": 1724976000,
+      "firstSeen": "2024-08-30"
     },
     {
       "id": "cohere/command-r-plus-08-2024",
@@ -6061,7 +6539,8 @@
       "blendedPer1M": 4.375,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1724976000
+      "created": 1724976000,
+      "firstSeen": "2024-08-30"
     },
     {
       "id": "sao10k/l3-lunaris-8b",
@@ -6074,7 +6553,8 @@
       "blendedPer1M": 0.0425,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1723507200
+      "created": 1723507200,
+      "firstSeen": "2024-08-13"
     },
     {
       "id": "openai/gpt-4o-2024-08-06",
@@ -6087,7 +6567,8 @@
       "blendedPer1M": 4.375,
       "cacheReadPer1M": 1.25,
       "isFree": false,
-      "created": 1722902400
+      "created": 1722902400,
+      "firstSeen": "2024-08-06"
     },
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
@@ -6100,7 +6581,8 @@
       "blendedPer1M": 0.72,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1721692800
+      "created": 1721692800,
+      "firstSeen": "2024-07-23"
     },
     {
       "id": "meta-llama/llama-3.1-8b-instruct",
@@ -6113,7 +6595,8 @@
       "blendedPer1M": 0.0575,
       "cacheReadPer1M": 0.025,
       "isFree": false,
-      "created": 1721692800
+      "created": 1721692800,
+      "firstSeen": "2024-07-23"
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -6126,7 +6609,8 @@
       "blendedPer1M": 0.0293,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1721347200
+      "created": 1721347200,
+      "firstSeen": "2024-07-19"
     },
     {
       "id": "openai/gpt-4o-mini",
@@ -6139,7 +6623,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1721260800
+      "created": 1721260800,
+      "firstSeen": "2024-07-18"
     },
     {
       "id": "openai/gpt-4o-mini-2024-07-18",
@@ -6152,7 +6637,8 @@
       "blendedPer1M": 0.2625,
       "cacheReadPer1M": 0.075,
       "isFree": false,
-      "created": 1721260800
+      "created": 1721260800,
+      "firstSeen": "2024-07-18"
     },
     {
       "id": "openai/gpt-4o-mini:batch",
@@ -6165,7 +6651,8 @@
       "blendedPer1M": 0.1312,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1721260800
+      "created": 1721260800,
+      "firstSeen": "2024-07-18"
     },
     {
       "id": "google/gemma-2-27b-it",
@@ -6178,7 +6665,8 @@
       "blendedPer1M": 0.65,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1720828800
+      "created": 1720828800,
+      "firstSeen": "2024-07-13"
     },
     {
       "id": "openai/gpt-4o",
@@ -6191,7 +6679,8 @@
       "blendedPer1M": 4.375,
       "cacheReadPer1M": 1.25,
       "isFree": false,
-      "created": 1715558400
+      "created": 1715558400,
+      "firstSeen": "2024-05-13"
     },
     {
       "id": "openai/gpt-4o-2024-05-13",
@@ -6204,7 +6693,8 @@
       "blendedPer1M": 7.5,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1715558400
+      "created": 1715558400,
+      "firstSeen": "2024-05-13"
     },
     {
       "id": "openai/gpt-4o:batch",
@@ -6217,7 +6707,8 @@
       "blendedPer1M": 2.1875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1715558400
+      "created": 1715558400,
+      "firstSeen": "2024-05-13"
     },
     {
       "id": "gryphe/mythomax-l2-13b",
@@ -6230,7 +6721,8 @@
       "blendedPer1M": 0.0875,
       "cacheReadPer1M": null,
       "isFree": false,
-      "created": 1688256000
+      "created": 1688256000,
+      "firstSeen": "2023-07-02"
     },
     {
       "id": "openrouter/auto",
@@ -6243,7 +6735,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1793885889
+      "created": 1793885889,
+      "firstSeen": "2026-11-05"
     },
     {
       "id": "openrouter/auto-code",
@@ -6256,7 +6749,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1793884321
+      "created": 1793884321,
+      "firstSeen": "2026-11-05"
     },
     {
       "id": "typesafe/jev-router",
@@ -6269,7 +6763,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1790363560
+      "created": 1790363560,
+      "firstSeen": "2026-09-25"
     },
     {
       "id": "nvidia/switchyard",
@@ -6282,7 +6777,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1790025947
+      "created": 1790025947,
+      "firstSeen": "2026-09-21"
     },
     {
       "id": "openrouter/auto-beta",
@@ -6295,7 +6791,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1784311165
+      "created": 1784311165,
+      "firstSeen": "2026-07-17"
     },
     {
       "id": "openrouter/fusion",
@@ -6308,7 +6805,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1781371647
+      "created": 1781371647,
+      "firstSeen": "2026-06-13"
     },
     {
       "id": "openrouter/pareto-code",
@@ -6321,7 +6819,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1776747900
+      "created": 1776747900,
+      "firstSeen": "2026-04-21"
     },
     {
       "id": "openrouter/free",
@@ -6334,7 +6833,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1769917427
+      "created": 1769917427,
+      "firstSeen": "2026-02-01"
     },
     {
       "id": "openrouter/bodybuilder",
@@ -6347,7 +6847,8 @@
       "blendedPer1M": 0,
       "cacheReadPer1M": null,
       "isFree": true,
-      "created": 1764903653
+      "created": 1764903653,
+      "firstSeen": "2025-12-05"
     }
   ]
 }

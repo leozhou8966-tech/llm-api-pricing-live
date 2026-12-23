@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-12-23T08:03:56.537Z",
+  "entries": [
+    {
+      "date": "2026-12-23",
+      "totalModels": 488,
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "oldBlended": 0.1405,
+          "newBlended": 0.0467,
+          "pct": -67
+        },
+        {
+          "id": "~moonshotai/kimi-pro-latest",
+          "oldBlended": 2.4201,
+          "newBlended": 2.225,
+          "pct": -8
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro",
+          "oldBlended": 2.4201,
+          "newBlended": 2.225,
+          "pct": -8
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "oldBlended": 0.1405,
+          "newBlended": 0.0467,
+          "pct": -67
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "thinkingmachines/inkling-2-mini",
+          "oldBlended": 0.0433,
+          "newBlended": 0.105,
+          "pct": 142
+        },
+        {
+          "id": "~deepseek/deepseek-pro-latest",
+          "oldBlended": 0.99,
+          "newBlended": 1.98,
+          "pct": 100
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro-0813",
+          "oldBlended": 0.99,
+          "newBlended": 1.98,
+          "pct": 100
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "oldBlended": 0.0957,
+          "newBlended": 0.1125,
+          "pct": 18
+        }
+      ],
+      "added": [],
+      "delisted": []
+    }
+  ]
+}

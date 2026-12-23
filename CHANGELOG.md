@@ -2,6 +2,13 @@
 
 ## 2026-12-23 (488 models tracked)
 ### Price Cuts Detected (>5%)
+- **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.141 -> **$0.047**/1M (-67%)
+- **MoonshotAI: Kimi Pro Latest** (`~moonshotai/kimi-pro-latest`): blended $2.42 -> **$2.23**/1M (-8%)
+- **MoonshotAI: Kimi K3.1 Pro** (`moonshotai/kimi-k3.1-pro`): blended $2.42 -> **$2.23**/1M (-8%)
+- **DeepSeek: DeepSeek Flash Latest** (`~deepseek/deepseek-flash-latest`): blended $0.141 -> **$0.047**/1M (-67%)
+
+## 2026-12-23 (488 models tracked)
+### Price Cuts Detected (>5%)
 - **Z.ai: GLM Flash Latest** (`~z-ai/glm-flash-latest`): blended $0.233 -> **$0.119**/1M (-49%)
 - **Z.ai: GLM 5.3 Flash** (`z-ai/glm-5.3-flash`): blended $0.233 -> **$0.119**/1M (-49%)
 

@@ -1,5 +1,10 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-23 (488 models tracked)
+### Price Cuts Detected (>5%)
+- **Z.ai: GLM Flash Latest** (`~z-ai/glm-flash-latest`): blended $0.233 -> **$0.119**/1M (-49%)
+- **Z.ai: GLM 5.3 Flash** (`z-ai/glm-5.3-flash`): blended $0.233 -> **$0.119**/1M (-49%)
+
 ## 2026-12-22 (488 models tracked)
 ### Price Cuts Detected (>5%)
 - **Venice: Uncensored** (`cognitivecomputations/dolphin-mistral-24b-venice-edition`): blended $0.375 -> **$0.188**/1M (-50%)

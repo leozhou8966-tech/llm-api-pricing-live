@@ -11,5 +11,18 @@
       "codingAgent1kDayUsd": 150,
       "ragPipeline3kDayUsd": 222.3
     }
+  },
+  {
+    "date": "2026-12-24",
+    "syncedAt": "2026-12-24T04:21:19.800Z",
+    "canonicalPaidCount": 326,
+    "medianBlendedPer1M": 0.745,
+    "p25BlendedPer1M": 0.23,
+    "cheapestPaidPer1M": 0.0293,
+    "workloads": {
+      "supportBot5kDayUsd": 183.3,
+      "codingAgent1kDayUsd": 149.88,
+      "ragPipeline3kDayUsd": 212.58
+    }
   }
 ]

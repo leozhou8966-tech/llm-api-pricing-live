@@ -1,4 +1,5 @@
 id,name,provider,prompt_per_1m_usd,completion_per_1m_usd,blended_3to1_per_1m_usd,cache_read_per_1m_usd,context_length,is_free,first_seen,calculator_url
+tencent/hy4.1-flash,Tencent: Hy4.1 flash,tencent,0.035,0.1405,0.0614,0.0015,1048576,false,2026-12-24,https://costopslab.com/models/tencent/
 openai/gpt-6.2-cyber,OpenAI: GPT-6.2 Cyber,openai,40,200,80,2,1050000,false,2026-12-21,https://costopslab.com/pricing/openai-gpt-6-2-cyber/
 anthropic/claude-opus-5.6,Anthropic: Claude Opus 5.6,anthropic,4,20,8,0.2,1000000,false,2026-12-21,https://costopslab.com/pricing/anthropic-claude-opus-5-6/
 anthropic/claude-opus-5.6:batch,Anthropic: Claude Opus 5.6 (batch),anthropic,2,10,4,0.1,1000000,false,2026-12-21,https://costopslab.com/models/anthropic/
@@ -15,9 +16,10 @@ mistralai/mistral-5-flash,Mistral: Mistral 5 Flash,mistralai,0.084,0.24,0.123,0.
 mistralai/mistral-5-nano,Mistral: Mistral 5 Nano,mistralai,0.042,0.12,0.0615,0.005,1048576,false,2026-12-17,https://costopslab.com/pricing/mistralai-mistral-5-nano/
 nex-agi/nex-ic,Nex AGI: Nex-IC,nex-agi,0.6,2.4,1.05,0.012,262144,false,2026-12-17,https://costopslab.com/models/nex-agi/
 google/lyria-4,Google: Lyria 4,google,0,0,0,,1048576,true,2026-12-15,https://costopslab.com/models/google/
-juice/juice-1,MagicPath: Juice 1,juice,3.2,17.6,6.8,,32000,false,2026-12-15,https://costopslab.com/models/juice/
-deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,0.019,0.13,0.0467,0.0006,1048576,false,2026-12-14,https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1214/
-deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),deepseek,0.033,0.127,0.0565,0.001,1048576,false,2026-12-14,https://costopslab.com/models/deepseek/
+juice/juice-1,MagicPath: Juice 1,juice,4,22,8.5,,32000,false,2026-12-15,https://costopslab.com/models/juice/
+scaledown/toolcall-fast,ScaleDown: Toolcall Fast,scaledown,0.04,0,0.03,,100000,false,2026-12-15,https://costopslab.com/models/scaledown/
+deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,0.02,0.1,0.04,0.018,1048576,false,2026-12-14,https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1214/
+deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),deepseek,0.035,0.133,0.0595,0.001,1048576,false,2026-12-14,https://costopslab.com/models/deepseek/
 deepseek/deepseek-v4.1-flash-1214:tee,DeepSeek: DeepSeek V4.1 Flash 1214 (TEE),deepseek,0.55,1.4,0.7625,0.077,1048576,false,2026-12-14,https://costopslab.com/models/deepseek/
 openai/gpt-6.3-astra,OpenAI: GPT-6.3 Astra,openai,8,40,16,0.4,1050000,false,2026-12-11,https://costopslab.com/pricing/openai-gpt-6-3-astra/
 openai/gpt-6.3-astra:batch,OpenAI: GPT-6.3 Astra (batch),openai,4,20,8,0.2,1050000,false,2026-12-11,https://costopslab.com/models/openai/
@@ -32,7 +34,7 @@ minimax/minimax-m4,MiniMax: MiniMax M4,minimax,0.8,3.1,1.375,0.05,1048576,false,
 recursive/flint-v1.1:free,Recursive: Flint 1.1 (free),recursive,0,0,0,,262144,true,2026-12-02,https://costopslab.com/models/recursive/
 z-ai/glm-5.4,Z.ai: GLM 5.4,z-ai,1.4,4.4,2.15,0.26,1048576,false,2026-12-02,https://costopslab.com/models/z-ai/
 amazon/ergo-1.0,Amazon Ergo,amazon,1,3,1.5,0.03,1048576,false,2026-12-01,https://costopslab.com/models/amazon/
-amazon/ergo-1.0:batch,Amazon Ergo (batch),amazon,0.448,1.357,0.6753,0.015,1048576,false,2026-12-01,https://costopslab.com/models/amazon/
+amazon/ergo-1.0:batch,Amazon Ergo (batch),amazon,0.485,1.466,0.7303,0.015,1048576,false,2026-12-01,https://costopslab.com/models/amazon/
 amazon/ergo-1.0:tee,Amazon Ergo (TEE),amazon,0.85,2.65,1.3,0.0285,1048576,false,2026-12-01,https://costopslab.com/models/amazon/
 scaledown/toolcall:free,ScaleDown: Toolcall (free),scaledown,0,0,0,,1000000,true,2026-12-01,https://costopslab.com/models/scaledown/
 ~google/gemini-carbon-latest,Google: Gemini Carbon Latest,~google,4,20,8,0.2,1048576,false,2026-11-30,https://costopslab.com/models/~google/
@@ -45,7 +47,7 @@ inclusionai/ling-3.2-air,inclusionAI: Ling 3.2 Air,inclusionai,0.5,1,0.625,0.05,
 upstage/solar-mini-4-5,Upstage: Solar Mini 4.5,upstage,0.03,0.12,0.0525,0.003,524288,false,2026-11-24,https://costopslab.com/models/upstage/
 upstage/solar-pro-4-contributor,Upstage: Solar Pro 4 Contributor,upstage,0.09,0.36,0.1575,0.018,524288,false,2026-11-24,https://costopslab.com/models/upstage/
 xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,xiaomi,0.5,1,0.625,0.05,1048576,false,2026-11-23,https://costopslab.com/models/xiaomi/
-thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,thinkingmachines,0.06,0.24,0.105,0.012,1048576,false,2026-11-21,https://costopslab.com/models/thinkingmachines/
+thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,thinkingmachines,0.0248,0.099,0.0433,0.0118,1048576,false,2026-11-21,https://costopslab.com/models/thinkingmachines/
 thinkingmachines/inkling-2-mini:tee,Thinking Machines: Inkling 2 Mini (TEE),thinkingmachines,0.06,0.24,0.105,0.0284,262144,false,2026-11-21,https://costopslab.com/models/thinkingmachines/
 radixark/daisyrose-27b,RadixArk: DaisyRose 27B,radixark,0.2,2.5,0.775,0.05,262144,false,2026-11-21,https://costopslab.com/models/radixark/
 mistralai/pixtral-large-2502,Mistral: Pixtral Large 2502,mistralai,2,6,3,,128000,false,2026-11-20,https://costopslab.com/pricing/mistralai-pixtral-large-2502/
@@ -59,7 +61,7 @@ openai/gpt-6.2-sol-pro,OpenAI: GPT-6.2 Sol Pro,openai,2,10,4,0.1,1050000,false,2
 openai/gpt-6.2-sol-pro:batch,OpenAI: GPT-6.2 Sol Pro (batch),openai,1,5,2,0.05,1050000,false,2026-11-17,https://costopslab.com/models/openai/
 openai/gpt-6.2-sol,OpenAI: GPT-6.2 Sol,openai,2,10,4,0.1,1050000,false,2026-11-17,https://costopslab.com/models/openai/
 openai/gpt-6.2-sol:batch,OpenAI: GPT-6.2 Sol (batch),openai,1,5,2,0.05,1050000,false,2026-11-17,https://costopslab.com/models/openai/
-tencent/hy4-flash,Tencent: Hy4 flash,tencent,0.07,0.281,0.1228,0.003,1048576,false,2026-11-16,https://costopslab.com/models/tencent/
+tencent/hy4-flash,Tencent: Hy4 flash,tencent,0.035,0.1405,0.0614,0.0015,1048576,false,2026-11-16,https://costopslab.com/models/tencent/
 qwen/qwen4-max,Qwen: Qwen4 Max,qwen,1.425,4.275,2.1375,0.0713,1000000,false,2026-11-16,https://costopslab.com/pricing/qwen-qwen4-max/
 inclusionai/ling-3.2-flash,inclusionAI: Ling 3.2 Flash,inclusionai,0.3,0.9,0.45,0.06,262144,false,2026-11-13,https://costopslab.com/models/inclusionai/
 google/gemini-4-hydrogen,Google: Gemini 4 Hydrogen,google,1.5,7.5,3,0.075,1048576,false,2026-11-12,https://costopslab.com/models/google/
@@ -98,7 +100,7 @@ moonshotai/kimi-k3.1-pro:tee,MoonshotAI: Kimi K3.1 Pro (TEE),moonshotai,4,20,8,0
 minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,0.15,0.6,0.2625,0.015,1048576,false,2026-10-19,https://costopslab.com/models/minimax/
 deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek,0.098,0.294,0.147,0.0029,1048576,false,2026-10-17,https://costopslab.com/pricing/deepseek-deepseek-v4-1-flash-1017/
 deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),deepseek,0.035,0.149,0.0635,0.0029,1048576,false,2026-10-17,https://costopslab.com/models/deepseek/
-deepseek/deepseek-v4.1-flash-1017:tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),deepseek,0.3,1.2,0.525,0.006,1048576,false,2026-10-17,https://costopslab.com/models/deepseek/
+deepseek/deepseek-v4.1-flash-1017:tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),deepseek,0.21,1.1,0.4325,0.0021,1048576,false,2026-10-17,https://costopslab.com/models/deepseek/
 elorian/glimpse,Elorian: Glimpse,elorian,0.6,3,1.2,0.06,262144,false,2026-10-17,https://costopslab.com/models/elorian/
 reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,reflection,0.125,0.4,0.1938,0.015,1048576,false,2026-10-16,https://costopslab.com/models/reflection/
 prism-ml/ternary-bonsai-2-9b,PrismML: Ternary Bonsai 2 9B,prism-ml,0.08,0.13,0.0925,0.04,262144,false,2026-10-16,https://costopslab.com/models/prism-ml/
@@ -149,8 +151,8 @@ x-ai/grok-4.7:batch,SpaceXSI: Grok 4.7 (batch),x-ai,1.6,4.8,2.4,0.4,500000,false
 qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,qwen,0.15,0.47,0.23,0.016,1000000,false,2026-09-21,https://costopslab.com/models/qwen/
 prism-ml/ternary-bonsai-2-27b,PrismML: Ternary Bonsai 2 27B,prism-ml,0.075,0.5,0.1812,0.0375,262144,false,2026-09-18,https://costopslab.com/models/prism-ml/
 z-ai/glm-5.3-flashx,Z.ai: GLM 5.3 FlashX,z-ai,0.37,1.25,0.59,0.075,1048576,false,2026-09-18,https://costopslab.com/models/z-ai/
-~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,~deepseek,1.32,3.96,1.98,0.044,1048576,false,2026-09-14,https://costopslab.com/models/~deepseek/
-~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,0.019,0.13,0.0467,0.0006,1048576,false,2026-09-14,https://costopslab.com/models/~deepseek/
+~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,~deepseek,0.66,1.98,0.99,0.022,1048576,false,2026-09-14,https://costopslab.com/models/~deepseek/
+~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,0.02,0.1,0.04,0.018,1048576,false,2026-09-14,https://costopslab.com/models/~deepseek/
 ~deepseek/deepseek-flash-latest:tee,DeepSeek: DeepSeek Flash Latest (TEE),~deepseek,0.55,1.4,0.7625,0.077,1048576,false,2026-09-14,https://costopslab.com/models/~deepseek/
 inference-net/schematron-v2-turbo,Inference.net: Schematron V2 Turbo,inference-net,0.03,0.15,0.06,0.03,128000,false,2026-09-12,https://costopslab.com/models/inference-net/
 inference-net/schematron-v2-small,Inference.net: Schematron V2 Small,inference-net,0.05,0.23,0.095,0.05,128000,false,2026-09-12,https://costopslab.com/models/inference-net/
@@ -198,7 +200,7 @@ google/gemini-3.7-flash,Google: Gemini 3.7 Flash,google,0.75,3.75,1.5,0.075,1048
 google/gemini-3.7-flash:batch,Google: Gemini 3.7 Flash (batch),google,0.375,1.875,0.75,0.0375,1048576,false,2026-08-13,https://costopslab.com/models/google/
 bytedance-seed/seed-2-1-turbo,ByteDance Seed: Seed 2.1 Turbo,bytedance-seed,0.5,2.5,1,,262144,false,2026-08-12,https://costopslab.com/models/bytedance-seed/
 qwen/qwen3.8-2.4t-a95b,Qwen: Qwen3.8 2.4T A95B,qwen,2,6,3,0.25,1000000,false,2026-08-12,https://costopslab.com/models/qwen/
-deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,deepseek,1.32,3.96,1.98,0.044,1048576,false,2026-08-12,https://costopslab.com/models/deepseek/
+deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,deepseek,0.66,1.98,0.99,0.022,1048576,false,2026-08-12,https://costopslab.com/models/deepseek/
 x-ai/grok-4.6,SpaceXSI: Grok 4.6,x-ai,2,6,3,0.5,500000,false,2026-08-12,https://costopslab.com/pricing/x-ai-grok-4-6/
 x-ai/grok-4.6:batch,SpaceXSI: Grok 4.6 (batch),x-ai,1.6,4.8,2.4,0.4,500000,false,2026-08-12,https://costopslab.com/models/x-ai/
 nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,nvidia,0.025,0.1,0.0438,0.005,262144,false,2026-08-11,https://costopslab.com/models/nvidia/
@@ -290,7 +292,7 @@ openai/gpt-5.5-pro,OpenAI: GPT-5.5 Pro,openai,30,180,67.5,,1050000,false,2026-04
 openai/gpt-5.5-pro:batch,OpenAI: GPT-5.5 Pro (batch),openai,15,90,33.75,,1050000,false,2026-04-24,https://costopslab.com/models/openai/
 openai/gpt-5.5,OpenAI: GPT-5.5,openai,5,30,11.25,0.5,1050000,false,2026-04-24,https://costopslab.com/models/openai/
 openai/gpt-5.5:batch,OpenAI: GPT-5.5 (batch),openai,2.5,15,5.625,0.25,1050000,false,2026-04-24,https://costopslab.com/models/openai/
-deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,0.8882,1.5082,1.0432,0.2,1048576,false,2026-04-24,https://costopslab.com/models/deepseek/
+deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,0.89,1.5016,1.0429,0.2,1048576,false,2026-04-24,https://costopslab.com/models/deepseek/
 deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,deepseek,0.09,0.18,0.1125,0.018,1048576,false,2026-04-24,https://costopslab.com/models/deepseek/
 openai/gpt-5.4-image-2,OpenAI: GPT-5.4 Image 2,openai,8,15,9.75,2,272000,false,2026-04-21,https://costopslab.com/models/openai/
 ~anthropic/claude-opus-latest,Anthropic: Claude Opus Latest,~anthropic,4,20,8,0.2,1000000,false,2026-04-21,https://costopslab.com/models/~anthropic/
@@ -299,7 +301,7 @@ anthropic/claude-opus-4.7,Anthropic: Claude Opus 4.7,anthropic,5,25,10,0.5,10000
 anthropic/claude-opus-4.7:batch,Anthropic: Claude Opus 4.7 (batch),anthropic,2.5,12.5,5,0.25,1000000,false,2026-04-16,https://costopslab.com/models/anthropic/
 z-ai/glm-5.1,Z.ai: GLM 5.1,z-ai,0.966,3.036,1.4835,0.1794,204800,false,2026-04-07,https://costopslab.com/models/z-ai/
 z-ai/glm-5.1:tee,Z.ai: GLM 5.1 (TEE),z-ai,1.25,4,1.9375,0.2,202752,false,2026-04-07,https://costopslab.com/models/z-ai/
-google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,google,0.075,0.225,0.1125,0.0375,262144,false,2026-04-03,https://costopslab.com/models/google/
+google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,google,0.0638,0.1913,0.0957,0.0319,262144,false,2026-04-03,https://costopslab.com/models/google/
 google/gemma-4-26b-a4b-it:free,Google: Gemma 4 26B A4B  (free),google,0,0,0,,262144,true,2026-04-03,https://costopslab.com/models/google/
 google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),google,0.032,0.117,0.0533,0.0086,262144,false,2026-04-03,https://costopslab.com/models/google/
 google/gemma-4-31b-it,Google: Gemma 4 31B,google,0.2,0.4,0.25,,262144,false,2026-04-02,https://costopslab.com/models/google/
@@ -329,7 +331,7 @@ openai/gpt-5.4:batch,OpenAI: GPT-5.4 (batch),openai,1.25,7.5,2.8125,0.125,105000
 google/gemini-3.1-flash-lite-preview,Google: Gemini 3.1 Flash Lite Preview,google,0.25,1.5,0.5625,0.025,1048576,false,2026-03-03,https://costopslab.com/models/google/
 bytedance-seed/seed-2.0-mini,ByteDance Seed: Seed-2.0-Mini,bytedance-seed,0.1,0.4,0.175,,262144,false,2026-02-26,https://costopslab.com/models/bytedance-seed/
 google/gemini-3.1-flash-image-preview,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),google,0.5,3,1.125,,65536,false,2026-02-26,https://costopslab.com/models/google/
-qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,qwen,0.15,1,0.3625,0.05,262144,false,2026-02-25,https://costopslab.com/models/qwen/
+qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,qwen,0.14,1,0.355,0.05,262144,false,2026-02-25,https://costopslab.com/models/qwen/
 qwen/qwen3.5-27b,Qwen: Qwen3.5-27B,qwen,0.26,2.6,0.845,,262144,false,2026-02-25,https://costopslab.com/models/qwen/
 qwen/qwen3.5-27b:tee,Qwen: Qwen3.5-27B (TEE),qwen,0.225,1.88,0.6387,0.0562,262144,false,2026-02-25,https://costopslab.com/models/qwen/
 qwen/qwen3.5-122b-a10b,Qwen: Qwen3.5-122B-A10B,qwen,0.26,2.08,0.715,,262144,false,2026-02-25,https://costopslab.com/models/qwen/
@@ -437,7 +439,7 @@ meta-llama/llama-4-maverick,Meta: Llama 4 Maverick,meta-llama,0.35,1,0.5125,0.17
 meta-llama/llama-4-scout,Meta: Llama 4 Scout,meta-llama,0.1,0.3,0.15,,1310720,false,2025-04-05,https://costopslab.com/pricing/meta-llama-llama-4-scout/
 deepseek/deepseek-chat-v3-0324,DeepSeek: DeepSeek V3 0324,deepseek,0.25,1,0.4375,,163840,false,2025-03-24,https://costopslab.com/models/deepseek/
 mistralai/mistral-small-3.1-24b-instruct,Mistral: Mistral Small 3.1 24B,mistralai,0.351,0.555,0.402,,128000,false,2025-03-17,https://costopslab.com/models/mistralai/
-google/gemma-3-4b-it,Google: Gemma 3 4B,google,0.04,0.05,0.0425,0.02,131072,false,2025-03-13,https://costopslab.com/models/google/
+google/gemma-3-4b-it,Google: Gemma 3 4B,google,0.05,0.1,0.0625,,131072,false,2025-03-13,https://costopslab.com/models/google/
 google/gemma-3-12b-it,Google: Gemma 3 12B,google,0.05,0.15,0.075,,131072,false,2025-03-13,https://costopslab.com/models/google/
 cohere/command-a,Cohere: Command A,cohere,2.5,10,4.375,,256000,false,2025-03-13,https://costopslab.com/models/cohere/
 rekaai/reka-flash-3,Reka Flash 3,rekaai,0.1,0.2,0.125,,65536,false,2025-03-12,https://costopslab.com/models/rekaai/

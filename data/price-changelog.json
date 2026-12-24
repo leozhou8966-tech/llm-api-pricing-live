@@ -1,6 +1,81 @@
 {
-  "updatedAt": "2026-12-23T08:03:56.537Z",
+  "updatedAt": "2026-12-24T04:21:19.800Z",
   "entries": [
+    {
+      "date": "2026-12-24",
+      "totalModels": 490,
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "oldBlended": 0.0467,
+          "newBlended": 0.04,
+          "pct": -14
+        },
+        {
+          "id": "thinkingmachines/inkling-2-mini",
+          "oldBlended": 0.105,
+          "newBlended": 0.0433,
+          "pct": -59
+        },
+        {
+          "id": "tencent/hy4-flash",
+          "oldBlended": 0.1228,
+          "newBlended": 0.0614,
+          "pct": -50
+        },
+        {
+          "id": "~deepseek/deepseek-pro-latest",
+          "oldBlended": 1.98,
+          "newBlended": 0.99,
+          "pct": -50
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "oldBlended": 0.0467,
+          "newBlended": 0.04,
+          "pct": -14
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro-0813",
+          "oldBlended": 1.98,
+          "newBlended": 0.99,
+          "pct": -50
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "oldBlended": 0.1125,
+          "newBlended": 0.0957,
+          "pct": -15
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "juice/juice-1",
+          "oldBlended": 6.8,
+          "newBlended": 8.5,
+          "pct": 25
+        },
+        {
+          "id": "google/gemma-3-4b-it",
+          "oldBlended": 0.0425,
+          "newBlended": 0.0625,
+          "pct": 47
+        }
+      ],
+      "added": [
+        {
+          "id": "tencent/hy4.1-flash",
+          "promptPer1M": 0.035,
+          "completionPer1M": 0.1405
+        },
+        {
+          "id": "scaledown/toolcall-fast",
+          "promptPer1M": 0.04,
+          "completionPer1M": 0
+        }
+      ],
+      "delisted": []
+    },
     {
       "date": "2026-12-23",
       "totalModels": 488,

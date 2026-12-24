@@ -1,5 +1,18 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-24 (490 models tracked)
+### Price Cuts Detected (>5%)
+- **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.047 -> **$0.04**/1M (-14%)
+- **Thinking Machines: Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`): blended $0.105 -> **$0.043**/1M (-59%)
+- **Tencent: Hy4 flash** (`tencent/hy4-flash`): blended $0.123 -> **$0.061**/1M (-50%)
+- **DeepSeek: DeepSeek Pro Latest** (`~deepseek/deepseek-pro-latest`): blended $1.98 -> **$0.99**/1M (-50%)
+- **DeepSeek: DeepSeek Flash Latest** (`~deepseek/deepseek-flash-latest`): blended $0.047 -> **$0.04**/1M (-14%)
+- **DeepSeek: DeepSeek V4 Pro 0813** (`deepseek/deepseek-v4-pro-0813`): blended $1.98 -> **$0.99**/1M (-50%)
+- **Google: Gemma 4 26B A4B ** (`google/gemma-4-26b-a4b-it`): blended $0.113 -> **$0.096**/1M (-15%)
+### Newly Added Models (2)
+- **Tencent: Hy4.1 flash** (`tencent/hy4.1-flash`): $0.035 in / $0.141 out per 1M
+- **ScaleDown: Toolcall Fast** (`scaledown/toolcall-fast`): $0.04 in / $0 out per 1M
+
 ## 2026-12-23 (488 models tracked)
 ### Price Cuts Detected (>5%)
 - **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.141 -> **$0.047**/1M (-67%)

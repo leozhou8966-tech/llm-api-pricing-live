@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-24T04:21:19.800Z",
+  "updatedAt": "2026-12-25T04:24:13.212Z",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "totalModels": 489,
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "oldBlended": 0.04,
+          "newBlended": 0.0375,
+          "pct": -6
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "oldBlended": 0.04,
+          "newBlended": 0.0375,
+          "pct": -6
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "oldBlended": 0.25,
+          "newBlended": 0.0805,
+          "pct": -68
+        },
+        {
+          "id": "meta-llama/llama-3.1-8b-instruct",
+          "oldBlended": 0.0575,
+          "newBlended": 0.025,
+          "pct": -57
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "z-ai/glm-5.3",
+          "oldBlended": 0.4466,
+          "newBlended": 0.8375,
+          "pct": 88
+        }
+      ],
+      "added": [],
+      "delisted": [
+        {
+          "id": "thinkingmachines/inkling-small",
+          "name": "Thinking Machines: Inkling Small",
+          "provider": "thinkingmachines",
+          "lastBlendedPer1M": 0.6375
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "totalModels": 490,

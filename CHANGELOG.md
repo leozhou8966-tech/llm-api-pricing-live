@@ -1,5 +1,12 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-25 (489 models tracked)
+### Price Cuts Detected (>5%)
+- **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.04 -> **$0.037**/1M (-6%)
+- **DeepSeek: DeepSeek Flash Latest** (`~deepseek/deepseek-flash-latest`): blended $0.04 -> **$0.037**/1M (-6%)
+- **Google: Gemma 4 31B** (`google/gemma-4-31b-it`): blended $0.25 -> **$0.081**/1M (-68%)
+- **Meta: Llama 3.1 8B Instruct** (`meta-llama/llama-3.1-8b-instruct`): blended $0.058 -> **$0.025**/1M (-57%)
+
 ## 2026-12-24 (490 models tracked)
 ### Price Cuts Detected (>5%)
 - **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.047 -> **$0.04**/1M (-14%)

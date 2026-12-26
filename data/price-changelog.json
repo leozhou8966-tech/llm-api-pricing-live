@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-25T04:24:13.212Z",
+  "updatedAt": "2026-12-26T04:14:12.835Z",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "totalModels": 490,
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "oldBlended": 0.147,
+          "newBlended": 0.105,
+          "pct": -29
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "oldBlended": 0.245,
+          "newBlended": 0.0975,
+          "pct": -60
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "oldBlended": 0.0957,
+          "newBlended": 0.0844,
+          "pct": -12
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "oldBlended": 0.0375,
+          "newBlended": 0.04,
+          "pct": 7
+        },
+        {
+          "id": "~deepseek/deepseek-pro-latest",
+          "oldBlended": 0.99,
+          "newBlended": 1.98,
+          "pct": 100
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "oldBlended": 0.0375,
+          "newBlended": 0.04,
+          "pct": 7
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro-0813",
+          "oldBlended": 0.99,
+          "newBlended": 1.98,
+          "pct": 100
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "oldBlended": 0.0805,
+          "newBlended": 0.1038,
+          "pct": 29
+        },
+        {
+          "id": "qwen/qwen3.5-397b-a17b",
+          "oldBlended": 1.0875,
+          "newBlended": 1.275,
+          "pct": 17
+        }
+      ],
+      "added": [
+        {
+          "id": "moonshotai/kimi-k3.2-flash",
+          "promptPer1M": 0.3,
+          "completionPer1M": 1.2
+        }
+      ],
+      "delisted": []
+    },
     {
       "date": "2026-12-25",
       "totalModels": 489,

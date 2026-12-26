@@ -1,5 +1,13 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-26 (490 models tracked)
+### Price Cuts Detected (>5%)
+- **DeepSeek: DeepSeek V4.1 Flash 1017** (`deepseek/deepseek-v4.1-flash-1017`): blended $0.147 -> **$0.105**/1M (-29%)
+- **DeepSeek: DeepSeek V4.1 Flash** (`deepseek/deepseek-v4.1-flash`): blended $0.245 -> **$0.098**/1M (-60%)
+- **Google: Gemma 4 26B A4B ** (`google/gemma-4-26b-a4b-it`): blended $0.096 -> **$0.084**/1M (-12%)
+### Newly Added Models (1)
+- **MoonshotAI: Kimi K3.2 Flash** (`moonshotai/kimi-k3.2-flash`): $0.3 in / $1.2 out per 1M
+
 ## 2026-12-25 (489 models tracked)
 ### Price Cuts Detected (>5%)
 - **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.04 -> **$0.037**/1M (-6%)

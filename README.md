@@ -1,11 +1,11 @@
-# Live LLM API Pricing Dataset & Price Index (490+ Models, Auto-Updated Daily)
+# Live LLM API Pricing Dataset & Price Index (495+ Models, Auto-Updated Daily)
 
 [![CostOpsLab Live LLM Prices](https://costopslab.com/badges/models-tracked.svg)](https://costopslab.com/)
 [![Cheapest Paid LLM API](https://costopslab.com/badges/cheapest-llm.svg)](https://costopslab.com/guides/cheapest-llm-apis-live-ranking/)
 [![Self-Host n8n Save 90% vs Zapier](https://costopslab.com/badges/n8n-vs-zapier.svg)](https://costopslab.com/calculators/automation-cost/)
 
-> **Last automated sync:** `2026-12-26T04:14:12.835Z` • **490 models** across **67 providers**
-> **Today's Standardized AI API Price Index:** Median paid model = **$0.75/1M** blended • 25th percentile = **$0.217/1M** • Cheapest paid = **$0.025/1M**
+> **Last automated sync:** `2026-12-27T04:19:35.161Z` • **495 models** across **67 providers**
+> **Today's Standardized AI API Price Index:** Median paid model = **$0.75/1M** blended • 25th percentile = **$0.23/1M** • Cheapest paid = **$0.025/1M**
 > Interactive calculators & client margin stress-testing: **[costopslab.com](https://costopslab.com/)**
 
 An MIT-licensed, zero-dependency open dataset of public LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens**, context windows, `firstSeen` lifecycle dates, and daily historical workload index snapshots), refreshed every 24 hours via GitHub Actions.
@@ -77,14 +77,14 @@ print(paid_long_ctx[["id", "prompt_per_1m_usd", "completion_per_1m_usd", "cache_
 
 ## Free Interactive Web Calculators
 - **[AI Automation Project Profit & Margin Calculator](https://costopslab.com/calculators/ai-automation-profit/)** — stress-test monthly client retainer margins across LLM calls, retry loops, 2×–5× volume surges, and VPS/support costs.
-- **[Live 490+ LLM API Cost Calculator](https://costopslab.com/)** — adjust requests/day, input/output tokens, and prompt cache hit rate.
+- **[Live 495+ LLM API Cost Calculator](https://costopslab.com/)** — adjust requests/day, input/output tokens, and prompt cache hit rate.
 - **[Zapier vs Make vs Self-Hosted n8n TCO Calculator](https://costopslab.com/calculators/automation-cost/)** — see when self-hosting cuts workflow bills by 90%+.
 - **[Free 18-Node n8n Multi-Provider Spend Guard](https://costopslab.com/templates/multi-provider-ai-cost-guard/)** — hourly OpenRouter + OpenAI + Anthropic spend alerts with 6h Slack/Telegram deduplication.
 - **[Daily LLM Price Change Radar & Historical Index](https://costopslab.com/price-changes/)** — track daily cuts, new launches, and standardized workload cost trends.
 
 ---
 
-## Flagship Lab Models (Updated 2026-12-26)
+## Flagship Lab Models (Updated 2026-12-27)
 
 | Model | Provider | Input / 1M | Output / 1M | Cache Read / 1M | Context | Interactive Calc |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- |

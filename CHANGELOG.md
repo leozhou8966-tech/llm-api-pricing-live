@@ -1,5 +1,8 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-27 (495 models tracked)
+- Initialized live tracker snapshot with **495 models** across **67 providers** ([CSV](./data/llm-api-pricing.csv) | [JSON](./data/models.json)).
+
 ## 2026-12-26 (490 models tracked)
 ### Price Cuts Detected (>5%)
 - **DeepSeek: DeepSeek V4.1 Flash 1017** (`deepseek/deepseek-v4.1-flash-1017`): blended $0.147 -> **$0.105**/1M (-29%)

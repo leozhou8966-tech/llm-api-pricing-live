@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-26T04:14:12.835Z",
+  "updatedAt": "2026-12-27T04:19:35.161Z",
   "entries": [
+    {
+      "date": "2026-12-27",
+      "totalModels": 495,
+      "priceDrops": [],
+      "priceHikes": [
+        {
+          "id": "qwen/qwen3.8-27b",
+          "oldBlended": 0.535,
+          "newBlended": 0.605,
+          "pct": 13
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "oldBlended": 0.1038,
+          "newBlended": 0.25,
+          "pct": 141
+        },
+        {
+          "id": "google/gemma-3-27b-it",
+          "oldBlended": 0.1,
+          "newBlended": 0.1725,
+          "pct": 72
+        }
+      ],
+      "added": [],
+      "delisted": []
+    },
     {
       "date": "2026-12-26",
       "totalModels": 490,

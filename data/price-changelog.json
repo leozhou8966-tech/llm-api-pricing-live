@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-27T04:19:35.161Z",
+  "updatedAt": "2026-12-28T04:33:13.531Z",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "totalModels": 496,
+      "priceDrops": [
+        {
+          "id": "qwen/qwen3.8-27b",
+          "oldBlended": 0.605,
+          "newBlended": 0.535,
+          "pct": -12
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "oldBlended": 0.25,
+          "newBlended": 0.0583,
+          "pct": -77
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "oldBlended": 0.0525,
+          "newBlended": 0.135,
+          "pct": 157
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "oldBlended": 0.105,
+          "newBlended": 0.147,
+          "pct": 40
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning",
+          "oldBlended": 0.0438,
+          "newBlended": 0.0775,
+          "pct": 77
+        },
+        {
+          "id": "z-ai/glm-5.1",
+          "oldBlended": 1.4835,
+          "newBlended": 3.0125,
+          "pct": 103
+        }
+      ],
+      "added": [],
+      "delisted": []
+    },
     {
       "date": "2026-12-27",
       "totalModels": 495,

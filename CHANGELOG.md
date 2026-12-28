@@ -1,5 +1,10 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-28 (496 models tracked)
+### Price Cuts Detected (>5%)
+- **Qwen: Qwen3.8 27B** (`qwen/qwen3.8-27b`): blended $0.605 -> **$0.535**/1M (-12%)
+- **Google: Gemma 4 31B** (`google/gemma-4-31b-it`): blended $0.25 -> **$0.058**/1M (-77%)
+
 ## 2026-12-27 (495 models tracked)
 - Initialized live tracker snapshot with **495 models** across **67 providers** ([CSV](./data/llm-api-pricing.csv) | [JSON](./data/models.json)).
 

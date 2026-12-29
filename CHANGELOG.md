@@ -1,5 +1,12 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-29 (491 models tracked)
+### Price Cuts Detected (>5%)
+- **Qwen: Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`): blended $0.135 -> **$0.052**/1M (-61%)
+- **DeepSeek: DeepSeek V4.1 Flash 1017** (`deepseek/deepseek-v4.1-flash-1017`): blended $0.147 -> **$0.105**/1M (-29%)
+- **Qwen: Qwen3 Coder 30B A3B Instruct** (`qwen/qwen3-coder-30b-a3b-instruct`): blended $0.263 -> **$0.122**/1M (-53%)
+- **Qwen: Qwen3 235B A22B Instruct 2507** (`qwen/qwen3-235b-a22b-2507`): blended $0.305 -> **$0.205**/1M (-33%)
+
 ## 2026-12-28 (496 models tracked)
 ### Price Cuts Detected (>5%)
 - **Qwen: Qwen3.8 27B** (`qwen/qwen3.8-27b`): blended $0.605 -> **$0.535**/1M (-12%)

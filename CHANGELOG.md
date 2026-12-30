@@ -1,5 +1,11 @@
 # Live LLM API Pricing Changelog
 
+## 2026-12-30 (491 models tracked)
+### Price Cuts Detected (>5%)
+- **DeepSeek: DeepSeek V4.1 Flash 1214** (`deepseek/deepseek-v4.1-flash-1214`): blended $0.04 -> **$0.026**/1M (-35%)
+- **DeepSeek: DeepSeek Flash Latest** (`~deepseek/deepseek-flash-latest`): blended $0.04 -> **$0.026**/1M (-35%)
+- **Z.ai: GLM 5.3** (`z-ai/glm-5.3`): blended $0.838 -> **$0.447**/1M (-47%)
+
 ## 2026-12-29 (491 models tracked)
 ### Price Cuts Detected (>5%)
 - **Qwen: Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`): blended $0.135 -> **$0.052**/1M (-61%)

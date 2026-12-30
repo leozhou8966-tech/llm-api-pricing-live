@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-29T05:24:26.685Z",
+  "updatedAt": "2026-12-30T04:24:59.828Z",
   "entries": [
+    {
+      "date": "2026-12-30",
+      "totalModels": 491,
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "oldBlended": 0.04,
+          "newBlended": 0.0262,
+          "pct": -35
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "oldBlended": 0.04,
+          "newBlended": 0.0262,
+          "pct": -35
+        },
+        {
+          "id": "z-ai/glm-5.3",
+          "oldBlended": 0.8375,
+          "newBlended": 0.4466,
+          "pct": -47
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "oldBlended": 0.0525,
+          "newBlended": 0.135,
+          "pct": 157
+        },
+        {
+          "id": "tencent/hy4-flash",
+          "oldBlended": 0.0614,
+          "newBlended": 0.0875,
+          "pct": 43
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "oldBlended": 0.2375,
+          "newBlended": 0.5175,
+          "pct": 118
+        },
+        {
+          "id": "z-ai/glm-5.2",
+          "oldBlended": 1.07,
+          "newBlended": 1.3488,
+          "pct": 26
+        }
+      ],
+      "added": [],
+      "delisted": []
+    },
     {
       "date": "2026-12-29",
       "totalModels": 491,

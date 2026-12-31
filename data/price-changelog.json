@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-30T04:24:59.828Z",
+  "updatedAt": "2026-12-31T04:24:38.299Z",
   "entries": [
+    {
+      "date": "2026-12-31",
+      "totalModels": 491,
+      "priceDrops": [
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "oldBlended": 0.0957,
+          "newBlended": 0.0548,
+          "pct": -43
+        },
+        {
+          "id": "google/gemma-3-4b-it",
+          "oldBlended": 0.0625,
+          "newBlended": 0.0425,
+          "pct": -32
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "oldBlended": 0.0262,
+          "newBlended": 0.2625,
+          "pct": 902
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "oldBlended": 0.0262,
+          "newBlended": 0.2625,
+          "pct": 902
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "oldBlended": 0.0975,
+          "newBlended": 0.245,
+          "pct": 151
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "oldBlended": 1.0442,
+          "newBlended": 1.625,
+          "pct": 56
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "oldBlended": 0.0922,
+          "newBlended": 0.1253,
+          "pct": 36
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507",
+          "oldBlended": 0.1425,
+          "newBlended": 0.155,
+          "pct": 9
+        }
+      ],
+      "added": [],
+      "delisted": []
+    },
     {
       "date": "2026-12-30",
       "totalModels": 491,

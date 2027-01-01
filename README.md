@@ -1,11 +1,11 @@
-# Live LLM API Pricing Dataset & Price Index (491+ Models, Auto-Updated Daily)
+# Live LLM API Pricing Dataset & Price Index (489+ Models, Auto-Updated Daily)
 
 [![CostOpsLab Live LLM Prices](https://costopslab.com/badges/models-tracked.svg)](https://costopslab.com/)
 [![Cheapest Paid LLM API](https://costopslab.com/badges/cheapest-llm.svg)](https://costopslab.com/guides/cheapest-llm-apis-live-ranking/)
 [![Self-Host n8n Save 90% vs Zapier](https://costopslab.com/badges/n8n-vs-zapier.svg)](https://costopslab.com/calculators/automation-cost/)
 
-> **Last automated sync:** `2026-12-31T04:24:38.299Z` • **491 models** across **67 providers**
-> **Today's Standardized AI API Price Index:** Median paid model = **$0.738/1M** blended • 25th percentile = **$0.217/1M** • Cheapest paid = **$0.025/1M**
+> **Last automated sync:** `2027-01-01T04:25:51.177Z` • **489 models** across **66 providers**
+> **Today's Standardized AI API Price Index:** Median paid model = **$0.738/1M** blended • 25th percentile = **$0.23/1M** • Cheapest paid = **$0.029/1M**
 > Interactive calculators & client margin stress-testing: **[costopslab.com](https://costopslab.com/)**
 
 An MIT-licensed, zero-dependency open dataset of public LLM API token pricing (**Input / Output / Prompt Cache Read per 1M tokens**, context windows, `firstSeen` lifecycle dates, and daily historical workload index snapshots), refreshed every 24 hours via GitHub Actions.
@@ -77,14 +77,14 @@ print(paid_long_ctx[["id", "prompt_per_1m_usd", "completion_per_1m_usd", "cache_
 
 ## Free Interactive Web Calculators
 - **[AI Automation Project Profit & Margin Calculator](https://costopslab.com/calculators/ai-automation-profit/)** — stress-test monthly client retainer margins across LLM calls, retry loops, 2×–5× volume surges, and VPS/support costs.
-- **[Live 491+ LLM API Cost Calculator](https://costopslab.com/)** — adjust requests/day, input/output tokens, and prompt cache hit rate.
+- **[Live 489+ LLM API Cost Calculator](https://costopslab.com/)** — adjust requests/day, input/output tokens, and prompt cache hit rate.
 - **[Zapier vs Make vs Self-Hosted n8n TCO Calculator](https://costopslab.com/calculators/automation-cost/)** — see when self-hosting cuts workflow bills by 90%+.
 - **[Free 18-Node n8n Multi-Provider Spend Guard](https://costopslab.com/templates/multi-provider-ai-cost-guard/)** — hourly OpenRouter + OpenAI + Anthropic spend alerts with 6h Slack/Telegram deduplication.
 - **[Daily LLM Price Change Radar & Historical Index](https://costopslab.com/price-changes/)** — track daily cuts, new launches, and standardized workload cost trends.
 
 ---
 
-## Flagship Lab Models (Updated 2026-12-31)
+## Flagship Lab Models (Updated 2027-01-01)
 
 | Model | Provider | Input / 1M | Output / 1M | Cache Read / 1M | Context | Interactive Calc |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -103,7 +103,7 @@ print(paid_long_ctx[["id", "prompt_per_1m_usd", "completion_per_1m_usd", "cache_
 | **Grok 4.7** (`x-ai/grok-4.7`) | x-ai | $2 | $6 | $0.5 | 500K | [Calculate →](https://costopslab.com/pricing/x-ai-grok-4-7/) |
 | **Grok 4.6** (`x-ai/grok-4.6`) | x-ai | $2 | $6 | $0.5 | 500K | [Calculate →](https://costopslab.com/pricing/x-ai-grok-4-6/) |
 | **Grok 4.5** (`x-ai/grok-4.5`) | x-ai | $2 | $6 | $0.3 | 500K | [Calculate →](https://costopslab.com/pricing/x-ai-grok-4-5/) |
-| **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | qwen | $0.06 | $0.36 | $0.0030 | 1,049K | [Calculate →](https://costopslab.com/pricing/qwen-qwen4-35b-a3b/) |
+| **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | qwen | $0.02 | $0.15 | — | 1,049K | [Calculate →](https://costopslab.com/pricing/qwen-qwen4-35b-a3b/) |
 | **Qwen4 Max** (`qwen/qwen4-max`) | qwen | $1.43 | $4.28 | $0.071 | 1,000K | [Calculate →](https://costopslab.com/pricing/qwen-qwen4-max/) |
 | **Qwen3.8 Max Prime** (`qwen/qwen3.8-max-prime`) | qwen | $4 | $12 | $0.5 | 1,000K | [Calculate →](https://costopslab.com/pricing/qwen-qwen3-8-max-prime/) |
 | **Mistral 5 Flash** (`mistralai/mistral-5-flash`) | mistralai | $0.084 | $0.24 | $0.01 | 1,049K | [Calculate →](https://costopslab.com/pricing/mistralai-mistral-5-flash/) |
@@ -119,19 +119,19 @@ print(paid_long_ctx[["id", "prompt_per_1m_usd", "completion_per_1m_usd", "cache_
 
 | # | Model | Provider | Input / 1M | Output / 1M | Blended (3:1) | Context |
 | ---: | :--- | :--- | ---: | ---: | ---: | ---: |
-| 1 | **Llama 3.1 8B Instruct** (`meta-llama/llama-3.1-8b-instruct`) | [meta-llama](https://costopslab.com/models/meta-llama/) | $0.02 | $0.04 | **$0.025** | 131K |
-| 2 | **Mistral Nemo** (`mistralai/mistral-nemo`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.029 | $0.03 | **$0.029** | 131K |
-| 3 | **Toolcall Fast** (`scaledown/toolcall-fast`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 100K |
-| 4 | **Summarize** (`scaledown/summarize`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
-| 5 | **Extract** (`scaledown/extract`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
-| 6 | **Gemma 3 4B** (`google/gemma-3-4b-it`) | [google](https://costopslab.com/models/google/) | $0.04 | $0.05 | **$0.043** | 131K |
-| 7 | **Llama 3 8B Lunaris** (`sao10k/l3-lunaris-8b`) | [sao10k](https://costopslab.com/models/sao10k/) | $0.04 | $0.05 | **$0.043** | 8K |
-| 8 | **Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`) | [thinkingmachines](https://costopslab.com/models/thinkingmachines/) | $0.025 | $0.099 | **$0.043** | 1,049K |
+| 1 | **Mistral Nemo** (`mistralai/mistral-nemo`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.029 | $0.03 | **$0.029** | 131K |
+| 2 | **Toolcall Fast** (`scaledown/toolcall-fast`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 100K |
+| 3 | **Summarize** (`scaledown/summarize`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
+| 4 | **Extract** (`scaledown/extract`) | [scaledown](https://costopslab.com/models/scaledown/) | $0.04 | $0 | **$0.03** | 1,000K |
+| 5 | **Gemma 3 4B** (`google/gemma-3-4b-it`) | [google](https://costopslab.com/models/google/) | $0.04 | $0.05 | **$0.043** | 131K |
+| 6 | **Llama 3 8B Lunaris** (`sao10k/l3-lunaris-8b`) | [sao10k](https://costopslab.com/models/sao10k/) | $0.04 | $0.05 | **$0.043** | 8K |
+| 7 | **Inkling 2 Mini** (`thinkingmachines/inkling-2-mini`) | [thinkingmachines](https://costopslab.com/models/thinkingmachines/) | $0.025 | $0.099 | **$0.043** | 1,049K |
+| 8 | **Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`) | [qwen](https://costopslab.com/models/qwen/) | $0.02 | $0.15 | **$0.052** | 1,049K |
 | 9 | **Solar Mini 4.5** (`upstage/solar-mini-4-5`) | [upstage](https://costopslab.com/models/upstage/) | $0.03 | $0.12 | **$0.052** | 524K |
-| 10 | **Gemma 4 26B A4B** (`google/gemma-4-26b-a4b-it`) | [google](https://costopslab.com/models/google/) | $0.033 | $0.121 | **$0.055** | 262K |
-| 11 | **Qwen3.7 Flash** (`qwen/qwen3.7-flash`) | [qwen](https://costopslab.com/models/qwen/) | $0.03 | $0.13 | **$0.055** | 1,000K |
-| 12 | **gpt-oss-20b** (`openai/gpt-oss-20b`) | [openai](https://costopslab.com/models/openai/) | $0.03 | $0.13 | **$0.055** | 131K |
-| 13 | **Mistral Small 3** (`mistralai/mistral-small-24b-instruct-2501`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.05 | $0.08 | **$0.058** | 33K |
+| 10 | **Qwen3.7 Flash** (`qwen/qwen3.7-flash`) | [qwen](https://costopslab.com/models/qwen/) | $0.03 | $0.13 | **$0.055** | 1,000K |
+| 11 | **gpt-oss-20b** (`openai/gpt-oss-20b`) | [openai](https://costopslab.com/models/openai/) | $0.03 | $0.13 | **$0.055** | 131K |
+| 12 | **Mistral Small 3** (`mistralai/mistral-small-24b-instruct-2501`) | [mistralai](https://costopslab.com/models/mistralai/) | $0.05 | $0.08 | **$0.058** | 33K |
+| 13 | **Llama 3.1 8B Instruct** (`meta-llama/llama-3.1-8b-instruct`) | [meta-llama](https://costopslab.com/models/meta-llama/) | $0.05 | $0.08 | **$0.058** | 131K |
 | 14 | **Schematron V2 Turbo** (`inference-net/schematron-v2-turbo`) | [inference-net](https://costopslab.com/models/inference-net/) | $0.03 | $0.15 | **$0.06** | 128K |
 | 15 | **Nova Micro 1.0** (`amazon/nova-micro-v1`) | [amazon](https://costopslab.com/models/amazon/) | $0.035 | $0.14 | **$0.061** | 128K |
 | 16 | **Hy4.1 flash** (`tencent/hy4.1-flash`) | [tencent](https://costopslab.com/models/tencent/) | $0.035 | $0.141 | **$0.061** | 1,049K |
@@ -142,8 +142,8 @@ print(paid_long_ctx[["id", "prompt_per_1m_usd", "completion_per_1m_usd", "cache_
 | 21 | **Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning`) | [nvidia](https://costopslab.com/models/nvidia/) | $0.05 | $0.16 | **$0.077** | 262K |
 | 22 | **Granite 4.2 8B** (`ibm-granite/granite-4.2-8b`) | [ibm-granite](https://costopslab.com/models/ibm-granite/) | $0.06 | $0.15 | **$0.083** | 131K |
 | 23 | **Hy4 flash** (`tencent/hy4-flash`) | [tencent](https://costopslab.com/models/tencent/) | $0.05 | $0.2 | **$0.087** | 1,049K |
-| 24 | **Phi 4** (`microsoft/phi-4`) | [microsoft](https://costopslab.com/models/microsoft/) | $0.07 | $0.14 | **$0.087** | 16K |
-| 25 | **MythoMax 13B** (`gryphe/mythomax-l2-13b`) | [gryphe](https://costopslab.com/models/gryphe/) | $0.08 | $0.11 | **$0.087** | 4K |
+| 24 | **MythoMax 13B** (`gryphe/mythomax-l2-13b`) | [gryphe](https://costopslab.com/models/gryphe/) | $0.08 | $0.11 | **$0.087** | 4K |
+| 25 | **Gemma 4 26B A4B** (`google/gemma-4-26b-a4b-it`) | [google](https://costopslab.com/models/google/) | $0.045 | $0.221 | **$0.089** | 262K |
 
 ---
 

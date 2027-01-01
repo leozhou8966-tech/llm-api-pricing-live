@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-31T04:24:38.299Z",
+  "updatedAt": "2027-01-01T04:25:51.177Z",
   "entries": [
+    {
+      "date": "2027-01-01",
+      "totalModels": 489,
+      "priceDrops": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "oldBlended": 0.135,
+          "newBlended": 0.0525,
+          "pct": -61
+        },
+        {
+          "id": "qwen/qwen3.6-27b",
+          "oldBlended": 1.1375,
+          "newBlended": 1.04,
+          "pct": -9
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "oldBlended": 0.1253,
+          "newBlended": 0.0922,
+          "pct": -26
+        },
+        {
+          "id": "qwen/qwen3.5-27b",
+          "oldBlended": 0.845,
+          "newBlended": 0.5363,
+          "pct": -37
+        }
+      ],
+      "priceHikes": [
+        {
+          "id": "reflection/beam-1.0-501b-a23b",
+          "oldBlended": 0.1938,
+          "newBlended": 0.445,
+          "pct": 130
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "oldBlended": 0.0548,
+          "newBlended": 0.0894,
+          "pct": 63
+        },
+        {
+          "id": "meta-llama/llama-3.1-8b-instruct",
+          "oldBlended": 0.025,
+          "newBlended": 0.0575,
+          "pct": 130
+        }
+      ],
+      "added": [],
+      "delisted": [
+        {
+          "id": "mistralai/codestral-2508",
+          "name": "Mistral: Codestral 2508",
+          "provider": "mistralai",
+          "lastBlendedPer1M": 0.45
+        },
+        {
+          "id": "microsoft/phi-4",
+          "name": "Microsoft: Phi 4",
+          "provider": "microsoft",
+          "lastBlendedPer1M": 0.0875
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "totalModels": 491,

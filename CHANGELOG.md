@@ -1,5 +1,15 @@
 # Live LLM API Pricing Changelog
 
+## 2027-01-02 (490 models tracked)
+### Price Cuts Detected (>5%)
+- **DeepSeek: DeepSeek V4.1 Flash** (`deepseek/deepseek-v4.1-flash`): blended $0.245 -> **$0.098**/1M (-60%)
+- **Z.ai: GLM 5.1** (`z-ai/glm-5.1`): blended $3.01 -> **$1.83**/1M (-39%)
+- **Google: Gemma 4 26B A4B ** (`google/gemma-4-26b-a4b-it`): blended $0.089 -> **$0.055**/1M (-39%)
+- **Google: Gemma 4 31B** (`google/gemma-4-31b-it`): blended $0.092 -> **$0.069**/1M (-25%)
+- **OpenAI: gpt-oss-safeguard-20b** (`openai/gpt-oss-safeguard-20b`): blended $0.217 -> **$0.102**/1M (-53%)
+### Newly Added Models (1)
+- **River: River-1 Base** (`river/river-1-base`): $0.5 in / $2.5 out per 1M
+
 ## 2027-01-01 (489 models tracked)
 ### Price Cuts Detected (>5%)
 - **Qwen: Qwen4 35B A3B** (`qwen/qwen4-35b-a3b`): blended $0.135 -> **$0.052**/1M (-61%)
